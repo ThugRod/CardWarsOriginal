@@ -310,9 +310,12 @@ public class Kochava : MonoBehaviour
 		iBeaconCallback = callback;
 	}
 
+	private static readonly bool TrackingEnabled = false;
+
 	public void Awake()
 	{
-		if (!Application.isPlaying)
+		// The game sends no usage tracking, so the SDK is never started.
+		if (!TrackingEnabled || !Application.isPlaying)
 		{
 			return;
 		}
@@ -1198,6 +1201,10 @@ public class Kochava : MonoBehaviour
 
 	private void _fireEvent(string eventAction, Dictionary<string, object> eventData)
 	{
+		if (!TrackingEnabled)
+		{
+			return;
+		}
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		if (!eventData.ContainsKey("usertime"))
 		{

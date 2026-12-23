@@ -202,7 +202,7 @@ public class CWSimplePopup : MonoBehaviour
 						newValue = ((text3 == "Recovery") ? (float.Parse((string)dictionary[text3]) * 100f).ToString() : ((!(text3 == "DropCount")) ? ((string)dictionary[text3]) : int.Parse((string)dictionary[text3]).ToString()));
 						if (text.IndexOf("HardCurrency") != -1)
 						{
-							text = text.Replace("<HardCurrency>", instance.Gems.ToString());
+							text = text.Replace("<HardCurrency>", instance.Coins.ToString());
 						}
 						break;
 					}

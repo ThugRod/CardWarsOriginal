@@ -159,17 +159,14 @@ public class DungeonData
 
 		public string ID { get; private set; }
 
-		public int HeartCost { get; private set; }
-
 		public bool Completed { get; private set; }
 
 		public bool Locked { get; private set; }
 
-		public Quest(int inIndex, string inID, int inHeartCost, bool inLocked)
+		public Quest(int inIndex, string inID, bool inLocked)
 		{
 			Index = inIndex;
 			ID = inID;
-			HeartCost = inHeartCost;
 			Locked = inLocked;
 			Completed = false;
 		}
@@ -186,7 +183,7 @@ public class DungeonData
 
 		public override string ToString()
 		{
-			return string.Format("index:{0} ID:{1} GemCost:{2} Locked:{3}", Index, ID, HeartCost, Locked);
+			return string.Format("index:{0} ID:{1} Locked:{2}", Index, ID, Locked);
 		}
 	}
 
@@ -232,9 +229,9 @@ public class DungeonData
 		return Group.GetTimeToLock(timeCurr);
 	}
 
-	public void AppendQuest(string inQuestID, int inHeartCost, bool inLocked)
+	public void AppendQuest(string inQuestID, bool inLocked)
 	{
-		Quests.Add(new Quest(Quests.Count, inQuestID, inHeartCost, inLocked));
+		Quests.Add(new Quest(Quests.Count, inQuestID, inLocked));
 	}
 
 	public void UnlockQuest(int inQuestIndex, bool completed)

@@ -1,7 +1,7 @@
 <entries>
 <entry name="!!Sidequest_Toobs_01">Röhren! Röhren! All unsere Röhren sind vor Angst weggelaufen. Bitte hilf uns, unsere 32 Röhren zu finden!</entry>
 <entry name="!!Sidequest_Fezz_01">Hilfe! Hier ist gerade so ein Irrer mit einem Ofenhandschuh vorbeigelaufen. Er hat meine Hüte mitgenommen. Wie viele Hüte? Es waren 16. Wenn du sie mir wiederbringst, kriegst du eine feine Belohnung.</entry>
-<entry name="!!I_0_INFOBAR_HOLIDAY">Hol dir jeden Tag ein Geschenk aus der Feiertagstruhe!</entry>
+<entry name="!!I_0_INFOBAR_HOLIDAY">Erkunde die Kerker: härtere Kämpfe und seltene Belohnungen warten!</entry>
 <entry name="!!FC_EL_FISTO_COMPLETE">Du hast gewonnen. Hier, nimm meine kostbare seltene Karte. El Fausto ist bedient.</entry>
 <entry name="!!F_LEADERBOARDS_WINS">Gewonnene Kämpfe:</entry>
 <entry name="!!C_0_CARDBOX">Kartenbox</entry>
@@ -128,7 +128,7 @@ Speichern</entry>
 <entry name="!!A_1_RESOLUTION">Auflösung</entry>
 <entry name="!!C_0_CRAFTCARDS">Karten herstellen</entry>
 <entry name="!!1B_TOU">Nutzungsbedingungen</entry>
-<entry name="!!D_0_INFOBAR">Edelsteine und Inventarplatz kaufen, Herz-Energie auffüllen</entry>
+<entry name="!!D_0_INFOBAR">Zu viele Karten? Hier bekommst du mehr Inventarplatz!</entry>
 <entry name="!!D_0_INVENTORY">Inventar
 vergrößern</entry>
 <entry name="!!SUB_OUT_OF_CARDS">Keine Karten mehr</entry>
@@ -139,7 +139,7 @@ vergrößern</entry>
 <entry name="!!FORMAT_TEST_RESULT">Testergebnis: {0}</entry>
 <entry name="!!F_0_SINGLEPLAYER">Missionen</entry>
 <entry name="!!E_2_INFOBAR">Antippen und deinen Preis ansehen!</entry>
-<entry name="!!I_4_DUNGEON">Tägliche Kerker der Verdammnis</entry>
+<entry name="!!I_4_DUNGEON">Kerker der Verdammnis</entry>
 <entry name="!!DAILY_GIFT_COINS">Münzen!</entry>
 <entry name="!!CONFIRM_CLOUD_LOAD">Alle Fortschritte in deinem aktuellen Spielstand werden mit dem Spielstand in der Cloud überschrieben. Weiter?</entry>
 <entry name="!!D_2_INFOBAR__AMAZON">Edelsteinpakete kosten echtes Geld. Bei Käufen wird dein Amazon-Konto belastet.</entry>
@@ -153,7 +153,7 @@ vergrößern</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER12">NAT-Punchthrough nicht erforderlich</entry>
 <entry name="!!FORMAT_PLAYER_GOES_FIRST">{0} fängt an!</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER7">Begrenzte NAT-Punchthrough-Fähigkeiten. Es ist nicht mit allen NAT-Servertypen eine Verbindung möglich. Es sollte kein Server ausgeführt werden, da nicht jeder darauf zugreifen kann.</entry>
-<entry name="!!GEMS">Edelsteine</entry>
+<entry name="!!GEMS">Münzen</entry>
 <entry name="!!A_0_SCREENNAME">OPTIONEN</entry>
 <entry name="!!TAP_CREATURE_TO_BLOCK_FLOOP">Tippe auf eine Kreatur, um ihre Floop-Fertigkeit zu blockieren!</entry>
 <entry name="!!CARDS_WON">Gewonnene Karten:</entry>
@@ -251,7 +251,7 @@ Du gewinnst</entry>
 <entry name="!!Sidequest_PartyGod_02">Hä? Oh hey – du hast das EIS gefunden. Toll gemacht! Ohne EIS kann man einfach nicht feiern. Hier ist deine Einladung. Ich hab sie auf eine Kartenrückseite geschrieben. Ich muss los. Viel Spaß noch!</entry>
 <entry name="!!PARTY_DESC_SWAMP">Sumpfkarten haben die fünffache Chance, in Algebraischen Truhen enthalten zu sein.
 [FFEA00]Mit: Dr. Tod, Mamaspinne, Dunkler Engel, Roter Äugling, Baum von Unterhalb und mehr</entry>
-<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Nur {0} Münze(n) zum Öffnen. Willst du es versuchen?</entry>
+<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Du brauchst {0} Münzen, um diese Truhe zu öffnen.</entry>
 <entry name="!!TOURNAMENT_NAME_01">Schwarze-Karten-Turnier</entry>
 <entry name="!!TOURNAMENT_NAME_02">Schwarze-Karten-Turnier</entry>
 <entry name="!!TOURNAMENT_NAME_03">Schwarze-Karten-Turnier</entry>
@@ -331,13 +331,13 @@ Jetzt kämpf dir den Hintern ab, besiege ein paar Typen und sacke Trophäen ein!
 <entry name="!!PARTY_DESC_SAND">Sandige Gegend-Kreaturen erscheinen bei Algebraischen Truhen fünfmal häufiger.
  [FFEA00]Mit: Schlammengel, Fumie, Sandritter, Sandy, Verlorener Golem, Kuchenzyklop, Sandmauer und mehr!</entry>
 <entry name="!!PARTY_DESC_HOLIDAY">Feiertagskreaturen und -Gebäude in der Feiertagstruhe. Nur für kurze Zeit![FFEA00]Mit: Erbsensuppenspeier, Paladim, Regenbogengnom, Schokoladenwand und mehr!</entry>
-<entry name="!!TIP_Battle_End_009">Hast du zu viele Karten? Verwende einen Edelstein, um deinen Inventarplatz zu vergrößern.</entry>
+<entry name="!!TIP_Battle_End_009">Hast du zu viele Karten? Verwende Münzen, um deinen Inventarplatz zu vergrößern.</entry>
 <entry name="!!F_4_ComingSoon">Bald verfügbar!</entry>
 <entry name="!!PARTY_HEADER_HOLIDAY">Feiertagsfestival – JETZT!</entry>
 <entry name="!!PARTY_DESC_RARE">Dreifache Chance auf Karten mit 4 und 5 Sternen in Algebraischen Truhen.
 [FFEA00]Mit Kreaturen, Gebäuden und Zaubern.
 Superkarten wie: Maisherr, Woadischer Häuptling, Eimer-Fluffmutter, Zyklop, Regenbogenspeier, Der Mariachi und mehr</entry>
-<entry name="!!TIP_Battle_End_010">Wenn du einen Kampf verlierst, verwende einen Edelstein, um dein Deck zu retten und neu zu mischen.</entry>
+<entry name="!!TIP_Battle_End_010">Wenn du einen Kampf verlierst, kannst du 500 Münzen ausgeben, um weiterzukämpfen und dein Deck neu zu mischen.</entry>
 <entry name="!!Sidequest_VDay_03">Einsam, oh, so einsam. Ich bin es so leid, einsam zu sein. Hört das denn nie auf? Wir haben die 12 Prinzessinnen nicht rechtzeitig gekriegt ... seufz. Du solltest gehen. Ich möchte allein sein.</entry>
 <entry name="!!FC_EL_FISTO_ROUND">Runde &lt;val&gt;</entry>
 <entry name="!!I_1_DAILYGIFT">Geschenk des Tages</entry>
@@ -375,11 +375,11 @@ Spieler 2 ist ein Klappspaten!</entry>
 <entry name="!!2_FORCED_UPDATE">Neue Version verfügbar – antippen, um den Store aufzurufen!</entry>
 <entry name="!!PARTY_HEADER_PLAINS">Ebenen-Party JETZT!</entry>
 <entry name="!!CLEAR">GESCHAFFT!</entry>
-<entry name="!!I_0_INFOBAR">Hol dir jeden Tag ein Geschenk aus der Geschenk-des-Tages-Truhe!</entry>
+<entry name="!!I_0_INFOBAR">Erkunde die Kerker: härtere Kämpfe und seltene Belohnungen warten!</entry>
 <entry name="!!DRINK_UP_DWEEB">Trink aus, Klappspaten!</entry>
-<entry name="!!TIP_Battle_End_002">Verdiene in den bisherigen Missionen 3 Sterne, um einen kostenlosen Edelstein zu erhalten!</entry>
+<entry name="!!TIP_Battle_End_002">Verdiene in einer Mission alle 3 Sterne, um 500 Münzen extra zu erhalten!</entry>
 <entry name="!!TIP_Battle_End_003">In Algebraischen Truhen kann man superseltene, verdammt mächtige Heldenkarten finden.</entry>
-<entry name="!!TIP_Battle_End_004">Herz-Energie regeneriert sich im Lauf der Zeit. Warte, bis sie voll ist, oder verwende einen Edelstein, um sie sofort wieder aufzufüllen.</entry>
+<entry name="!!TIP_Battle_End_004">Kommst du nicht weiter? Wiederhole frühere Missionen, so oft du willst, um Karten und Münzen zu gewinnen.</entry>
 <entry name="!!D_3_CARDBOX_NOT_ENOUGH_GEMS">Nicht genügend Edelsteine!</entry>
 <entry name="!!TIP_Battle_End_006">Regenbogenkreaturen können auf jeder Landschaft platziert werden! Aber ihre Werte sind viel niedriger.</entry>
 <entry name="!!TIP_Battle_End_007">Brauchst du mehr Münzen? Verkauf ein paar Karten oder wiederhole einige Missionen, um Kohle zu verdienen!</entry>
@@ -398,7 +398,7 @@ Spieler 2 ist ein Klappspaten!</entry>
 <entry name="!!LOCAL_NOTIFICATION_FREE_DAILYGIFT">Au Backe! Nicht vergessen – täglich ein Geschenk in Card Wars abholen!</entry>
 <entry name="!!KEY_RING_CHRISTMAS_INFO">Mit dem superspeziellen Feiertagsschlüssel kannst du die Feiertagstruhe öffnen!</entry>
 <entry name="!!TIP_Battle_End_011">Heldenfertigkeiten haben Runden-Zeitgeber. Du musst einige Runden im Kampf hinter dich bringen, ehe du sie einsetzen kannst.</entry>
-<entry name="!!TIP_Battle_End_012">Wenn du zum ersten Mal eine Herz-Mission abschließt, wird deine Herzenergie komplett aufgefüllt!</entry>
+<entry name="!!TIP_Battle_End_012">Alle Kerker sind jeden Tag geöffnet. Schau vorbei, wenn du einen härteren Kampf suchst!</entry>
 <entry name="!!TIP_Battle_End_013">Greif Gegner an, indem du Kreaturen in unverteidigten Reihen platzierst. Leere Reihen = direkter Schaden.</entry>
 <entry name="!!TIP_Battle_End_014">Wiederhole Missionen, um in den Schmieden möglichst viele Karten herstellen zu können.</entry>
 <entry name="!!TIP_Battle_End_015">Mach aber hin und wieder ein Päuschen!</entry>
@@ -495,7 +495,7 @@ Auf zum Edelsteinladen …</entry>
 <entry name="!!DISCARD_PILE_PLAYER">Ablagestapel des Spielers</entry>
 <entry name="!!D_3_DESC1">1 Edelstein verwenden:</entry>
 <entry name="!!D_3_DESC2">Verwende 1 Edelstein, um deine Inventargröße um 5 zu erhöhen.</entry>
-<entry name="!!I_0_INFOBAR_HALLOWEEN">Hol dir jeden Tag ein Geschenk aus der Spuk-Kürbi-Kan!</entry>
+<entry name="!!I_0_INFOBAR_HALLOWEEN">Erkunde die Kerker: härtere Kämpfe und seltene Belohnungen warten!</entry>
 <entry name="!!D_MARKET_INVENTORYINCREASE">Deine Inventargröße wurde um [FFFF00]5 erhöht.
 [FFFFFF]Dein aktuelles Inventar: [FFFF00]{0}</entry>
 <entry name="!!PARTY_HEADER_SWAMP">Sumpf-Sause JETZT!</entry>
@@ -515,7 +515,7 @@ Auf zum Edelsteinladen …</entry>
 <entry name="!!Sidequest_MarshallLee_02">Du bist zurück und hast es geschafft? Zeig mal, wie die Karte jetzt aussieht. Hmm ... Das ist der Hit. Unglaublich! Die CANDYR-Karte hat ihr volles Potenzial ausgeschöpft. Was für ein heißes Teil! Glückwunsch, das ist eine coole Karte.</entry>
 <entry name="!!F_4_HOWTOPLAY">So wird gespielt</entry>
 <entry name="!!F_4_THIRDPRIZE">Zusatzpreis:</entry>
-<entry name="!!GEM">Edelstein</entry>
+<entry name="!!GEM">Münze</entry>
 <entry name="!!D_MARKET_STAMINARESTORED">Die Herzen wurden wiederhergestellt!</entry>
 <entry name="!!FORMAT_CREATE_NEW_USER">Neuer Nutzer &quot;{0}&quot; wird erstellt.</entry>
 <entry name="!!COMPUTING_REWARDS">Belohnung wird berechnet</entry>
@@ -552,7 +552,7 @@ Truhe</entry>
 <entry name="!!CONFIRM_GATCHACHOOSECHEST_GEMS_PREMIUM">Nur {0} Edelstein(e) zum Öffnen! Karten mit Seltenheitswert von mindestens 3 Sternen garantiert!</entry>
 <entry name="!!_NOT_ENOUGH_MAX_STAMINA">Nicht genügend Herzen, Alter!</entry>
 <entry name="!!Thursday_Dungeon_Info">Hol dir hier deine Baumwollkarten!</entry>
-<entry name="!!F_0_INFOBAR">Tippen, um die Mission fortzusetzen oder Leute online herauszufordern! </entry>
+<entry name="!!F_0_INFOBAR">Tippen, um die Mission fortzusetzen!</entry>
 <entry name="!!INSTRUCTIONLABEL_P2BATTLE">Spieler 2, Kampfphase!</entry>
 <entry name="!!ERROR_SELLING_MULTIPLE_CARDS">Wenn du {0} Karten verkaufst, hast du weniger als {1} Karten im Inventar.</entry>
 <entry name="!!CONNECTIVITYCONTROLLER_TESTSTATUS">Die Netzwerkverbindung wird getestet.</entry>
@@ -560,14 +560,14 @@ Truhe</entry>
 <entry name="!!6_NOTIFICATIONS_NOUPDATES">Keine Updates</entry>
 <entry name="!!A_1_RESOLUTION_LOW">Niedrig</entry>
 <entry name="!!DAYS_CLAIMED">Beanspruchte Tage</entry>
-<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Nur {0} Münze(n) zum Öffnen! Hier findest du Karten, mit denen du andere herstellen kannst!</entry>
+<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Nur {0} Münzen zum Öffnen! Karten mit Seltenheitswert von mindestens 3 Sternen garantiert!</entry>
 <entry name="!!SUB_ALGEBRAIC">Bombastische</entry>
 <entry name="!!DUNGEON_INFOPANEL">Kerker-Info hierher!</entry>
 <entry name="!!FC_EL_FISTO_Card">Chance auf algebraische seltene Karte</entry>
-<entry name="!!DAILY_GIFT_GEMS">Edelsteine!</entry>
+<entry name="!!DAILY_GIFT_GEMS">Münzen!</entry>
 <entry name="!!STATUS_READY">BEREIT</entry>
 <entry name="!!I_1_REMAININGTIME">Nächstes Geschenk:</entry>
-<entry name="!!Sidequest_Newt_02b">STIEFEL! STIEFEL! Ich brauche sie. Nimm diese Edelsteine und lass mir die STIEFEL.</entry>
+<entry name="!!Sidequest_Newt_02b">STIEFEL! STIEFEL! Ich brauche sie. Nimm diese Münzen und lass mir die STIEFEL.</entry>
 <entry name="!!PARTY_HEADER_GOLD">Gold-Gala JETZT!</entry>
 <entry name="!!6_NOTIFICATIONS_RANK_CHANGED">Dein Ranglistenplatz hat sich geändert.</entry>
 <entry name="!!CARD">Karte</entry>
@@ -581,4 +581,15 @@ Truhe</entry>
 <entry name="!!CLOUD_SAVE_SUCCESS">Erfolgreich in der Cloud gespeichert.</entry>
 <entry name="!!Sidequest_MarshallLee_01">Oh hallo. Wie sieht&apos;s aus? Guck mal, ich hab diese tolle Vampir-Karte gefunden. Cool, nicht? Noch cooler ist sie, wenn sie richtig wach ist. Meinst du, das schaffst du? Du musst den kleinen Kerl dran erinnern, wie man kämpft. Setz die Karte ein und gewinne 20 Spiele. Schaffst du das? Ach ja: Du musst es während des Halloween-Events schaffen, sonst kommt der Kleine nie in seine volle Kraft.</entry>
 <entry name="!!BUTTON_CRAFT">Herstellen</entry>
+<entry name="!!UPDATE_ASK">Card Wars {0} ist da!
+Downloadgröße: {1} MB (WLAN empfohlen)</entry>
+<entry name="!!UPDATE_INSTALL">Installieren</entry>
+<entry name="!!UPDATE_LATER">Später</entry>
+<entry name="!!UPDATE_CANCEL">Abbrechen</entry>
+<entry name="!!UPDATE_PROGRESS">Wird heruntergeladen... {0}%</entry>
+<entry name="!!UPDATE_PREPARING">Update wird vorbereitet...</entry>
+<entry name="!!UPDATE_READY">Das Update ist bereit. Tippe auf Installieren und bestätige auf dem nächsten Bildschirm. Falls dein Handy fragt, erlaube Card Wars, Apps zu installieren.</entry>
+<entry name="!!UPDATE_RESTART">Neustart...</entry>
+<entry name="!!UPDATE_FAILED">Das Update hat nicht geklappt. Prüfe deine Internetverbindung und den freien Speicher und versuche es noch einmal.</entry>
+<entry name="!!UPDATE_MANUAL">Das Spiel kann sich in diesem Ordner nicht selbst aktualisieren. Tippe auf Installieren, um die neue Version im Browser herunterzuladen.</entry>
 </entries>

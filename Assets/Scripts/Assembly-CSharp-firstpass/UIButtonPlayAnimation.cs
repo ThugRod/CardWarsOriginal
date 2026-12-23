@@ -95,6 +95,21 @@ public class UIButtonPlayAnimation : MonoBehaviour
 		}
 	}
 
+	/// Clips that shared a name in the original game were renamed "X_0" or "X(copy)" when it was extracted. Use whichever one the target has.
+	private string ClipOnTarget()
+	{
+		if (string.IsNullOrEmpty(clipName) || target.GetClip(clipName) != null)
+		{
+			return clipName;
+		}
+		string renamed = ((!clipName.EndsWith("_0")) ? (clipName + "_0") : clipName.Substring(0, clipName.Length - 2));
+		if (target.GetClip(renamed) != null)
+		{
+			return renamed;
+		}
+		return (target.GetClip(clipName + "(copy)") != null) ? (clipName + "(copy)") : clipName;
+	}
+
 	private void Play(bool forward)
 	{
 		if (target == null)
@@ -111,7 +126,7 @@ public class UIButtonPlayAnimation : MonoBehaviour
 		}
 		int num = 0 - playDirection;
 		Direction direction = ((!forward) ? ((Direction)num) : playDirection);
-		ActiveAnimation activeAnimation = ActiveAnimation.Play(target, clipName, direction, ifDisabledOnPlay, disableWhenFinished);
+		ActiveAnimation activeAnimation = ActiveAnimation.Play(target, ClipOnTarget(), direction, ifDisabledOnPlay, disableWhenFinished);
 		if (!(activeAnimation == null))
 		{
 			if (resetOnPlay)

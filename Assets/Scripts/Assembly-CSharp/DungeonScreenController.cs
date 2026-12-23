@@ -16,8 +16,6 @@ public class DungeonScreenController : MonoBehaviour
 
 	public GameObject StartButton;
 
-	public UIButtonTween NotEnoughStaminaTween;
-
 	public UIButtonTween TooManyCardsTween;
 
 	public UIGrid WidgetWorlds;
@@ -31,10 +29,6 @@ public class DungeonScreenController : MonoBehaviour
 	private DungeonStageItem SelectedStage;
 
 	private bool StartButtonEnabled;
-
-	public GameObject heartEarnedPanel;
-
-	public AudioClip heartEarnedSound;
 
 	public UISprite leaderSprite;
 
@@ -138,8 +132,7 @@ public class DungeonScreenController : MonoBehaviour
 
 	private void PopulateDungeons()
 	{
-		DateTime serverTime = TFUtils.ServerTime;
-		Dungeons = ((!DebugFlagsScript.GetInstance().disableDungeonTimeLock) ? DungeonDataManager.Instance.GetAvailableDungeons(serverTime.Ticks) : DungeonDataManager.Instance.GetAllDungeons());
+		Dungeons = DungeonDataManager.Instance.GetAllDungeons();
 		foreach (DungeonData dungeon in Dungeons)
 		{
 			GameObject gameObject = NGUITools.AddChild(WidgetWorlds.gameObject, TemplateWorldItem);
@@ -196,8 +189,6 @@ public class DungeonScreenController : MonoBehaviour
 			SelectedStage = widgetStage;
 			SelectedStage.SetHighlighted(true);
 			StartButtonEnabled = true;
-			HeartAnimation heartAnimation = StartButton.GetComponent(typeof(HeartAnimation)) as HeartAnimation;
-			heartAnimation.SetHeartCount(widgetStage.Stage.HeartCost);
 			UpdateLabels();
 		}
 	}
@@ -249,7 +240,7 @@ public class DungeonScreenController : MonoBehaviour
 	{
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 		QuestData questData = widgetStage.QuestData;
-		instance.StartMatch(questData, widgetStage.Stage.HeartCost);
+		instance.StartMatch(questData);
 		instance.Save();
 		GlobalFlags instance2 = GlobalFlags.Instance;
 		instance2.InMPMode = false;
@@ -258,9 +249,6 @@ public class DungeonScreenController : MonoBehaviour
 
 	public void OnYesUseGems()
 	{
-		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		instance.Gems--;
-		instance.Stamina = instance.Stamina_Max;
 		OnStagePlay();
 	}
 
@@ -268,14 +256,6 @@ public class DungeonScreenController : MonoBehaviour
 	{
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 		Deck selectedDeckCopy = instance.GetSelectedDeckCopy();
-		if (instance.Stamina < widgetStage.Stage.HeartCost)
-		{
-			if (null != NotEnoughStaminaTween)
-			{
-				NotEnoughStaminaTween.Play(true);
-			}
-			return false;
-		}
 		if (selectedDeckCopy.CardCount() < ParametersManager.Instance.Min_Cards_In_Deck)
 		{
 			return false;
@@ -312,10 +292,6 @@ public class DungeonScreenController : MonoBehaviour
 		if (qd != null)
 		{
 			UICamera.useInputEnabler = true;
-			if (qd.StaminaAwarded != 0 && result.newlyCleared)
-			{
-				yield return StartCoroutine(HeartEarningSequence());
-			}
 			if (qd.LeaderAwarded != string.Empty && result.newlyCleared)
 			{
 				yield return StartCoroutine(LeaderCardSequence(qd));
@@ -335,15 +311,6 @@ public class DungeonScreenController : MonoBehaviour
 			}
 			UICamera.useInputEnabler = false;
 		}
-	}
-
-	private IEnumerator HeartEarningSequence()
-	{
-		SLOTGameSingleton<SLOTAudioManager>.GetInstance().PlayOneShot(heartEarnedSound);
-		heartEarnedPanel.SetActive(true);
-		_keyPressed = false;
-		yield return StartCoroutine(WaitForKeyPress());
-		yield return new WaitForSeconds(3f);
 	}
 
 	private IEnumerator LeaderCardSequence(QuestData qd)

@@ -138,4 +138,6 @@ Mais retournons au menu principal pour récupérer une NOUVELLE CARTE !</entry>
 <entry name="!!TUTORIAL_TEXT_A7.5">Attaque ton adversaire en positionnant des créatures dans ses zones non protégées. Zones vides = Dégâts directs</entry>
 <entry name="!!TUTORIAL_TEXT_DEFEND">Défense !</entry>
 <entry name="!!TUTORIAL_TEXT_C4">Tu as trop de cartes en inventaire ! Vends ou fusionne des cartes pour te débarrasser de quelques-unes d&apos;entre elles.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES1">Bienvenue dans Card Wars ! Commence par faire glisser tes cartes Paysage sur le plateau. Chaque voie n&apos;accepte que les cartes de son paysage.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES2">À chaque tour, dépense tes points de magie pour jouer des créatures, des bâtiments et des sorts. Les créatures attaquent ce qui se trouve dans la voie d&apos;en face. Si elle est vide, c&apos;est le héros adverse qui encaisse. Fais-le tomber à 0 pour gagner !</entry>
 </entries>

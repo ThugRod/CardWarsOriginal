@@ -111,7 +111,7 @@ public class IAPButtonScript : MonoBehaviour
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 		if (instance != null)
 		{
-			instance.Gems += Singleton<PurchaseManager>.Instance.GetGemCountForProductID(AbstractPurchaseID);
+			instance.Coins += Economy.GemsToCoins(Singleton<PurchaseManager>.Instance.GetGemCountForProductID(AbstractPurchaseID));
 			instance.Coins += Singleton<PurchaseManager>.Instance.GetCoinCountForProductID(AbstractPurchaseID);
 			float priceForProductID = Singleton<PurchaseManager>.Instance.GetPriceForProductID(AbstractPurchaseID);
 			Singleton<AnalyticsManager>.Instance.LogIAPByBattle(AbstractPurchaseID, priceForProductID);

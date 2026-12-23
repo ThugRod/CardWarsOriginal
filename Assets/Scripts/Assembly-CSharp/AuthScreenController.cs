@@ -313,7 +313,17 @@ public class AuthScreenController : MonoBehaviour
 		{
 			busyIconController = SLOTGame.GetInstance();
 		}
-		if (!PlayerPrefs.HasKey("PlayerAge") && SocialManager.Instance.IsAgeGateRequired())
+		SQSettings.Init();
+		if (!SQSettings.Online)
+		{
+			// Nothing to log in to, so go straight to the game.
+			if (!PlayerPrefs.HasKey("PlayerAge"))
+			{
+				PlayerPrefs.SetInt("PlayerAge", 100);
+			}
+			StartGameLoginFlow();
+		}
+		else if (!PlayerPrefs.HasKey("PlayerAge") && SocialManager.Instance.IsAgeGateRequired())
 		{
 			if (AgeGateShowTween != null)
 			{

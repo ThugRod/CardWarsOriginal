@@ -31,7 +31,7 @@ un paysage personnalisé !</entry>
 <entry name="!!BS_Q_FLOOP">Flooper ?</entry>
 <entry name="!!BS_M_5_PRIZE">Tu as reçu quelque chose !</entry>
 <entry name="!!BUTTON_CONTINUE">Continuer</entry>
-<entry name="!!BS_M_9_GEMS">Tu as {0} cristaux magiques.</entry>
+<entry name="!!BS_M_9_GEMS">Tu as {0} pièces.</entry>
 <entry name="!!BS_M_12_PREFACE">Tu as :</entry>
 <entry name="!!BUTTON_NO">Non</entry>
 <entry name="!!BS_P_7_OUTOFCARDS_HEADER">Plus de cartes !</entry>
@@ -71,14 +71,14 @@ un paysage personnalisé !</entry>
 <entry name="!!LEVEL_TREEHOUSE">Cabane dans un arbre</entry>
 <entry name="!!BS_BUTTON_READY">Prêt</entry>
 <entry name="!!QM_M_HEADER">BLOQUÉ !</entry>
-<entry name="!!QM_L_HEADER">Tu as obtenu un cristal !</entry>
+<entry name="!!QM_L_HEADER">Tu as obtenu 500 pièces !</entry>
 <entry name="!!LEVEL_ICEKINGDOM">Royaume des Glaces</entry>
 <entry name="!!BS_P_4_REPLACE">Remplacer</entry>
 <entry name="!!BS_M_3_DESC">Si tu quittes maintenant, 
 tu perdras :</entry>
 <entry name="!!BS_B_4_BOTTLESPIN">Fais glisser ton doigt pour faire tourner la bouteille</entry>
 <entry name="!!BS_Q_12_HEADER">Tu capitules ?</entry>
-<entry name="!!BS_M_10_HEADER">Tu n&apos;as plus de cristaux !</entry>
+<entry name="!!BS_M_10_HEADER">Pièces insuffisantes !</entry>
 <entry name="!!DM_BUTTON_SORT_CAPS">TRIER</entry>
 <entry name="!!DM_STATS_SPELLS">Sorts</entry>
 <entry name="!!BS_N_0_NEXT">Suivant</entry>
@@ -94,26 +94,28 @@ tu perdras :</entry>
 <entry name="!!LEVEL_BEACH">Baston Beach</entry>
 <entry name="!!BS_Q_12_DESC">Eh ! Tu vas vraiment abandonner et passer pour un froussard ? On va perdre !</entry>
 <entry name="!!DM_B_0_LEVEL">Niveau:</entry>
-<entry name="!!BS_P_10_DESC">Acheter plus de cristaux ?</entry>
+<entry name="!!BS_P_10_DESC">Gagne des quêtes ou vends
+des cartes pour en obtenir.</entry>
 <entry name="!!QM_N_HEADER">Histoire terminée</entry>
 <entry name="!!BS_B_5_DRAGLANDSCAPE">Fais glisser une carte sur l&apos;un de tes paysages</entry>
-<entry name="!!BS_M_10_BUY">En acheter ?</entry>
+<entry name="!!BS_M_10_BUY">Gagne des quêtes ou vends
+des cartes pour en obtenir.</entry>
 <entry name="!!QM_F_LEVEL">Niveau</entry>
 <entry name="!!LEVEL_CAVE">Chez Marceline</entry>
 <entry name="!!LEVEL_MARSH">Prairie de chamallows</entry>
-<entry name="!!BS_P_10_HEADER">Tu n&apos;as plus de cristaux !</entry>
+<entry name="!!BS_P_10_HEADER">Pièces insuffisantes !</entry>
 <entry name="!!DM_C_0_INVENTORY">{0} en inventaire</entry>
 <entry name="!!BS_M_0_QUESTID">ID Quête</entry>
 <entry name="!!DM_B_0_DECKSIZE">Taille de jeu :</entry>
 <entry name="!!BS_M_12_LOOT">Collecte !</entry>
 <entry name="!!QM_K_HEADER">Nouvelle carte création !</entry>
 <entry name="!!DM_B_0_XP">Au suivant :</entry>
-<entry name="!!BS_M_10_PREFACE">Tu n&apos;as aucun cristal magique !</entry>
+<entry name="!!BS_M_10_PREFACE">Il te faut 500 pièces pour ça !</entry>
 <entry name="!!QM_O_5_DESC">Reviens quand tu as assez d&apos;or ou de cristaux pour te battre.</entry>
 <entry name="!!BS_Q_Activate">Activer ?</entry>
 <entry name="!!DM_STATS_CREATURES">Créatures</entry>
 <entry name="!!DM_SORT_RARE">Rareté</entry>
-<entry name="!!BS_M_6_SPEND">Dépense 1
+<entry name="!!BS_M_6_SPEND">Dépense 500
 
 pour continuer</entry>
 <entry name="!!N_1_REVEAL_ALL">Tout révéler</entry>
@@ -161,7 +163,7 @@ Tous tes potes des Kung Fu Factory</entry>
 <entry name="!!BS_P_5_RETURNMAINMENU">Quitter ce combat ?
 
 Si tu retournes au menu principal, tu perdras toutes tes pièces, tous les coffres et tous les XP que tu as collectés.    </entry>
-<entry name="!!BS_M_9_CONTINUE">Utiliser 1 cristal magique pour continuer ?</entry>
+<entry name="!!BS_M_9_CONTINUE">Dépenser 500 pièces pour continuer ?</entry>
 <entry name="!!DM_B_1_ERROR_TOO_MANY_DUPLICATES">Tu possèdes trop de doublons ! Seulement quatre cartes identiques sont tolérées dans un même jeu.</entry>
 <entry name="!!DM_SORT_FACT">Faction</entry>
 <entry name="!!DM_BUTTON_CREATURES">Créatures</entry>
@@ -169,7 +171,7 @@ Si tu retournes au menu principal, tu perdras toutes tes pièces, tous les coffr
 <entry name="!!QM_F_PLAY">JOUER !</entry>
 <entry name="!!BS_M_0_XPEARNED">Gagné</entry>
 <entry name="!!M_1_DECK">JEU</entry>
-<entry name="!!BS_P_8_COST">1 cristal à replacer au hasard dans le jeu</entry>
+<entry name="!!BS_P_8_COST">500 pièces pour rebattre les cartes</entry>
 <entry name="!!BS_P_3_WARNING">Tu n&apos;as pas dépensé tous tes points de magie, veux-tu te battre quand même ?</entry>
 <entry name="!!BS_B_3_SPINDESC">Tourne pour savoir qui commence !</entry>
 <entry name="!!QM_I_NEWHEROCARD">NOUVELLE CARTE HÉROS ACQUISE !</entry>
@@ -185,7 +187,7 @@ Si tu retournes au menu principal, tu perdras toutes tes pièces, tous les coffr
 C&apos;est la règle !</entry>
 <entry name="!!BS_O_MAXHP">PV maximum est maintenant</entry>
 <entry name="!!BS_M_1_MAP">CARTE</entry>
-<entry name="!!QM_L_DESC">Tu peux utiliser les cristaux pour agrandir ton inventaire, acheter des cartes rares et bien d&apos;autres choses encore !</entry>
+<entry name="!!QM_L_DESC">Tu peux utiliser les pièces pour ouvrir des coffres, créer des cartes, agrandir ton inventaire et bien d&apos;autres choses encore !</entry>
 <entry name="!!DM_B_1_CANCEL">Annuler</entry>
 <entry name="!!Q_5_PERFECT">Parfait !</entry>
 <entry name="!!BS_M_1_DECK">JEU</entry>

@@ -3,6 +3,9 @@ using UnityEngine;
 
 public class CWLandscapeCardDragOld : MonoBehaviour
 {
+	/// Lowest point, as a share of the screen height, where dropping a card places it.
+	private const float MinDropHeight = 0.35f;
+
 	private LandscapeManagerScript landscapeMgr;
 
 	public int Index;
@@ -89,39 +92,27 @@ public class CWLandscapeCardDragOld : MonoBehaviour
 	private void PlaceLandscape()
 	{
 		FollowFinger = false;
-		if ((double)Input.mousePosition.y < (double)Screen.height * 0.5)
+		if (Input.mousePosition.y < Screen.height * MinDropHeight)
 		{
 			ReturnCard();
 			return;
 		}
-		float[] array = new float[4] { 0.25f, 0.5f, 0.75f, 1f };
 		base.transform.localPosition = new Vector3(StartPosition.x, StartPosition.y - 525f, StartPosition.z);
 		SLOTGameSingleton<SLOTAudioManager>.GetInstance().PlaySound(audioMgr.GetComponent<AudioSource>(), SummonSound, true, false, SLOTAudioManager.AudioType.SFX);
 		SLOTGameSingleton<SLOTAudioManager>.GetInstance().PlaySound(audioMgr.GetComponent<AudioSource>(), PlaceCardSounds[KFFRandom.GetRandomIndex(PlaceCardSounds.Length)], true, false, SLOTAudioManager.AudioType.SFX);
 		bool flag = false;
-		for (int i = 0; i < 4; i++)
+		int lane = NearestFreeLane(Input.mousePosition.x);
+		if (lane >= 0)
 		{
-			if (!(Input.mousePosition.x < (float)Screen.width * array[i]))
+			GameInstance.SetLandscape(PlayerType.User, lane, CurrentType);
+			landscapeMgr.UpdateLandscapes();
+			landscapeMgr.populatedLandscapeCount++;
+			if (landscapeMgr.populatedLandscapeCount == 4)
 			{
-				continue;
+				landscapeMgr.ReadyButton.SendMessage("OnClick", SendMessageOptions.DontRequireReceiver);
+				TutorialMonitor.Instance.TriggerTutorial(TutorialTrigger.StartBottleSpin);
 			}
-			if (GameInstance.GetLandscapeType(PlayerType.User, i) == LandscapeType.None)
-			{
-				GameInstance.SetLandscape(PlayerType.User, i, CurrentType);
-				landscapeMgr.UpdateLandscapes();
-				landscapeMgr.populatedLandscapeCount++;
-				if (landscapeMgr.populatedLandscapeCount == 4)
-				{
-					landscapeMgr.ReadyButton.SendMessage("OnClick", SendMessageOptions.DontRequireReceiver);
-					TutorialMonitor.Instance.TriggerTutorial(TutorialTrigger.StartBottleSpin);
-				}
-				flag = true;
-			}
-			else
-			{
-				base.transform.localPosition = new Vector3(StartPosition.x, StartPosition.y, StartPosition.z);
-			}
-			break;
+			flag = true;
 		}
 		if (flag)
 		{
@@ -131,6 +122,33 @@ public class CWLandscapeCardDragOld : MonoBehaviour
 		{
 			ReturnCard();
 		}
+	}
+
+	private int NearestFreeLane(float screenX)
+	{
+		int nearest = -1;
+		float nearestDistance = float.MaxValue;
+		for (int i = 0; i < 4; i++)
+		{
+			float distance = Mathf.Abs(LaneScreenX(i) - screenX);
+			if (distance < nearestDistance && GameInstance.GetLandscapeType(PlayerType.User, i) == LandscapeType.None)
+			{
+				nearest = i;
+				nearestDistance = distance;
+			}
+		}
+		return nearest;
+	}
+
+	/// Where the lane is on screen. On wide phones the lanes are nowhere near the quarters of the screen.
+	private float LaneScreenX(int lane)
+	{
+		CWPlayerHandsController hands = CWPlayerHandsController.GetInstance();
+		if (hands != null && hands.laneColliders != null && lane < hands.laneColliders.Length && hands.laneColliders[lane] != null)
+		{
+			return GameCamera.WorldToScreenPoint(hands.laneColliders[lane].transform.position).x;
+		}
+		return Screen.width * (lane + 0.5f) / 4f;
 	}
 
 	private IEnumerator PlayFadingTweens()

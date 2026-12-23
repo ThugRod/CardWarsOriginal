@@ -29,8 +29,22 @@ public class TFWebFileServer
 		this.cookies = cookies;
 	}
 
+	private static void FailRequest(FileCallbackHandler callback, object userData)
+	{
+		TFWebFileResponse response = new TFWebFileResponse();
+		response.StatusCode = HttpStatusCode.ServiceUnavailable;
+		response.NetworkDown = true;
+		response.UserData = userData;
+		callback(response);
+	}
+
 	public void GetFile(string uri, WebHeaderCollection headers, FileCallbackHandler callback, object userData = null)
 	{
+		if (!SQSettings.Online)
+		{
+			FailRequest(callback, userData);
+			return;
+		}
 		TFUtils.DebugLog("Getting file " + uri);
 		using (TFWebClient tFWebClient = new TFWebClient(cookies))
 		{
@@ -51,6 +65,7 @@ public class TFWebFileServer
 			catch (Exception message)
 			{
 				TFUtils.DebugLog(message);
+				FailRequest(callback, userData);
 			}
 		}
 	}
@@ -86,6 +101,11 @@ public class TFWebFileServer
 
 	public void SaveFile(string uri, string contents, WebHeaderCollection headers, FileCallbackHandler callback, object userdata = null)
 	{
+		if (!SQSettings.Online)
+		{
+			FailRequest(callback, userdata);
+			return;
+		}
 		using (TFWebClient tFWebClient = new TFWebClient(cookies))
 		{
 			tFWebClient.NetworkError += OnNetworkError;
@@ -126,6 +146,7 @@ public class TFWebFileServer
 			catch (Exception ex)
 			{
 				TFUtils.ErrorLog("TFWebFileServer.SaveFile:  corrupt data " + ex.ToString());
+				FailRequest(callback, userdata);
 			}
 		}
 	}
@@ -236,6 +257,10 @@ public class TFWebFileServer
 
 	public void DeleteFile(string uri, WebHeaderCollection headers, FileCallbackHandler callback, object userData = null)
 	{
+		if (!SQSettings.Online)
+		{
+			return;
+		}
 		TFUtils.DebugLog("Deleting file " + uri, "saveload");
 		HttpWebRequest httpWebRequest = (HttpWebRequest)WebRequest.Create(new Uri(uri));
 		httpWebRequest.Method = "DELETE";

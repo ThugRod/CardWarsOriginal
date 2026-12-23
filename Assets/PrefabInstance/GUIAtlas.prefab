@@ -691,6 +691,42 @@ MonoBehaviour:
     paddingRight: 0
     paddingTop: 0
     paddingBottom: 0
+  - name: HUD_PlayerInfo_NoHearts
+    outer:
+      serializedVersion: 2
+      x: 1233
+      y: 1648
+      width: 314
+      height: 97
+    inner:
+      serializedVersion: 2
+      x: 1383
+      y: 1648
+      width: 32
+      height: 97
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: HUD_PlayerInfo_End
+    outer:
+      serializedVersion: 2
+      x: 1717
+      y: 1648
+      width: 18
+      height: 97
+    inner:
+      serializedVersion: 2
+      x: 1717
+      y: 1648
+      width: 18
+      height: 97
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
   - name: Icon_CardBlack
     outer:
       serializedVersion: 2

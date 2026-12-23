@@ -1,7 +1,7 @@
 <entries>
 <entry name="!!Sidequest_Toobs_01">Tubes! Tubes! All our Tubes got scared and ran off. Please help us find our 32 Tubes!</entry>
 <entry name="!!Sidequest_Fezz_01">Help! Some crazy guy with a oven mitt just ran through here. He ran off with my hats. How many hats? There were 16 of them. If you return my hats I will give you nifty reward.</entry>
-<entry name="!!I_0_INFOBAR_HOLIDAY">Every day get a free gift from the &quot;Merry Holiday Box&quot;!</entry>
+<entry name="!!I_0_INFOBAR_HOLIDAY">Explore the dungeons for tougher battles and rare rewards!</entry>
 <entry name="!!FC_EL_FISTO_COMPLETE">You win. Here take my precious rare card. El Fisto has had enough.</entry>
 <entry name="!!F_LEADERBOARDS_WINS">Wars won:</entry>
 <entry name="!!C_0_CARDBOX">Card Box</entry>
@@ -128,7 +128,7 @@ Save</entry>
 <entry name="!!A_1_RESOLUTION">Resolution</entry>
 <entry name="!!C_0_CRAFTCARDS">Craft Cards</entry>
 <entry name="!!1B_TOU">Terms of Use</entry>
-<entry name="!!D_0_INFOBAR">Purchase Gems, Inventory space, and refill your Heart Energy</entry>
+<entry name="!!D_0_INFOBAR">Cards piling up? Get more inventory space here!</entry>
 <entry name="!!D_0_INVENTORY">Increase 
 Inventory</entry>
 <entry name="!!SUB_OUT_OF_CARDS"></entry>
@@ -140,7 +140,7 @@ Try it on now! It gets put back in the closet after the holidays!!!</entry>
 <entry name="!!FORMAT_TEST_RESULT">Test result : {0}</entry>
 <entry name="!!F_0_SINGLEPLAYER">Quests</entry>
 <entry name="!!E_2_INFOBAR">Tap to reveal your prize!</entry>
-<entry name="!!I_4_DUNGEON">Daily Dungeons of Doom</entry>
+<entry name="!!I_4_DUNGEON">Dungeons of Doom</entry>
 <entry name="!!DAILY_GIFT_COINS">Coins!</entry>
 <entry name="!!CONFIRM_CLOUD_LOAD">All progress in your current savegame will be overwritten with the cloud savegame. Continue?</entry>
 <entry name="!!D_2_INFOBAR__AMAZON">Gem bundles cost real money, and purchases will be charges to your Amazon account</entry>
@@ -154,7 +154,7 @@ Try it on now! It gets put back in the closet after the holidays!!!</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER12">NAT punchthrough not needed</entry>
 <entry name="!!FORMAT_PLAYER_GOES_FIRST">{0} goes first!</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER7">Limited NAT punchthrough capabilities. Cannot connect to all types of NAT servers. Running a server is ill advised as not everyone can connect.</entry>
-<entry name="!!GEMS">Gems</entry>
+<entry name="!!GEMS">Coins</entry>
 <entry name="!!A_0_SCREENNAME">OPTIONS</entry>
 <entry name="!!TAP_CREATURE_TO_BLOCK_FLOOP">Tap a creature to block floop!</entry>
 <entry name="!!CARDS_WON">Cards Won:</entry>
@@ -252,7 +252,7 @@ Please update Card Wars to the latest version
 <entry name="!!Sidequest_PartyGod_02">Huh? Oh hey you found the ICE. Great work, can’t have a party without ICE. Here’s your invite, I wrote it on the back of a card. Gotta run, Rawk on!</entry>
 <entry name="!!PARTY_DESC_SWAMP">Swamp Cards 5x chance to drop in Algebraic Chest
 [FFEA00]Featuring: Dr. Death, Mama Spider, Dark Angel, Red Eyeling, Tree of Underneath, and more</entry>
-<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Only {0} coins to open. Wanna go for it?</entry>
+<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">You need {0} coins to open this chest.</entry>
 <entry name="!!TOURNAMENT_NAME_01">Black Card Tournament</entry>
 <entry name="!!TOURNAMENT_NAME_02">Black Card Tournament</entry>
 <entry name="!!TOURNAMENT_NAME_03">Black Card Tournament</entry>
@@ -334,13 +334,13 @@ But El Fisto will return!</entry>
 [FFEA00]Featuring: Mud Angel, Fummy, Sand Knight, Sandy, Lost Golem, Pieclops, Wall Of Sand, and more.</entry>
 <entry name="!!PARTY_DESC_HOLIDAY">Limited Time Holiday Creatures and Buildings in the Holiday Chest!
 [FFEA00]Featuring: Pea Soup Barfer, Paladim, Rainbow Gnome, Wall of Chocolate, and more!</entry>
-<entry name="!!TIP_Battle_End_009">Got too many cards? Use a gem to increase your inventory space.</entry>
+<entry name="!!TIP_Battle_End_009">Got too many cards? Use coins to increase your inventory space.</entry>
 <entry name="!!F_4_ComingSoon">Coming Soon!</entry>
 <entry name="!!PARTY_HEADER_HOLIDAY">Holiday Festival is LIVE!</entry>
 <entry name="!!PARTY_DESC_RARE">3x chance for rarity 4 and 5 star cards in Algebraic Chest.
 [FFEA00]Includes creatures, buildings, and spells.
 Top notch cards like: Corn Lord, Woadic Chief, Mother Fluff Bucket, Pieclops, Rainbow Barfer, and The Mariachi and more</entry>
-<entry name="!!TIP_Battle_End_010">If you lose a battle, don&apos;t be afraid to use a gem to resurrect and reshuffle your deck.</entry>
+<entry name="!!TIP_Battle_End_010">If you lose a battle, you can spend 500 coins to resurrect and reshuffle your deck.</entry>
 <entry name="!!Sidequest_VDay_03">Lonely, oh so lonely. I am so sick of being lonely when will this never end? We didn’t get the 12 princesses in time… sigh. You should go. I need some alone time.</entry>
 <entry name="!!FC_EL_FISTO_ROUND">Round &lt;val&gt;</entry>
 <entry name="!!I_1_DAILYGIFT">Daily Gift</entry>
@@ -378,11 +378,11 @@ With Gifts and Stuff Every Day!</entry>
 <entry name="!!2_FORCED_UPDATE">New version available - tap to go to store!</entry>
 <entry name="!!PARTY_HEADER_PLAINS">Plains Party is LIVE!</entry>
 <entry name="!!CLEAR">CLEAR!</entry>
-<entry name="!!I_0_INFOBAR">Every day get a free gift from the &quot;Daily Gift Box&quot;!</entry>
+<entry name="!!I_0_INFOBAR">Explore the dungeons for tougher battles and rare rewards!</entry>
 <entry name="!!DRINK_UP_DWEEB">Drink up, Dweeb!</entry>
-<entry name="!!TIP_Battle_End_002">Earn 3 Stars on a previously beaten Quest to get a free gem!</entry>
+<entry name="!!TIP_Battle_End_002">Earn all 3 Stars on a Quest for a 500 coin bonus!</entry>
 <entry name="!!TIP_Battle_End_003">Super rare, awesomely powerful Hero cards may be found in Algebraic Chests.</entry>
-<entry name="!!TIP_Battle_End_004">Heart Energy regenerates over time. Come back when its full or use a gem to refill!</entry>
+<entry name="!!TIP_Battle_End_004">Stuck on a Quest? Replay earlier ones as often as you like to win cards and coins.</entry>
 <entry name="!!D_3_CARDBOX_NOT_ENOUGH_GEMS">Not enough gems!</entry>
 <entry name="!!TIP_Battle_End_006">Rainbow Creatures may be played on any landscape! But their stats are much lower.</entry>
 <entry name="!!TIP_Battle_End_007">Need more coins? Sell some cards or replay previous quests to earn some dough!</entry>
@@ -403,7 +403,7 @@ for new updates all year!</entry>
 <entry name="!!LOCAL_NOTIFICATION_FREE_DAILYGIFT">Oh Snap! Don’t forget to pick up your daily gift in Card Wars!</entry>
 <entry name="!!KEY_RING_CHRISTMAS_INFO">The super special Holiday Key lets you open the Holiday Chest!</entry>
 <entry name="!!TIP_Battle_End_011">Hero abilities have turn timers. You have to play a number of turns in the battle before you can use it.</entry>
-<entry name="!!TIP_Battle_End_012">Beating a Heart Quest for the first time will refill your Heart Energy to full!</entry>
+<entry name="!!TIP_Battle_End_012">Every Dungeon is open every day. Dive in whenever you want a tougher fight!</entry>
 <entry name="!!TIP_Battle_End_013">Attack your opponents by putting creatures in undefended lanes.  Empty Lanes =  Direct Damage</entry>
 <entry name="!!TIP_Battle_End_014">Replay Quests to craft as many cards as you can at the Forge. </entry>
 <entry name="!!TIP_Battle_End_015">Take a break once in a while and chillax! </entry>
@@ -502,7 +502,7 @@ But there’s still Gifts Yo!</entry>
 <entry name="!!DISCARD_PILE_PLAYER">Player&apos;s Discard Pile</entry>
 <entry name="!!D_3_DESC1">Use 1 Gem to</entry>
 <entry name="!!D_3_DESC2">Use 1 Gem to increase your Card Inventory size by 5</entry>
-<entry name="!!I_0_INFOBAR_HALLOWEEN">Every day get a free gift from the &quot;Haunted Pumpy-kan&quot;!</entry>
+<entry name="!!I_0_INFOBAR_HALLOWEEN">Explore the dungeons for tougher battles and rare rewards!</entry>
 <entry name="!!D_MARKET_INVENTORYINCREASE">Your Inventory has been increased by [FFFF00]5
 [FFFFFF]Your inventory is now [FFFF00]{0}</entry>
 <entry name="!!PARTY_HEADER_SWAMP">Swamp Shindig is LIVE!</entry>
@@ -522,7 +522,7 @@ But there’s still Gifts Yo!</entry>
 <entry name="!!Sidequest_MarshallLee_02">You’re back, and you’re done? Let me see how it turned out. Hmm… That’s so cool. Incredible, the CANDYR card is at its full potential. That’s one hot card! Congratulations this is one cool card.</entry>
 <entry name="!!F_4_HOWTOPLAY">How To Play</entry>
 <entry name="!!F_4_THIRDPRIZE">Additional Prize:</entry>
-<entry name="!!GEM">Gem</entry>
+<entry name="!!GEM">Coin</entry>
 <entry name="!!D_MARKET_STAMINARESTORED">Hearts have been restored!</entry>
 <entry name="!!FORMAT_CREATE_NEW_USER">Creating new user &quot;{0}&quot;</entry>
 <entry name="!!COMPUTING_REWARDS">Computing rewards</entry>
@@ -561,7 +561,7 @@ I need princesses, 12 of them. In return I will give you this ultra rare card. D
 <entry name="!!CONFIRM_GATCHACHOOSECHEST_GEMS_PREMIUM">Only {0} gem(s) to open!  Cards with Rarity of 3 Stars + are Guaranteed! </entry>
 <entry name="!!_NOT_ENOUGH_MAX_STAMINA">Not enough Hearts, kiddo!</entry>
 <entry name="!!Thursday_Dungeon_Info">Get your Cotton Cards here!</entry>
-<entry name="!!F_0_INFOBAR">Tap to continue your quest or challenge people online!</entry>
+<entry name="!!F_0_INFOBAR">Tap to continue your quest!</entry>
 <entry name="!!INSTRUCTIONLABEL_P2BATTLE">Player 2 Battle Phase!</entry>
 <entry name="!!ERROR_SELLING_MULTIPLE_CARDS">Selling {0} cards would leave less than {1} cards in your inventory</entry>
 <entry name="!!CONNECTIVITYCONTROLLER_TESTSTATUS">Testing network connection capabilities.</entry>
@@ -569,14 +569,14 @@ I need princesses, 12 of them. In return I will give you this ultra rare card. D
 <entry name="!!6_NOTIFICATIONS_NOUPDATES">No Updates</entry>
 <entry name="!!A_1_RESOLUTION_LOW">Low</entry>
 <entry name="!!DAYS_CLAIMED">Days Claimed</entry>
-<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Only {0} coins to open!  Cards that can be used for crafting can be found here!  </entry>
+<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Only {0} coins to open!  Cards with Rarity of 3 Stars + are Guaranteed! </entry>
 <entry name="!!SUB_ALGEBRAIC"></entry>
 <entry name="!!DUNGEON_INFOPANEL">Dungeon info goes here!</entry>
 <entry name="!!FC_EL_FISTO_Card">Algebraic Rare Card Chance</entry>
-<entry name="!!DAILY_GIFT_GEMS">Gems!</entry>
+<entry name="!!DAILY_GIFT_GEMS">Coins!</entry>
 <entry name="!!STATUS_READY">READY</entry>
 <entry name="!!I_1_REMAININGTIME">Free gift in:</entry>
-<entry name="!!Sidequest_Newt_02b">BOOTS! BOOTS! I need them. Here take these Gems and leave me with my new BOOTS.</entry>
+<entry name="!!Sidequest_Newt_02b">BOOTS! BOOTS! I need them. Here take these coins and leave me with my new BOOTS.</entry>
 <entry name="!!PARTY_HEADER_GOLD">Gold Gala is LIVE!</entry>
 <entry name="!!6_NOTIFICATIONS_RANK_CHANGED">Your rank has changed.</entry>
 <entry name="!!CARD">card</entry>
@@ -591,4 +591,15 @@ No Gems were spent.</entry>
 <entry name="!!CLOUD_SAVE_SUCCESS">Saved to cloud successfully.</entry>
 <entry name="!!Sidequest_MarshallLee_01">Oh hey. What’s up? Check this out, found this awesome Vampire card. Cool right? Well it gets much much cooler when it’s fully awake, think you can handle it? I need you to remind this little guy how to fight. Deploy it and win 20 matches, can you handle it? And one more thing, wrap it up by the end of the Halloween Event or else the little guy will never meet it’s full potential.</entry>
 <entry name="!!BUTTON_CRAFT">Craft</entry>
+<entry name="!!UPDATE_ASK">Card Wars {0} is out!
+Download size: {1} MB (Wi-Fi recommended)</entry>
+<entry name="!!UPDATE_INSTALL">Install</entry>
+<entry name="!!UPDATE_LATER">Later</entry>
+<entry name="!!UPDATE_CANCEL">Cancel</entry>
+<entry name="!!UPDATE_PROGRESS">Downloading... {0}%</entry>
+<entry name="!!UPDATE_PREPARING">Getting the update ready...</entry>
+<entry name="!!UPDATE_READY">The update is ready. Tap Install and confirm on the next screen. If your phone asks, allow Card Wars to install apps.</entry>
+<entry name="!!UPDATE_RESTART">Restarting...</entry>
+<entry name="!!UPDATE_FAILED">The update didn&apos;t work. Check your internet connection and free space, then try again.</entry>
+<entry name="!!UPDATE_MANUAL">The game can&apos;t update itself in this folder. Tap Install to download the new version with your browser.</entry>
 </entries>

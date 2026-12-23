@@ -12,8 +12,6 @@ public class YouGotThisController : MonoBehaviour
 
 	public const string CoinMarker = "Coins";
 
-	public const string HeartMarker = "Hearts";
-
 	private const string youGotThisLocKey = "!!I_3_YOUGOTTHIS";
 
 	public GameObject Card;
@@ -166,11 +164,8 @@ public class YouGotThisController : MonoBehaviour
 			PlayerInfoScript pinfo = PlayerInfoScript.GetInstance();
 			switch (item)
 			{
-			case "Hearts":
-				pinfo.Stamina += quantity;
-				break;
 			case "Gems":
-				pinfo.Gems += quantity;
+				pinfo.Coins += Economy.GemsToCoins(quantity);
 				break;
 			case "Coins":
 				pinfo.Coins += quantity;

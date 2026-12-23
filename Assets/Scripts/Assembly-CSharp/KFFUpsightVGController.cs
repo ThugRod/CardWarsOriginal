@@ -187,11 +187,10 @@ public class KFFUpsightVGController : MonoBehaviour
 			{
 				pInfo.IncOccuranceCounter(occuranceString);
 			}
-			pInfo.Gems += vg.Gems;
+			pInfo.Coins += Economy.GemsToCoins(vg.Gems);
 			pInfo.Coins += vg.Coins;
-			pInfo.Stamina += vg.Hearts;
 			pInfo.MaxInventory += vg.Inventory;
-			TFUtils.DebugLog(string.Format("RedeemVirtualGoods: pID: {0} gems: {1} coins: {2} stamina: {3} inventory: {4}", purchaseID, vg.Gems, vg.Coins, vg.Hearts, vg.Inventory), "upsight");
+			TFUtils.DebugLog(string.Format("RedeemVirtualGoods: pID: {0} gems: {1} coins: {2} inventory: {3}", purchaseID, vg.Gems, vg.Coins, vg.Inventory), "upsight");
 			if (vg.Cards.Any())
 			{
 				yield return StartCoroutine(AwardCards(vg));

@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using System.IO;
-using System.Runtime.InteropServices;
 using MiniJSON;
 using UnityEngine;
 
@@ -24,6 +23,18 @@ public class SQSettings
 
 	private static string bundleShortVersion;
 
+	/// False when server_settings.json has no server_url: the game then only uses the network to look for updates.
+	public static bool Online
+	{
+		get
+		{
+			return !string.IsNullOrEmpty(serverUrl);
+		}
+	}
+
+	/// The web folder with version.json and the downloads it describes. The game does not look for updates when it is empty.
+	public static string UpdateUrl { get; private set; }
+
 	public static string CDN_URL
 	{
 		get
@@ -44,11 +55,6 @@ public class SQSettings
 	{
 		get
 		{
-            string empty = string.Empty;
-            string streamingAssetsFile = TFUtils.GetStreamingAssetsFile("server_settings.json");
-            empty = ((!streamingAssetsFile.Contains("://")) ? File.ReadAllText(streamingAssetsFile) : getJsonPath(streamingAssetsFile));
-            Dictionary<string, object> dictionary = (Dictionary<string, object>)Json.Deserialize(empty);
-            serverUrl = (string)dictionary["server_url"];
             return serverUrl;
 		}
 	}
@@ -113,15 +119,6 @@ public class SQSettings
 	{
 	}
 
-	[DllImport("__Internal")]
-	private static extern string getBundleIdentifier();
-
-	[DllImport("__Internal")]
-	private static extern string getCFBundleVersion();
-
-	[DllImport("__Internal")]
-	private static extern string getCFBundleShortVersion();
-
 	private static string getJsonPath(string filePath)
 	{
 		WWW wWW = null;
@@ -137,10 +134,18 @@ public class SQSettings
 		TFUtils.DebugLog("Entering SQSettings Init()");
 		bundleIdentifier = "com.turner.cardwars";
 		string empty = string.Empty;
-		string streamingAssetsFile = TFUtils.GetStreamingAssetsFile("server_settings.json");
+		// Always the bundled file: patches downloaded from the old server must not override it.
+		string streamingAssetsFile = Path.Combine(TFUtils.GetStreamingAssetsPath(), "server_settings.json");
 		empty = ((!streamingAssetsFile.Contains("://")) ? File.ReadAllText(streamingAssetsFile) : getJsonPath(streamingAssetsFile));
 		Dictionary<string, object> dictionary = (Dictionary<string, object>)Json.Deserialize(empty);
 		serverUrl = (string)dictionary["server_url"];
+		object updateUrl;
+		UpdateUrl = (dictionary.TryGetValue("update_url", out updateUrl) ? (string)updateUrl : string.Empty);
+		if (!Online && Directory.Exists(TFUtils.GetPersistentAssetsPath()))
+		{
+			// Old downloaded game data would hide the data shipped with this version. Saves are stored elsewhere.
+			Directory.Delete(TFUtils.GetPersistentAssetsPath(), true);
+		}
 		cdnUrl = (string)dictionary["server_url"] + "/static/";
         manifestUrl = (string)dictionary["server_url"] + "/static/manifest.json";
         streamingAssetsFile = TFUtils.GetStreamingAssetsFile("global_settings.json");

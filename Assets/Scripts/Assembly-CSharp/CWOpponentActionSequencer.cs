@@ -160,11 +160,16 @@ public class CWOpponentActionSequencer : MonoBehaviour
 
 	private IEnumerator OpponentFloop(AIDecision Decision)
 	{
+		GameObject currentInstance = creatureMgr.Instances[(int)PlayerType.Opponent, Decision.LaneChoice.Index, (int)Decision.CardChoice.Form.Type];
+		if (currentInstance == null)
+		{
+			// The battle ended during this turn and its cards are already gone.
+			yield break;
+		}
 		if (floopPanelTween != null)
 		{
 			floopPanelTween.Play(true);
 		}
-		GameObject currentInstance = creatureMgr.Instances[(int)PlayerType.Opponent, Decision.LaneChoice.Index, (int)Decision.CardChoice.Form.Type];
 		floopActionMgr.anim = currentInstance.GetComponent<Animation>();
 		floopActionMgr.lane = Decision.LaneChoice.Index;
 		floopActionMgr.card = GameState.Instance.GetCard(PlayerType.Opponent, Decision.LaneChoice.Index, Decision.CardChoice.Form.Type);

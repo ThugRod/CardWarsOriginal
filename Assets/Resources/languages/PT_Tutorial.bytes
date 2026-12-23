@@ -147,4 +147,6 @@ Mas primeiro vamos pegar uma carta NOVA INCRÍVEL!</entry>
 <entry name="!!TUTORIAL_TEXT_A7.5">Ataque seu adversário colocando criaturas em pistas indefesas. Pistas vazias = Prejuízo certo!</entry>
 <entry name="!!TUTORIAL_TEXT_DEFEND">Defesa!</entry>
 <entry name="!!TUTORIAL_TEXT_C4">Você tem cartas demais no seu estoque! Venda ou misture cartas para se livrar de algumas.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES1">Bem-vindo a Card Wars! Primeiro, arraste suas cartas de paisagem para o tabuleiro. Cada pista só aceita cartas da mesma paisagem.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES2">A cada turno, gaste seus pontos de magia para jogar criaturas, construções e feitiços. As criaturas atacam o que estiver na pista em frente. Se ela estiver vazia, o herói inimigo leva o dano. Deixe-o com 0 para vencer!</entry>
 </entries>

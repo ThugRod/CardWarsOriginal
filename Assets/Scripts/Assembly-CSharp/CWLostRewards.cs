@@ -40,7 +40,7 @@ public class CWLostRewards : MonoBehaviour
 			{
 				LostXP.text = activeQuest.XPRewarded.ToString();
 			}
-			gemYouHave.text = string.Format(KFFLocalization.Get("!!BS_M_9_GEMS"), pInfo.Gems.ToString());
+			gemYouHave.text = string.Format(KFFLocalization.Get("!!BS_M_9_GEMS"), pInfo.Coins.ToString());
 		}
 	}
 

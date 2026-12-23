@@ -120,17 +120,13 @@ public class CWBattleEndRewardWinner : AsyncData<string>
 				QuestData lastClearedQuest = instance2.GetLastClearedQuest();
 				instance.Cleared = true;
 				Singleton<AnalyticsManager>.Instance.LogQuestWin();
-				instance2.mQuestMatchStats[activeQuest.QuestType].Wins++;
+				instance2.GetQuestMatchStats(activeQuest.QuestType).Wins++;
 				int questProgress = instance2.GetQuestProgress(activeQuest);
 				if (questProgress < 3)
 				{
 					if (questProgress == 0)
 					{
 						instance.NewlyCleared = true;
-						if ((bool)KFFRequestorController.GetInstance())
-						{
-							KFFRequestorController.GetInstance().RequestContent("game_levelend");
-						}
 						instance2.SetLastClearedQuest(activeQuest);
 					}
 					QuestConditionManager instance3 = QuestConditionManager.Instance;
@@ -140,11 +136,10 @@ public class CWBattleEndRewardWinner : AsyncData<string>
 						questProgress = instance2.IncQuestProgress(activeQuest);
 						if (questProgress == 3)
 						{
-							instance2.Gems++;
+							instance2.Coins += Economy.ThirdStarBonus;
 						}
 					}
 				}
-				instance.lastStamina = instance2.Stamina;
 				Process1PWinCommon(activeQuest, instance.NewlyCleared);
 			}
 		}
@@ -182,15 +177,10 @@ public class CWBattleEndRewardWinner : AsyncData<string>
 		}
 		instance.Coins += qd.CoinsRewarded;
 		instance.Coins += instance2.earnedCoin;
-		instance.Gems += instance2.earnedGem;
+		instance.Coins += Economy.GemsToCoins(instance2.earnedGem);
 		if (qd.LeaderAwarded != string.Empty && newlyCleared)
 		{
 			LeaderManager.Instance.AddNewLeaderIfUnique(qd.LeaderAwarded);
-		}
-		if (qd.StaminaAwarded != 0 && newlyCleared)
-		{
-			instance.Stamina_Max++;
-			instance.Stamina = Mathf.Max(instance.Stamina, instance.Stamina_Max);
 		}
 		SideQuestManager.Instance.OnBattleEndWinner(qd);
 	}

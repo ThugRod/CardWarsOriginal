@@ -6,14 +6,9 @@ public class CheatScript : MonoBehaviour
 
 	private void OnClick()
 	{
-		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		if (ID == 1)
+		if (Debug.isDebugBuild && ID == 1)
 		{
-			instance.Coins += 1000;
-		}
-		else if (ID == 2)
-		{
-			instance.Gems += 1000;
+			PlayerInfoScript.GetInstance().Coins += 1000;
 		}
 	}
 }

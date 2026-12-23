@@ -13,7 +13,6 @@ public class VirtualGoodsDataManager : ILoadable
 	{
 		ProductID = null,
 		Gems = 0,
-		Hearts = 0,
 		Coins = 0,
 		Inventory = 0,
 		OccuranceStrings = new List<string>(),
@@ -64,7 +63,6 @@ public class VirtualGoodsDataManager : ILoadable
 				{
 					ProductID = TFUtils.LoadString(dict, "ProductID_Android", null),
 					Gems = TFUtils.LoadInt(dict, "Gems", 0),
-					Hearts = TFUtils.LoadInt(dict, "Hearts", 0),
 					Coins = TFUtils.LoadInt(dict, "Coins", 0),
 					Inventory = TFUtils.LoadInt(dict, "Inventory", 0)
 				};

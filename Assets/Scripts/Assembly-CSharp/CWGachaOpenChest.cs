@@ -23,12 +23,11 @@ public class CWGachaOpenChest : MonoBehaviour
 		CWGachaController instance = CWGachaController.GetInstance();
 		PlayerInfoScript instance2 = PlayerInfoScript.GetInstance();
 		instance.SetWorldChestCollider(false);
-		if ((instance2.Gems >= instance.costGems && instance2.Coins >= instance.costCoins) || instance.OpenPremiumChestForFree || instance.OpenPremiumChestWithKey)
+		if (instance2.Coins >= instance.costCoins || instance.OpenPremiumChestForFree || instance.OpenPremiumChestWithKey)
 		{
 			if (!instance.OpenPremiumChestForFree && !instance.OpenPremiumChestWithKey)
 			{
 				instance2.Coins -= instance.costCoins;
-				instance2.Gems -= instance.costGems;
 			}
 			GachaManager instance3 = GachaManager.Instance;
 			PartyInfo currentPartyInfo = instance3.GetCurrentPartyInfo();

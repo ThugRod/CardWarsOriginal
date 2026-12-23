@@ -17,7 +17,7 @@ public class CWResurrectPlayer : MonoBehaviour
 	private void OnClick()
 	{
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		if (instance.Gems <= 0)
+		if (instance.Coins < Economy.ReviveCost)
 		{
 			noGemTween.SendMessage("OnClick");
 			return;

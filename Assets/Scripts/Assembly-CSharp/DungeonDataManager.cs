@@ -118,7 +118,7 @@ public class DungeonDataManager : ILoadable
 				continue;
 			}
 			bool locked = dungeonData2.Quests.Count != 0;
-			dungeonData2.AppendQuest(questID, TFUtils.LoadInt(questDef, "heartCost"), locked);
+			dungeonData2.AppendQuest(questID, locked);
 			if (LoadingManager.ShouldYield())
 			{
 				yield return null;

@@ -31,7 +31,7 @@ uma paisagem personalizada!</entry>
 <entry name="!!BS_Q_FLOOP">Ativar FLOOP?</entry>
 <entry name="!!BS_M_5_PRIZE">Há algo para você!</entry>
 <entry name="!!BUTTON_CONTINUE">Continuar</entry>
-<entry name="!!BS_M_9_GEMS">Você possui {0} Joia(s) Mágica(s).</entry>
+<entry name="!!BS_M_9_GEMS">Você possui {0} moedas.</entry>
 <entry name="!!BS_M_12_PREFACE">Você tem:</entry>
 <entry name="!!BUTTON_NO">Não</entry>
 <entry name="!!BS_P_7_OUTOFCARDS_HEADER">Acabaram as Cartas!</entry>
@@ -71,14 +71,14 @@ uma paisagem personalizada!</entry>
 <entry name="!!LEVEL_TREEHOUSE">Casa na Árvore</entry>
 <entry name="!!BS_BUTTON_READY">Pronto</entry>
 <entry name="!!QM_M_HEADER">BLOQUEADO!</entry>
-<entry name="!!QM_L_HEADER">Você ganhou uma Pedra!</entry>
+<entry name="!!QM_L_HEADER">Você ganhou 500 moedas!</entry>
 <entry name="!!LEVEL_ICEKINGDOM">Reino Gelado</entry>
 <entry name="!!BS_P_4_REPLACE">Substituir</entry>
 <entry name="!!BS_M_3_DESC">Se sair agora, 
 perderá:</entry>
 <entry name="!!BS_B_4_BOTTLESPIN">Arraste o dedo para girar</entry>
 <entry name="!!BS_Q_12_HEADER">Render-se?</entry>
-<entry name="!!BS_M_10_HEADER">Joias esgotadas!</entry>
+<entry name="!!BS_M_10_HEADER">Não há moedas suficientes!</entry>
 <entry name="!!DM_BUTTON_SORT_CAPS">EMBARALHAR</entry>
 <entry name="!!DM_STATS_SPELLS">Magias</entry>
 <entry name="!!BS_N_0_NEXT">Avançar</entry>
@@ -94,26 +94,28 @@ perderá:</entry>
 <entry name="!!LEVEL_BEACH">Briga de Praia</entry>
 <entry name="!!BS_Q_12_DESC">Opa! Você tem certeza que quer se render e ser o bobão? Seremos derrotados!</entry>
 <entry name="!!DM_B_0_LEVEL">Nível:</entry>
-<entry name="!!BS_P_10_DESC">Comprar mais joias?</entry>
+<entry name="!!BS_P_10_DESC">Vença missões ou venda
+cartas para ganhar mais.</entry>
 <entry name="!!QM_N_HEADER">História concluída</entry>
 <entry name="!!BS_B_5_DRAGLANDSCAPE">Arraste qualquer carta para uma de suas paisagens</entry>
-<entry name="!!BS_M_10_BUY">Comprar?</entry>
+<entry name="!!BS_M_10_BUY">Vença missões ou venda
+cartas para ganhar mais.</entry>
 <entry name="!!QM_F_LEVEL">Nível</entry>
 <entry name="!!LEVEL_CAVE">Com Marceline</entry>
 <entry name="!!LEVEL_MARSH">Prados de Marshmallow</entry>
-<entry name="!!BS_P_10_HEADER">Joias esgotadas!</entry>
+<entry name="!!BS_P_10_HEADER">Não há moedas suficientes!</entry>
 <entry name="!!DM_C_0_INVENTORY">{0} em estoque</entry>
 <entry name="!!BS_M_0_QUESTID">Identidade da Missão</entry>
 <entry name="!!DM_B_0_DECKSIZE">Tamanho do baralho:</entry>
 <entry name="!!BS_M_12_LOOT">Colecionar!</entry>
 <entry name="!!QM_K_HEADER">Nova Carta Confeccionada!</entry>
 <entry name="!!DM_B_0_XP">Para o próximo:</entry>
-<entry name="!!BS_M_10_PREFACE">Você não possui nenhuma Joia Mágica!</entry>
+<entry name="!!BS_M_10_PREFACE">Você precisa de 500 moedas para isso!</entry>
 <entry name="!!QM_O_5_DESC">Volte quando tiver Ouro ou Pedras suficientes para lutar.</entry>
 <entry name="!!BS_Q_Activate">Ativar?</entry>
 <entry name="!!DM_STATS_CREATURES">Criaturas</entry>
 <entry name="!!DM_SORT_RARE">RARO</entry>
-<entry name="!!BS_M_6_SPEND">Gaste 1
+<entry name="!!BS_M_6_SPEND">Gaste 500
 
 para continuar</entry>
 <entry name="!!N_1_REVEAL_ALL">Revelar todas</entry>
@@ -161,7 +163,7 @@ todos seus amigos da Fábrica Kung Fu</entry>
 <entry name="!!BS_P_5_RETURNMAINMENU">Sair desta batalha?
 
 Você perderá todas as moedas, caixas e XP recolhidos, se voltar ao menu principal.</entry>
-<entry name="!!BS_M_9_CONTINUE">Usar 1 Joia Mágica para continuar?</entry>
+<entry name="!!BS_M_9_CONTINUE">Gastar 500 moedas para continuar?</entry>
 <entry name="!!DM_B_1_ERROR_TOO_MANY_DUPLICATES">Você possui muitas cartas duplicadas! Somente quatro cartas iguais são permitidas em um baralho.</entry>
 <entry name="!!DM_SORT_FACT">FATO</entry>
 <entry name="!!DM_BUTTON_CREATURES">Criaturas</entry>
@@ -169,7 +171,7 @@ Você perderá todas as moedas, caixas e XP recolhidos, se voltar ao menu princi
 <entry name="!!QM_F_PLAY">JOGAR!</entry>
 <entry name="!!BS_M_0_XPEARNED">Experiência obtida</entry>
 <entry name="!!M_1_DECK">BARALHO</entry>
-<entry name="!!BS_P_8_COST">1 joia que volta a ser embaralhada</entry>
+<entry name="!!BS_P_8_COST">500 moedas para embaralhar</entry>
 <entry name="!!BS_P_3_WARNING">Você não usou todos os seus Pontos Mágicos. Tem certeza?</entry>
 <entry name="!!BS_B_3_SPINDESC">Gire para saber quem vai primeiro.</entry>
 <entry name="!!QM_I_NEWHEROCARD">VOCÊ GANHOU UM CARTÃO NOVO HERÓI!</entry>
@@ -185,7 +187,7 @@ Você perderá todas as moedas, caixas e XP recolhidos, se voltar ao menu princi
 Essas são as regras.</entry>
 <entry name="!!BS_O_MAXHP">HP máximo é de</entry>
 <entry name="!!BS_M_1_MAP">MAPA</entry>
-<entry name="!!QM_L_DESC">Pedras podem ser usadas para aumentar seu estoque, para comprar cartas raras e muito mais!</entry>
+<entry name="!!QM_L_DESC">Moedas podem ser usadas para abrir baús, criar cartas, aumentar seu estoque e muito mais!</entry>
 <entry name="!!DM_B_1_CANCEL">Cancelar</entry>
 <entry name="!!Q_5_PERFECT">Perfeito!</entry>
 <entry name="!!BS_M_1_DECK">BARALHO</entry>

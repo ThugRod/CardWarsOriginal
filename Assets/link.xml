@@ -1,0 +1,5 @@
+<linker>
+	<!-- Card, leader and spell scripts are created by name from the JSON tables, so nothing references them directly. -->
+	<assembly fullname="Assembly-CSharp" preserve="all" />
+	<assembly fullname="Assembly-CSharp-firstpass" preserve="all" />
+</linker>

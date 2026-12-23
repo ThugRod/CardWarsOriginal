@@ -37,7 +37,14 @@ public class DungeonStageItem : MonoBehaviour
 	{
 		Stage = stage;
 		QuestData = QuestManager.Instance.GetDungeonQuest(stage.ID);
-		LabelGemCost.text = stage.HeartCost.ToString();
+		// This spot used to show the price in hearts.
+		LabelGemCost.text = KFFLocalization.Get("!!QM_F_PLAY");
+		LabelGemCost.transform.localScale = new Vector3(24f, 24f, 1f);
+		Transform heart = LabelGemCost.transform.parent.Find("Icon_BattleEnergy");
+		if (heart != null)
+		{
+			heart.gameObject.SetActive(false);
+		}
 		string text = KFFLocalization.Get("!!AREA_INDEX");
 		text = text.Split()[0];
 		LabelIndex.text = text + " " + stage.Index;
@@ -52,21 +59,16 @@ public class DungeonStageItem : MonoBehaviour
 
 	private void UpdateStatus()
 	{
-		bool flag = Stage.HeartCost > PlayerInfoScript.GetInstance().Stamina;
 		bool flag2 = LeaderManager.Instance.IsLeaderFromFC(QuestData.LeaderID);
 		Deck selectedDeckCopy = PlayerInfoScript.GetInstance().GetSelectedDeckCopy();
 		bool flag3 = selectedDeckCopy.Leader.Form.FCWorld != flag2;
-		StageUnavailable = Stage.Locked || flag || flag3;
+		StageUnavailable = Stage.Locked || flag3;
 		ButtonStart.SetActive(!Stage.Locked);
 		ButtonLocked.SetActive(Stage.Locked);
 		string key = "!!STATUS_READY";
 		if (Stage.Locked)
 		{
 			key = string.Empty;
-		}
-		else if (flag)
-		{
-			key = "!!_NOT_ENOUGH_MAX_STAMINA";
 		}
 		else if (flag3)
 		{

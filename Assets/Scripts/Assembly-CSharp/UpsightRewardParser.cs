@@ -13,7 +13,7 @@ public class UpsightRewardParser
 	{
 		_TokenDict.Add("coin", GiveCoin);
 		_TokenDict.Add("gem", GiveGem);
-		_TokenDict.Add("heart", GiveHeart);
+		_TokenDict.Add("heart", delegate { });
 		_TokenDict.Add("key", GiveKey);
 		_TokenDict.Add("card", GiveCard);
 	}
@@ -56,18 +56,7 @@ public class UpsightRewardParser
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 		if (!(instance == null))
 		{
-			instance.Gems += aQuantity;
-			instance.Save();
-			RewardList.Add(new _UpsightReward(aName, aQuantity));
-		}
-	}
-
-	private void GiveHeart(string aName, int aQuantity)
-	{
-		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		if (!(instance == null))
-		{
-			instance.Stamina += aQuantity;
+			instance.Coins += Economy.GemsToCoins(aQuantity);
 			instance.Save();
 			RewardList.Add(new _UpsightReward(aName, aQuantity));
 		}

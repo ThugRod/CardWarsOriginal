@@ -9,23 +9,11 @@ public class DetectCheater : MonoBehaviour
 	{
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 		bool cheater = false;
-		if (instance.Gems >= 0 && instance.GemsAccumulated < instance.Gems)
-		{
-			cheater = true;
-		}
 		if (instance.Coins >= 0 && instance.CoinsAccumulated < instance.Coins)
 		{
 			cheater = true;
 		}
-		if (instance.Gems >= 1000000)
-		{
-			cheater = true;
-		}
-		if (instance.Coins >= 1000000)
-		{
-			cheater = true;
-		}
-		if (instance.MaxInventory > CardBoxManager.Instance.MaxBoxCapacity || (instance.MaxInventory > ParametersManager.Instance.New_Player_Max_Inventory && instance.GemsAccumulated - instance.Gems == 0))
+		if (instance.MaxInventory > CardBoxManager.Instance.MaxBoxCapacity)
 		{
 			cheater = true;
 		}
@@ -60,9 +48,6 @@ public class DetectCheater : MonoBehaviour
 		stringBuilder.Append(instance.PlayerName);
 		stringBuilder.Append(instance.Coins.ToString());
 		stringBuilder.Append(instance.CoinsAccumulated.ToString());
-		stringBuilder.Append(instance.Gems.ToString());
-		stringBuilder.Append(instance.GemsAccumulated.ToString());
-		stringBuilder.Append(instance.Stamina_Max.ToString());
 		stringBuilder.Append(instance.MaxInventory.ToString());
 		stringBuilder.Append(instance.DeckManager.Serialize());
 		stringBuilder.Append(LeaderManager.Instance.Serialize());

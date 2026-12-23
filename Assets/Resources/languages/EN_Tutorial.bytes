@@ -147,4 +147,6 @@ But first lets go get an AWESOME NEW card!</entry>
 <entry name="!!TUTORIAL_TEXT_A7.5">Attack your Opponent by putting creatures in their undefended lanes. Empty Lanes = Direct Damage!</entry>
 <entry name="!!TUTORIAL_TEXT_DEFEND">Defend!</entry>
 <entry name="!!TUTORIAL_TEXT_C4">You have TOO MANY CARDS in your inventory! SELL or CRAFT cards to get rid of some.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES1">Welcome to Card Wars! First, drag your landscape cards onto the board. Each lane only takes cards that match its landscape.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES2">Each turn, spend your magic points to play Creatures, Buildings and Spells. Creatures attack whatever is in the lane across from them. An empty lane means the opposing Hero takes the damage. Get the other Hero to 0 to win!</entry>
 </entries>

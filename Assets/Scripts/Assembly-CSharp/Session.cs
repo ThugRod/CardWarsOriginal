@@ -89,7 +89,13 @@ public class Session : IDisposable
             //{
             //	flag2 = (bool)dictionary["success"];
             //}
-            if (!NetworkError || UsernameExists)
+            if (!SQSettings.Online)
+			{
+				// Carry on with whichever save was played last.
+				session.Server.SetLoggedOut();
+				session.ThePlayer = Player.LoadFromFilesystem();
+			}
+			else if (!NetworkError || UsernameExists)
 			{
 				if (Session.OnSessionUserLoginFail != null)
 				{
@@ -580,14 +586,15 @@ public class Session : IDisposable
 
 	private Version ProcessVersionData(string response)
 	{
-        char[] delimiterChar = {'.'};
-		string[] version = response.Split(delimiterChar);
-
-        return new Version(
-			int.Parse(version[0]),
-            int.Parse(version[1]),
-            int.Parse(version[2])
-			);
+		// Anything that isn't a version number must not stop the game from starting.
+		try
+		{
+			return new Version(response.Trim());
+		}
+		catch (Exception)
+		{
+			return new Version(0, 0, 0);
+		}
 	}
 
 	protected void ProcessAsyncResponses()
@@ -596,7 +603,12 @@ public class Session : IDisposable
 		{
 			return;
 		}
-		List<string> list = new List<string>(queuedResponses);
+		List<string> list;
+		lock (asyncFileRequests)
+		{
+			list = new List<string>(queuedResponses);
+			queuedResponses.Clear();
+		}
 		foreach (string item in list)
 		{
 			ProcessAsyncResponse(item);
@@ -728,6 +740,11 @@ public class Session : IDisposable
 
 	public bool UpdatePatching()
 	{
+		if (!SQSettings.Online)
+		{
+			_finishedPatching = true;
+			return false;
+		}
 		if (contentPatcher != null || ValidatingLastPatch)
 		{
 			return contentPatcher != null;

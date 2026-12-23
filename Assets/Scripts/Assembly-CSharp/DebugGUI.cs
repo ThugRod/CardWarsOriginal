@@ -100,32 +100,6 @@ public class DebugGUI : MonoBehaviour
 		}
 		GUILayout.EndHorizontal();
 		GUILayout.BeginHorizontal();
-		if (GUILayout.Button("Restore Stamina", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
-		{
-			if (instance == null)
-			{
-				instance = DebugFlagsScript.GetInstance();
-			}
-			PlayerInfoScript instance4 = PlayerInfoScript.GetInstance();
-			instance4.Stamina = Mathf.Max(instance4.Stamina_Max, instance4.Stamina);
-		}
-		if (GUILayout.Button("Clear stamina", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
-		{
-			PlayerInfoScript instance5 = PlayerInfoScript.GetInstance();
-			instance5.Stamina = 0;
-		}
-		if (GUILayout.Button("+10 max stamina", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
-		{
-			PlayerInfoScript instance6 = PlayerInfoScript.GetInstance();
-			instance6.Stamina_Max += 10;
-		}
-		if (GUILayout.Button("+10 stamina", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
-		{
-			PlayerInfoScript instance7 = PlayerInfoScript.GetInstance();
-			instance7.Stamina += 10;
-		}
-		GUILayout.EndHorizontal();
-		GUILayout.BeginHorizontal();
 		if (GUILayout.Button("+1000 XP", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
 		{
 			PlayerInfoScript instance8 = PlayerInfoScript.GetInstance();
@@ -260,24 +234,6 @@ public class DebugGUI : MonoBehaviour
 		int num2 = buttonWidth;
 		DebugFlagsScript instance = DebugFlagsScript.GetInstance();
 		GUILayout.BeginHorizontal();
-		if (GUILayout.Button("0 Gems", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
-		{
-			PlayerInfoScript instance2 = PlayerInfoScript.GetInstance();
-			instance2.Gems = 0;
-		}
-		if (GUILayout.Button("+10 Gems", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
-		{
-			PlayerInfoScript.GetInstance().Gems += 10;
-		}
-		if (GUILayout.Button("-10 Gems", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
-		{
-			PlayerInfoScript instance3 = PlayerInfoScript.GetInstance();
-			instance3.Gems -= 10;
-			if (instance3.Gems < 0)
-			{
-				instance3.Gems = 0;
-			}
-		}
 		if (GUILayout.Button("Purchase VG", GUILayout.Width(typeWidth), GUILayout.Height(defaultHeight)))
 		{
 			KFFUpsightVGController.GetInstance().DebugRedeemVirtualGoods();

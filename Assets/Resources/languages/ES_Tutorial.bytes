@@ -140,4 +140,6 @@ Pero volvamos al menú principal ¡para conseguir una NUEVA carta!</entry>
 <entry name="!!TUTORIAL_TEXT_A7.5">Ataca a tu oponente poniendo criaturas en sus carriles indefensos. Carriles vacíos = ¡Daño directo!</entry>
 <entry name="!!TUTORIAL_TEXT_DEFEND">¡Defensa!</entry>
 <entry name="!!TUTORIAL_TEXT_C4">¡Tienes demasiadas cartas en tu inventario! Vende o fusiona cartas para hacer espacio.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES1">¡Bienvenido a Card Wars! Primero, arrastra tus cartas de paisaje al tablero. Cada línea solo admite cartas de su mismo paisaje.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES2">En cada turno, gasta tus puntos de magia para jugar criaturas, edificios y hechizos. Las criaturas atacan lo que haya en la línea de enfrente. Si está vacía, el daño lo recibe el héroe rival. ¡Déjalo a 0 para ganar!</entry>
 </entries>

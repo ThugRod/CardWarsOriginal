@@ -72,11 +72,11 @@ public class CWMapQuestInfo : MonoBehaviour
 				uISprite.enabled = !flag;
 				break;
 			case "Star3_BG":
-				uISprite.enabled = !flag;
+				// A gem behind the third star, from when it paid out gems.
+				uISprite.enabled = false;
 				break;
 			}
 		}
-		string text = currentQuest.StaminaCost.ToString();
 		UILabel[] componentsInChildren2 = GetComponentsInChildren<UILabel>(true);
 		UILabel[] array2 = componentsInChildren2;
 		foreach (UILabel uILabel in array2)
@@ -84,10 +84,6 @@ public class CWMapQuestInfo : MonoBehaviour
 			if (uILabel.name == "Level")
 			{
 				uILabel.text = currentQuest.QuestLabel;
-			}
-			if (uILabel.name == "Stamina")
-			{
-				uILabel.text = text;
 			}
 			if (uILabel.name == "QuestInfo")
 			{

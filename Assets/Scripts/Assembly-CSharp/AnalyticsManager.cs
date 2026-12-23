@@ -50,8 +50,6 @@ public class AnalyticsManager : Singleton<AnalyticsManager>
 
 	private const string EVENT_LEADER_EQUIPPED = "leader_equipped";
 
-	private const string EVENT_STAMINA_CONSUMED = "stamina_consumed";
-
 	private const string EVENT_PATH_UNLOCKED = "path_unlocked";
 
 	private const string EVENT_FC_DEMO_START = "demo_start";
@@ -240,18 +238,6 @@ public class AnalyticsManager : Singleton<AnalyticsManager>
 				LogEvent(categories, "Total_Coins", instance.CoinsAccumulated, 0);
 				LogEvent(categories, "Coins", instance.Coins, 0);
 			}
-		}
-	}
-
-	public void LogStaminaConsumed(string consumeContext, int staminaCost, int staminaCurr, int staminaMax, int questId = 255)
-	{
-		if (!TurnOff)
-		{
-			Dictionary<string, object> dictionary = new Dictionary<string, object>();
-			dictionary["stamina_max"] = staminaMax;
-			dictionary["stamina_cost"] = staminaCost;
-			string[] categories = new string[3] { "meta_game", "stamina_consumed", null };
-			LogEvent(categories, "Consume_" + consumeContext, staminaCurr, questId, dictionary);
 		}
 	}
 
@@ -457,11 +443,6 @@ public class AnalyticsManager : Singleton<AnalyticsManager>
 		dictionary["card_rarity_avg"] = num3;
 		dictionary["card_rarity_avg"] = num3;
 		LogPurchase("PAY_Quest_Resurrect", "ResurrectPurchase", dictionary);
-	}
-
-	public void LogRechargePurchase()
-	{
-		LogPurchase("PAY_Recharge", "RechargePurchase");
 	}
 
 	public void LogBoxSpacePurchase()

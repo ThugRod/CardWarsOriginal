@@ -20,12 +20,8 @@ public class SearchOpponentAfterPaying : AsyncData<string>
 	private void OnClick()
 	{
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		if (instance.Gems >= 1)
+		if (instance.Coins >= RankManager.Instance.FindRank(instance.DeckManager.GetHighestLeaderRank()).PVPSearchCostCoins)
 		{
-			instance.Gems--;
-			instance.Coins += RankManager.Instance.FindRank(instance.DeckManager.GetHighestLeaderRank()).PVPSearchCostCoins;
-			instance.Save();
-			Singleton<AnalyticsManager>.Instance.LogDeckFindWarOpponentPurchase(1, 0);
 			global::Multiplayer.Multiplayer.GetRank(SessionManager.GetInstance().theSession, false, StringCallback);
 			SearchOpponent.SendMessage("OnClick", SendMessageOptions.DontRequireReceiver);
 		}

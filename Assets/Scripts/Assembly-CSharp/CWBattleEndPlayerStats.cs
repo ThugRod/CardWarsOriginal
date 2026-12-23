@@ -11,10 +11,6 @@ public class CWBattleEndPlayerStats : MonoBehaviour
 
 	public UILabel staminaLabel;
 
-	public UIFilledSprite staminaBar;
-
-	public UILabel staminaTimer;
-
 	public UILabel rankLabel;
 
 	public UILabel coinLabel;
@@ -68,19 +64,8 @@ public class CWBattleEndPlayerStats : MonoBehaviour
 
 	private void Initialize()
 	{
-		int stamina_Max = pInfo.Stamina_Max;
-		int stamina = pInfo.Stamina;
-		staminaBar.fillAmount = stamina / stamina_Max;
-		staminaLabel.text = stamina + "/" + pInfo.Stamina_Max;
-		if (pInfo.Stamina < pInfo.Stamina_Max)
-		{
-			TimeSpan timeSpanRemaining = StaminaTimerController.GetInstance().GetTimeSpanRemaining();
-			staminaTimer.text = string.Format("{0:d}:{1:d2}", timeSpanRemaining.Minutes, timeSpanRemaining.Seconds);
-		}
-		else
-		{
-			staminaTimer.text = KFFLocalization.Get("!!G_STAMINA_FULL");
-		}
+		// The scene has "5/5" typed into it.
+		staminaLabel.text = string.Empty;
 		try
 		{
 			Deck currentDeck = GetCurrentDeck();
@@ -116,7 +101,6 @@ public class CWBattleEndPlayerStats : MonoBehaviour
 		}
 		inventoryMaxLabel.text = pInfo.MaxInventory.ToString();
 		coinLabel.text = pInfo.Coins.ToString();
-		gemLabel.text = pInfo.Gems.ToString();
 		NumTrophies.text = pInfo.TotalTrophies.ToString();
 	}
 
@@ -128,7 +112,6 @@ public class CWBattleEndPlayerStats : MonoBehaviour
 		ssHP = ssleaderCard.HP;
 		ssRank = ssleaderCard.Rank;
 		ssCoin = pInfo.Coins;
-		ssGem = pInfo.Gems;
 		ssNumStars = ((GameState.Instance.BattleResolver == null) ? pInfo.GetQuestProgress(pInfo.GetCurrentQuest()) : GameState.Instance.BattleResolver.questStars);
 	}
 

@@ -1,7 +1,7 @@
 <entries>
 <entry name="!!Sidequest_Toobs_01">¡Tubos! ¡Tubos! Todos nuestros Tubos se asustaron y huyeron. ¡Por favor, ayúdanos a encontrar a nuestros 32 Tubos!</entry>
 <entry name="!!Sidequest_Fezz_01">¡Ayuda! Un loquito con un guante para horno acaba de pasar corriendo por aquí. Se escapó con mis sombreros. ¿Cuántos sombreros? Había 16 en total. Si me devuelves los sombreros, te daré una recompensa estupenda.</entry>
-<entry name="!!I_0_INFOBAR_HOLIDAY">¡Recibe todos los días un regalo gratis de la &quot;Caja Felices Fiestas&quot;!</entry>
+<entry name="!!I_0_INFOBAR_HOLIDAY">¡Explora los calabozos: combates más difíciles y recompensas poco comunes!</entry>
 <entry name="!!FC_EL_FISTO_COMPLETE">Ganaste. Toma, ten mi carta valiosa y poco común. El Puño ya tuvo suficiente.</entry>
 <entry name="!!F_LEADERBOARDS_WINS">Guerras ganadas:</entry>
 <entry name="!!C_0_CARDBOX">Caja de cartas</entry>
@@ -127,7 +127,7 @@ el servidor</entry>
 <entry name="!!A_1_RESOLUTION">Resolución</entry>
 <entry name="!!C_0_CRAFTCARDS">Fusionar cartas</entry>
 <entry name="!!1B_TOU">Términos de Uso</entry>
-<entry name="!!D_0_INFOBAR">Comprar gemas, espacio de inventario, y recargar la energía del corazón</entry>
+<entry name="!!D_0_INFOBAR">¿Demasiadas cartas? ¡Consigue más espacio de inventario aquí!</entry>
 <entry name="!!D_0_INVENTORY">Aumentar
 inventario</entry>
 <entry name="!!SUB_OUT_OF_CARDS">SIN CARTAS</entry>
@@ -139,7 +139,7 @@ inventario</entry>
 <entry name="!!FORMAT_TEST_RESULT">Resultado de la prueba: {0}</entry>
 <entry name="!!F_0_SINGLEPLAYER">Misiones</entry>
 <entry name="!!E_2_INFOBAR">¡Toca para descubrir tu premio!</entry>
-<entry name="!!I_4_DUNGEON">Calabozos diarios de la muerte</entry>
+<entry name="!!I_4_DUNGEON">Calabozos de la muerte</entry>
 <entry name="!!DAILY_GIFT_COINS">¡Monedas!</entry>
 <entry name="!!CONFIRM_CLOUD_LOAD">Se sobrescribirán los datos guardados con la partida guardada en la nube. ¿Continuar?</entry>
 <entry name="!!D_2_INFOBAR__AMAZON">Los lotes de gemas cuestan dinero real. Las compras se cargarán a tu cuenta Amazon.</entry>
@@ -153,7 +153,7 @@ inventario</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER12">No se necesita acceso NAT</entry>
 <entry name="!!FORMAT_PLAYER_GOES_FIRST">¡{0} va primero!</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER7">Capacidad de acceso NAT limitado. No es posible conectarse con todos los tipos de servidores NAT. No se recomienda crear un servidor, ya que no todos pueden conectarse.</entry>
-<entry name="!!GEMS">Joyas</entry>
+<entry name="!!GEMS">Monedas</entry>
 <entry name="!!A_0_SCREENNAME">OPCIONES</entry>
 <entry name="!!TAP_CREATURE_TO_BLOCK_FLOOP">¡Pulsa en una criatura para bloquear la habilidad activada!</entry>
 <entry name="!!CARDS_WON">Cartas ganadas:</entry>
@@ -250,7 +250,7 @@ inventario</entry>
 <entry name="!!Sidequest_PartyGod_02">¿Eh? Ay, qué bien. Encontraste el HIELO. Excelente trabajo, no se puede hacer una fiesta sin HIELO. Aquí tienes tu invitación, la escribí en el reverso de una carta. ¡Tengo prisa, nos vemos luego!</entry>
 <entry name="!!PARTY_DESC_SWAMP">Una posibilidad 5 veces mayor de obtener cartas de la Ciénaga en el cofre algebraico
 [FFEA00]Incluye: Dr. Muerte, Mamá araña, Ángel oscuro, Ojillo rojo y Árbol de las profundidades, entre otras</entry>
-<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Lo siento, necesitas {0} monedas para abrir.</entry>
+<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Necesitas {0} monedas para abrir este cofre.</entry>
 <entry name="!!TOURNAMENT_NAME_01">Torneo Carta Negra</entry>
 <entry name="!!TOURNAMENT_NAME_02">Torneo Carta Negra</entry>
 <entry name="!!TOURNAMENT_NAME_03">Torneo Carta Negra</entry>
@@ -331,13 +331,13 @@ Puedes conocer los premios en la pantalla Torneo en uno de los chismes, digo... 
 <entry name="!!PARTY_DESC_SAND">Las criaturas de Tierras Arenosas tienen 5x posibilidades de caer en el Cofre Algebraico.[FFEA00]Con cartas como: Ángel de Barro, Fummy, Caballero de Arena, Sandy, Gólem Perdido, Cíclope de Pastel, Muro de Arena y más.</entry>
 <entry name="!!PARTY_DESC_HOLIDAY">¡Criaturas y Edificios de Fiestas en el Cofre para las Fiestas por Tiempo Limitado!
  [[FFEA00]Con: Vomitador de Sopa de Arvejas, Paladim, Gnomo del Arco iris, Pared de Chocolate y más!</entry>
-<entry name="!!TIP_Battle_End_009">¿Tienes demasiadas cartas? Usa una gema para aumentar el espacio de tu inventario.</entry>
+<entry name="!!TIP_Battle_End_009">¿Tienes demasiadas cartas? Usa monedas para aumentar el espacio de tu inventario.</entry>
 <entry name="!!F_4_ComingSoon">¡Muy pronto!</entry>
 <entry name="!!PARTY_HEADER_HOLIDAY">¡El Festival de las Fiestas es en VIVO!</entry>
 <entry name="!!PARTY_DESC_RARE">Una posibilidad 3 veces mayor de obtener cartas de 4 y 5 estrellas de rareza en el cofre algebraico
 [FFEA00]Incluye criaturas, edificios y hechizos.
 Cartas extraordinarias: Señor del Maíz, Jefe tribal añil, Mamá algodón con cubo, Dulcíclope, Vomitador de arcoíris y El Mariachi, entre otras</entry>
-<entry name="!!TIP_Battle_End_010">No te preocupes si pierdes una batalla: usa una gema para resucitar y vuelve a barajar tu mazo.</entry>
+<entry name="!!TIP_Battle_End_010">Si pierdes una batalla, puedes gastar 500 monedas para resucitar y volver a barajar tu mazo.</entry>
 <entry name="!!Sidequest_VDay_03">Solo, estoy tan solo... Estoy harto de estar solo. ¿Cuánto se acaba esto? No conseguimos las 12 princesas a tiempo... suspiro. Váyanse. Necesito estar solo.</entry>
 <entry name="!!FC_EL_FISTO_ROUND">Ronda &lt;val&gt;</entry>
 <entry name="!!I_1_DAILYGIFT">Regalo Diario</entry>
@@ -375,11 +375,11 @@ Cartas extraordinarias: Señor del Maíz, Jefe tribal añil, Mamá algodón con 
 <entry name="!!2_FORCED_UPDATE">Nueva versión disponible. ¡Toca para ir a la tienda!</entry>
 <entry name="!!PARTY_HEADER_PLAINS">¡Ha empezado la fiesta de la Llanura!</entry>
 <entry name="!!CLEAR">¡BORRAR!</entry>
-<entry name="!!I_0_INFOBAR">¡Recibe todos los días un regalo gratis de la &quot;Caja de Regalo Diario&quot;!</entry>
+<entry name="!!I_0_INFOBAR">¡Explora los calabozos: combates más difíciles y recompensas poco comunes!</entry>
 <entry name="!!DRINK_UP_DWEEB">¡A beber, perdedor!</entry>
-<entry name="!!TIP_Battle_End_002">¡Obtén 3 estrellas en una misión completada anteriormente para conseguir una gema gratis!</entry>
+<entry name="!!TIP_Battle_End_002">¡Consigue las 3 estrellas en una misión para ganar 500 monedas extra!</entry>
 <entry name="!!TIP_Battle_End_003">Puedes encontrar cartas de héroe superraras e increíblemente poderosas en los cofres algebraicos.</entry>
-<entry name="!!TIP_Battle_End_004">La energía del corazón se regenera con el tiempo. ¡Vuelve cuando esté llena o usa una gema para recargarla!</entry>
+<entry name="!!TIP_Battle_End_004">¿Atascado en una misión? Repite las anteriores tantas veces como quieras para ganar cartas y monedas.</entry>
 <entry name="!!D_3_CARDBOX_NOT_ENOUGH_GEMS">¡No hay suficientes Gemas!</entry>
 <entry name="!!TIP_Battle_End_006">¡Las criaturas arcoíris se pueden colocar en todos los paisajes! Pero sus estadísticas son mucho más bajas.</entry>
 <entry name="!!TIP_Battle_End_007">¿Necesitas más monedas? ¡Vende cartas o vuelve a jugar misiones anteriores para ganar algo de dinero!</entry>
@@ -397,7 +397,7 @@ Cartas extraordinarias: Señor del Maíz, Jefe tribal añil, Mamá algodón con 
 <entry name="!!LOCAL_NOTIFICATION_FREE_DAILYGIFT">¡Ay! ¡No te olvides de recoger tu regalo diario en la Guerra de cartas!</entry>
 <entry name="!!KEY_RING_CHRISTMAS_INFO">¡La Llave de las Fiestas súper especial te permite abrir el Cofre para las Fiestas!</entry>
 <entry name="!!TIP_Battle_End_011">Las habilidades de héroe tienen un contador de turnos. Tienes que jugar un número de turnos en la batalla antes de poderlos usar.</entry>
-<entry name="!!TIP_Battle_End_012">¡Completar una misión de corazón por primera vez te recargará la energía del corazón al completo!</entry>
+<entry name="!!TIP_Battle_End_012">Todos los calabozos abren todos los días. ¡Entra cuando busques un combate más difícil!</entry>
 <entry name="!!TIP_Battle_End_013">Ataca a tu oponente poniendo criaturas en sus líneas indefensas. Líneas vacías = Daño directo.</entry>
 <entry name="!!TIP_Battle_End_014">Vuelve a jugar Misiones para diseñar la mayor cantidad de cartas posibles en la Forja.</entry>
 <entry name="!!TIP_Battle_End_015">¡Tómate un descanso de vez en cuando y relájate!</entry>
@@ -495,7 +495,7 @@ Yendo a la Tienda de gemas mágicas...</entry>
 <entry name="!!DISCARD_PILE_PLAYER">Pila de Descarte del jugador</entry>
 <entry name="!!D_3_DESC1">Usa 1 gema para</entry>
 <entry name="!!D_3_DESC2">Usa 1 gema para aumentar en 5 ranuras tu inventario de cartas</entry>
-<entry name="!!I_0_INFOBAR_HALLOWEEN">¡Todos los días recibe un regalo gratis del &quot;Haunted Pumpy-kan&quot;!</entry>
+<entry name="!!I_0_INFOBAR_HALLOWEEN">¡Explora los calabozos: combates más difíciles y recompensas poco comunes!</entry>
 <entry name="!!D_MARKET_INVENTORYINCREASE">Tu inventario ha aumentado en [FFFF00]5
 [FFFFFF] ranuras. Ahora dispones de [FFFF00]{0}</entry>
 <entry name="!!PARTY_HEADER_SWAMP">¡Ha empezado el guateque de la Ciénaga!</entry>
@@ -515,7 +515,7 @@ Yendo a la Tienda de gemas mágicas...</entry>
 <entry name="!!Sidequest_MarshallLee_02">Volviste... ¿y ya terminaste? Déjame ver cómo salieron las cosas. Hmm... Qué espectacular. Increíble, la carta CANDYR funciona con todo su potencial. ¡Qué carta más fogosa! Te felicito, esta carta es maravillosa.</entry>
 <entry name="!!F_4_HOWTOPLAY">Cómo se juega</entry>
 <entry name="!!F_4_THIRDPRIZE">Premio adicional:</entry>
-<entry name="!!GEM">Joya</entry>
+<entry name="!!GEM">Moneda</entry>
 <entry name="!!D_MARKET_STAMINARESTORED">¡Los Corazones fueron restaurados!</entry>
 <entry name="!!FORMAT_CREATE_NEW_USER">Creando nuevo usuario &quot;{0}&quot;</entry>
 <entry name="!!COMPUTING_REWARDS">Calculando recompensas</entry>
@@ -553,7 +553,7 @@ algebraico</entry>
 <entry name="!!CONFIRM_GATCHACHOOSECHEST_GEMS_PREMIUM">¡Solo {0} gema(s) para abrirlo! ¡Las cartas con más de 3 Estrellas de Rareza están garantizadas!</entry>
 <entry name="!!_NOT_ENOUGH_MAX_STAMINA">¡No hay suficientes Corazones, querido!</entry>
 <entry name="!!Thursday_Dungeon_Info">¡Pon tus Cartas de Algodón aquí!</entry>
-<entry name="!!F_0_INFOBAR">¡Toca para continuar la misión o desafiar a gente conectada!</entry>
+<entry name="!!F_0_INFOBAR">¡Toca para continuar la misión!</entry>
 <entry name="!!INSTRUCTIONLABEL_P2BATTLE">¡Fase de Batalla del Jugador 2!</entry>
 <entry name="!!ERROR_SELLING_MULTIPLE_CARDS">Vendiendo {0} cartas dejaría menos de {1} cartas en tu inventario.</entry>
 <entry name="!!CONNECTIVITYCONTROLLER_TESTSTATUS">Probando las capacidades de conexión de red.</entry>
@@ -561,14 +561,14 @@ algebraico</entry>
 <entry name="!!6_NOTIFICATIONS_NOUPDATES">Sin actualizaciones</entry>
 <entry name="!!A_1_RESOLUTION_LOW">Bajo</entry>
 <entry name="!!DAYS_CLAIMED">Días reclamados</entry>
-<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">¡Solo {0} monedas para abrirlo! ¡Aquí están las cartas que pueden usarse en tus recetas!</entry>
+<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">¡Solo {0} monedas para abrirlo! ¡Las cartas con más de 3 Estrellas de Rareza están garantizadas!</entry>
 <entry name="!!SUB_ALGEBRAIC">ALGEBRAICA</entry>
 <entry name="!!DUNGEON_INFOPANEL">¡La información del Calabozo va aquí!</entry>
 <entry name="!!FC_EL_FISTO_Card">Inusual carta algebraica de oportunidad</entry>
-<entry name="!!DAILY_GIFT_GEMS">¡Gemas!</entry>
+<entry name="!!DAILY_GIFT_GEMS">¡Monedas!</entry>
 <entry name="!!STATUS_READY">LISTO</entry>
 <entry name="!!I_1_REMAININGTIME">Regalo gratis en:</entry>
-<entry name="!!Sidequest_Newt_02b">¡BOTAS! ¡BOTAS! Las necesito. Toma estas Gemas y déjame con mis BOTAS nuevas.</entry>
+<entry name="!!Sidequest_Newt_02b">¡BOTAS! ¡BOTAS! Las necesito. Toma estas monedas y déjame con mis BOTAS nuevas.</entry>
 <entry name="!!PARTY_HEADER_GOLD">¡Gala de Oro es en VIVO!</entry>
 <entry name="!!6_NOTIFICATIONS_RANK_CHANGED">Tu posición ha cambiado.</entry>
 <entry name="!!CARD">carta</entry>
@@ -583,4 +583,15 @@ algebraico</entry>
 <entry name="!!CLOUD_SAVE_SUCCESS">Proceso de guardado en la nube completado.</entry>
 <entry name="!!Sidequest_MarshallLee_01">Ah, hola. ¿Qué pasa? Mira esto, encontré la fabulosa Carta del Vampiro. Está buenísima, ¿no? Se pone mucho mejor cuando se despierta del todo. ¿Crees que puedes manejarla? Tienes que recordar que este tipito sabe luchar. Tienes que usar la carta y ganar 20 combates. ¿Puedes con ella? Una cosa más. Tienes que hacer todo esto antes de que termine el Evento de Halloween, o este tipito nunca conocerá su pleno potencial.</entry>
 <entry name="!!BUTTON_CRAFT">Forjar</entry>
+<entry name="!!UPDATE_ASK">¡Ya está aquí Card Wars {0}!
+Tamaño de descarga: {1} MB (se recomienda wifi)</entry>
+<entry name="!!UPDATE_INSTALL">Instalar</entry>
+<entry name="!!UPDATE_LATER">Más tarde</entry>
+<entry name="!!UPDATE_CANCEL">Cancelar</entry>
+<entry name="!!UPDATE_PROGRESS">Descargando... {0}%</entry>
+<entry name="!!UPDATE_PREPARING">Preparando la actualización...</entry>
+<entry name="!!UPDATE_READY">La actualización está lista. Toca Instalar y confirma en la siguiente pantalla. Si tu móvil lo pide, permite que Card Wars instale aplicaciones.</entry>
+<entry name="!!UPDATE_RESTART">Reiniciando...</entry>
+<entry name="!!UPDATE_FAILED">La actualización no ha funcionado. Comprueba tu conexión a internet y el espacio libre e inténtalo de nuevo.</entry>
+<entry name="!!UPDATE_MANUAL">El juego no puede actualizarse en esta carpeta. Toca Instalar para descargar la nueva versión con tu navegador.</entry>
 </entries>

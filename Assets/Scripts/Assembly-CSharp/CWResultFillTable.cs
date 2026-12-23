@@ -39,7 +39,6 @@ public class CWResultFillTable : MonoBehaviour
 	public void OnEnable()
 	{
 		reset();
-		UpdateQuestGoal();
 		StartCoroutine(FillTable(type));
 	}
 
@@ -48,50 +47,6 @@ public class CWResultFillTable : MonoBehaviour
 		foreach (Transform item in base.gameObject.transform)
 		{
 			Object.Destroy(item.gameObject);
-		}
-	}
-
-	private void UpdateQuestGoal()
-	{
-		bool flag = false;
-		string text = string.Empty;
-		BattleResolver battleResolver = GameState.Instance.BattleResolver;
-		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		QuestData currentQuest = instance.GetCurrentQuest();
-		int num = ((battleResolver == null) ? instance.GetQuestProgress(currentQuest) : battleResolver.questStars);
-		if (num >= 0 && num < 3)
-		{
-			QuestConditionManager instance2 = QuestConditionManager.Instance;
-			string conditionID = currentQuest.Condition[num];
-			if (instance2.StatsMeetCondition(conditionID))
-			{
-				num = instance.IncQuestProgress(currentQuest);
-				if (num == 3)
-				{
-					instance.Gems++;
-				}
-				text = instance2.ConditionDescription(conditionID);
-				flag = true;
-			}
-		}
-		Transform parent = base.transform.parent.parent;
-		UILabel[] componentsInChildren = parent.GetComponentsInChildren<UILabel>(true);
-		UILabel[] array = componentsInChildren;
-		foreach (UILabel uILabel in array)
-		{
-			if (uILabel.name == "QuestGoal_Label")
-			{
-				uILabel.text = text;
-			}
-		}
-		UISprite[] componentsInChildren2 = parent.GetComponentsInChildren<UISprite>(true);
-		UISprite[] array2 = componentsInChildren2;
-		foreach (UISprite uISprite in array2)
-		{
-			if (uISprite.name == "QuestGoal_Star")
-			{
-				uISprite.spriteName = ((!flag) ? "UI_Star_Empty" : "UI_Star_Full");
-			}
 		}
 	}
 

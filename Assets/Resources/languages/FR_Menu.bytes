@@ -1,7 +1,7 @@
 <entries>
 <entry name="!!Sidequest_Toobs_01">Nos Tubes ! Nos Tubes ! Tous nos Tubes ont pris peur et se sont enfuis. Aide-nous à retrouver nos 32 Tubes !</entry>
 <entry name="!!Sidequest_Fezz_01">A l&apos;aide ! Un fou furieux portant un gant de cuisine vient de passer en courant. Il m&apos;a volé mes chapeaux. Combien de chapeaux ? Il y en avait 16. Une super récompense t&apos;attend si tu les retrouves.</entry>
-<entry name="!!I_0_INFOBAR_HOLIDAY">Reçois chaque jour un cadeau gratuit issu de la « Boîte Bonnes Vacances » !</entry>
+<entry name="!!I_0_INFOBAR_HOLIDAY">Explore les donjons : des combats plus corsés et des récompenses rares t&apos;attendent !</entry>
 <entry name="!!FC_EL_FISTO_COMPLETE">Tu as gagné. Tiens, prends ma précieuse carte rare. El Poigno en a assez.</entry>
 <entry name="!!F_LEADERBOARDS_WINS">Guerres remportées :</entry>
 <entry name="!!C_0_CARDBOX">Boîte de cartes</entry>
@@ -128,7 +128,7 @@ QUITTER</entry>
 <entry name="!!A_1_RESOLUTION">Résolution</entry>
 <entry name="!!C_0_CRAFTCARDS">Créer Cartes</entry>
 <entry name="!!1B_TOU">Conditions d&apos;utilisation</entry>
-<entry name="!!D_0_INFOBAR">Achète des cristaux, de l&apos;espace d&apos;inventaire et fais le plein d&apos;énergie</entry>
+<entry name="!!D_0_INFOBAR">Trop de cartes ? Agrandis ton inventaire ici !</entry>
 <entry name="!!D_0_INVENTORY">Augmenter 
 Inventaire</entry>
 <entry name="!!SUB_OUT_OF_CARDS">PLUS AUCUNE CARTE</entry>
@@ -139,7 +139,7 @@ Inventaire</entry>
 <entry name="!!FORMAT_TEST_RESULT">Résultat Test : {0}</entry>
 <entry name="!!F_0_SINGLEPLAYER">Quêtes</entry>
 <entry name="!!E_2_INFOBAR">Touche pour révéler ton prix !</entry>
-<entry name="!!I_4_DUNGEON">Donjons quotidiens du malheur</entry>
+<entry name="!!I_4_DUNGEON">Donjons du malheur</entry>
 <entry name="!!DAILY_GIFT_COINS">Pièces !</entry>
 <entry name="!!CONFIRM_CLOUD_LOAD">Toute progression dans ta partie sauvegardée actuelle sera écrasée dans la sauvegarde de l&apos;iCloud. Continuer ?</entry>
 <entry name="!!D_2_INFOBAR__AMAZON">Les packs de cristaux coûtent de l&apos;argent réel, et les achats seront débités de ton compte Amazon</entry>
@@ -153,7 +153,7 @@ Inventaire</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER12">Perforation NAT non nécessaire</entry>
 <entry name="!!FORMAT_PLAYER_GOES_FIRST">{0} passe en premier !</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER7">Capacités de perforation NAT limitées. Incapacité à se connecter à tous les types de serveurs NAT. Il n&apos;est pas recommandé d&apos;exécuter un serveur, car tout le monde ne pourra pas se connecter.</entry>
-<entry name="!!GEMS">Cristaux</entry>
+<entry name="!!GEMS">Pièces</entry>
 <entry name="!!A_0_SCREENNAME">OPTIONS</entry>
 <entry name="!!TAP_CREATURE_TO_BLOCK_FLOOP">Appuie sur une créature pour bloquer un floop !</entry>
 <entry name="!!CARDS_WON">Cartes remportées :</entry>
@@ -251,7 +251,7 @@ Merci de mettre à jour La guerre des cartes avec la dernière version.</entry>
 <entry name="!!Sidequest_PartyGod_02">Oui ? Ah, salut, tu as trouvé la GLACE. Bravo, une teuf, c&apos;est rien sans GLACE. Voici ton invitation, je l&apos;ai écrite au dos d&apos;une carte. Je dois y aller, à plus, ami teufeur !</entry>
 <entry name="!!PARTY_DESC_SWAMP">Les cartes Marécages ont 5x plus de chances de tomber dans le coffre fantalgébrique.
 [FFEA00]Cela comprend : Docteur la Mort, Maman araignée, l&apos;Ange des ténèbres, Petit œil rouge, l&apos;Arbre du dessous et bien d&apos;autres encore.</entry>
-<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Désolé, il faut payer {0} pièces pour ouvrir.</entry>
+<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Il faut {0} pièces pour ouvrir ce coffre.</entry>
 <entry name="!!TOURNAMENT_NAME_01">Tournoi Carte noire</entry>
 <entry name="!!TOURNAMENT_NAME_02">Tournoi Carte noire</entry>
 <entry name="!!TOURNAMENT_NAME_03">Tournoi Carte noire</entry>
@@ -331,13 +331,13 @@ Alors au combat ! Écrase-les tous et fais le plein de trophées !  À toi la 
 <entry name="!!PARTY_DESC_SAND">Les créatures des plages de sable ont 5 x plus de chances de tomber dans un coffre fantalgébrique.[FFEA00]Avec : Ange de boue, Fomie, Chevalier des sables, Sandy, Golem égaré, Cyclope à la crème, Mur de sable, etc.</entry>
 <entry name="!!PARTY_DESC_HOLIDAY">Créatures et bâtiments disponibles pour une durée limitée dans le Coffre Vacances !
  [[FFEA00]Avec : Dégobilleur de soupe aux pois, Paladim, Gnome Arc-en-ciel, Mur de chocolat, et bien d&apos;autres encore !</entry>
-<entry name="!!TIP_Battle_End_009">Tu as trop de cartes ? Utilise un cristal pour augmenter la capacité de ton inventaire.</entry>
+<entry name="!!TIP_Battle_End_009">Tu as trop de cartes ? Utilise des pièces pour augmenter la capacité de ton inventaire.</entry>
 <entry name="!!F_4_ComingSoon">Bientôt !</entry>
 <entry name="!!PARTY_HEADER_HOLIDAY">Le festival des vacances, c&apos;est MAINTENANT !</entry>
 <entry name="!!PARTY_DESC_RARE">3x plus de chances d&apos;obtenir des cartes de rareté 4 et 5 étoiles dans le coffre fantalgébrique.
 [FFEA00]Comprend des créatures, des bâtiments et des sorts. 
 De super cartes comme : le Seigneur de Maïs, le Chef woadique, le Seau de peluche maternelle, le Cyclope à la crème, le Dégobilleur d&apos;arc-en-ciel, le Mariachi et bien d&apos;autres encore.</entry>
-<entry name="!!TIP_Battle_End_010">Si tu perds un combat, utilise un cristal pour reprendre du poil de la bête et rebats les cartes de ton jeu.</entry>
+<entry name="!!TIP_Battle_End_010">Si tu perds un combat, tu peux dépenser 500 pièces pour reprendre du poil de la bête et rebattre les cartes de ton jeu.</entry>
 <entry name="!!Sidequest_VDay_03">Seul... Si seul. Ce que j&apos;en ai marre d&apos;être seul, quand cela va-t-il changer ? Nous n&apos;avons pas réussi à réunir les 12 princesses à temps... [soupir]. Tu devrais t&apos;en aller. J&apos;ai besoin de rester seul.</entry>
 <entry name="!!FC_EL_FISTO_ROUND">Round &lt;val&gt;</entry>
 <entry name="!!I_1_DAILYGIFT">Cadeau quotidien</entry>
@@ -375,11 +375,11 @@ Joueur 2 est un Gros nul !</entry>
 <entry name="!!2_FORCED_UPDATE">Nouvelle version disponible : Touche pour accéder au Store !</entry>
 <entry name="!!PARTY_HEADER_PLAINS">La fête des Plaines, c&apos;est MAINTENANT !</entry>
 <entry name="!!CLEAR">EFFACER !</entry>
-<entry name="!!I_0_INFOBAR">Reçois chaque jour un cadeau gratuit issu de la « Boîte à cadeaux quotidiens » !</entry>
+<entry name="!!I_0_INFOBAR">Explore les donjons : des combats plus corsés et des récompenses rares t&apos;attendent !</entry>
 <entry name="!!DRINK_UP_DWEEB">Bois ton verre, Gros nul !</entry>
-<entry name="!!TIP_Battle_End_002">Gagne 3 étoiles en rejouant une quête déjà accomplie pour obtenir un cristal gratuit !</entry>
+<entry name="!!TIP_Battle_End_002">Gagne les 3 étoiles d&apos;une quête pour obtenir un bonus de 500 pièces !</entry>
 <entry name="!!TIP_Battle_End_003">Mets la main sur des cartes Héros super rares et puissantes dans les coffres fantalgébriques !</entry>
-<entry name="!!TIP_Battle_End_004">L&apos;énergie se régénère au fil du temps. Reviens quand elle sera au max ou utilise un cristal pour faire le plein !</entry>
+<entry name="!!TIP_Battle_End_004">Bloqué dans une quête ? Rejoue les précédentes autant que tu veux pour gagner des cartes et des pièces.</entry>
 <entry name="!!D_3_CARDBOX_NOT_ENOUGH_GEMS">Pas assez de cristaux !</entry>
 <entry name="!!TIP_Battle_End_006">Tu peux jouer les créatures Arc-en-ciel sur n&apos;importe quel paysage, mais leurs stats sont nettement inférieures.</entry>
 <entry name="!!TIP_Battle_End_007">Besoin de pièces ? Vends des cartes ou rejoue des quêtes précédentes pour renflouer tes caisses !</entry>
@@ -395,7 +395,7 @@ Joueur 2 est un Gros nul !</entry>
 <entry name="!!LOCAL_NOTIFICATION_FREE_DAILYGIFT">Ah, oui ! N&apos;oublie pas de récupérer ton cadeau quotidien dans La Guerre des Cartes !</entry>
 <entry name="!!KEY_RING_CHRISTMAS_INFO">La clé Vacances super spéciale ouvre le Coffre Vacances !</entry>
 <entry name="!!TIP_Battle_End_011">Les capacités de héros sont disponibles à partir d&apos;un certain nombre de tours.</entry>
-<entry name="!!TIP_Battle_End_012">Quand tu termines une quête Cœur pour la première fois, ton énergie se régénère au maximum !</entry>
+<entry name="!!TIP_Battle_End_012">Tous les donjons sont ouverts tous les jours. Vas-y quand tu cherches un combat plus corsé !</entry>
 <entry name="!!TIP_Battle_End_013">Attaque tes adversaires en positionnant des créatures dans des voies non protégées.   Voies vides =  Dégâts directs</entry>
 <entry name="!!TIP_Battle_End_014">Refais des quêtes pour créer autant de cartes que possible à la Forge.</entry>
 <entry name="!!TIP_Battle_End_015">Fais une pause de temps en temps pour te détendre un peu !</entry>
@@ -491,7 +491,7 @@ Direction la boutique de cristaux magiques...</entry>
 <entry name="!!DISCARD_PILE_PLAYER">Cartes défaussées du joueur</entry>
 <entry name="!!D_3_DESC1">Utilise 1 cristal pour</entry>
 <entry name="!!D_3_DESC2">Utilise 1 cristal pour augmenter de 5 la taille de ton inventaire de cartes</entry>
-<entry name="!!I_0_INFOBAR_HALLOWEEN">Reçois chaque jour un cadeau gratuit de la « 6-trouille hantée » !</entry>
+<entry name="!!I_0_INFOBAR_HALLOWEEN">Explore les donjons : des combats plus corsés et des récompenses rares t&apos;attendent !</entry>
 <entry name="!!D_MARKET_INVENTORYINCREASE">La capacité de ton inventaire a été augmentée de [FFFF00]5 
 [FFFFFF]. Tu disposes à présent de {0} [FFFF00]    </entry>
 <entry name="!!PARTY_HEADER_SWAMP">La petite fêtes des marécages, c&apos;est MAINTENANT !</entry>
@@ -511,7 +511,7 @@ Direction la boutique de cristaux magiques...</entry>
 <entry name="!!Sidequest_MarshallLee_02">Tu es de retour, et tu as fini ? Laisse-moi voir si ça s&apos;est bien passé. Hmm... Super cool. Incroyable, la carte BONPYRE a atteint son plein potentiel. C&apos;est une excellente carte ! Félicitations, tu as là une super carte.</entry>
 <entry name="!!F_4_HOWTOPLAY">Comment jouer</entry>
 <entry name="!!F_4_THIRDPRIZE">Autre prix :</entry>
-<entry name="!!GEM">Cristal</entry>
+<entry name="!!GEM">Pièce</entry>
 <entry name="!!D_MARKET_STAMINARESTORED">Les cœurs ont été rétablis !</entry>
 <entry name="!!FORMAT_CREATE_NEW_USER">Création du nouvel utilisateur « {0} »</entry>
 <entry name="!!COMPUTING_REWARDS">Récompenses informatiques</entry>
@@ -547,7 +547,7 @@ fantalgébrique</entry>
 <entry name="!!CONFIRM_GATCHACHOOSECHEST_GEMS_PREMIUM">{0} cristaux seulement pour ouvrir ! Tu es sûr de recevoir des cartes ayant 3 étoiles ou + de rareté !</entry>
 <entry name="!!_NOT_ENOUGH_MAX_STAMINA">Pas assez de cœurs, amigo !</entry>
 <entry name="!!Thursday_Dungeon_Info">Obtiens tes Cartes de Coton ici !</entry>
-<entry name="!!F_0_INFOBAR">Touche pour continuer ta quête ou défie des joueurs en ligne !</entry>
+<entry name="!!F_0_INFOBAR">Touche pour continuer ta quête !</entry>
 <entry name="!!INSTRUCTIONLABEL_P2BATTLE">Phase de combat, joueur 2 !</entry>
 <entry name="!!ERROR_SELLING_MULTIPLE_CARDS">En vendant {0} cartes, il te restera moins de {1} cartes dans ton inventaire</entry>
 <entry name="!!CONNECTIVITYCONTROLLER_TESTSTATUS">Test Capacité Connexion Réseau...</entry>
@@ -555,14 +555,14 @@ fantalgébrique</entry>
 <entry name="!!6_NOTIFICATIONS_NOUPDATES">Aucune mise à jour</entry>
 <entry name="!!A_1_RESOLUTION_LOW">Bas</entry>
 <entry name="!!DAYS_CLAIMED">Jour réclamés</entry>
-<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">{0} pièces seulement pour ouvrir ! Les cartes pouvant être utilisées pour en créer de nouvelles sont ici !</entry>
+<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">{0} pièces seulement pour ouvrir ! Tu es sûr de recevoir des cartes ayant 3 étoiles ou + de rareté !</entry>
 <entry name="!!SUB_ALGEBRAIC">ALGÉBRIQUE</entry>
 <entry name="!!DUNGEON_INFOPANEL">Les infos sur les donjons, c&apos;est ici !</entry>
 <entry name="!!FC_EL_FISTO_Card">Chance de carte rare fantalgébrique</entry>
-<entry name="!!DAILY_GIFT_GEMS">Cristaux !</entry>
+<entry name="!!DAILY_GIFT_GEMS">Pièces !</entry>
 <entry name="!!STATUS_READY">PRÊT</entry>
 <entry name="!!I_1_REMAININGTIME">Cadeau gratuit dans :</entry>
-<entry name="!!Sidequest_Newt_02b">Des BOTTES ! Des BOTTES ! Y a que ça qui me botte. Tiens, prends ces Cristaux et laisse-moi avec mes nouvelles BOTTES.</entry>
+<entry name="!!Sidequest_Newt_02b">Des BOTTES ! Des BOTTES ! Y a que ça qui me botte. Tiens, prends ces pièces et laisse-moi avec mes nouvelles BOTTES.</entry>
 <entry name="!!PARTY_HEADER_GOLD">Le Gala doré, c&apos;est MAINTENANT !</entry>
 <entry name="!!6_NOTIFICATIONS_RANK_CHANGED">Ton rang a changé.</entry>
 <entry name="!!CARD">carte</entry>
@@ -576,4 +576,15 @@ fantalgébrique</entry>
 <entry name="!!CLOUD_SAVE_SUCCESS">Sauvegarde sur iCloud réussie.</entry>
 <entry name="!!Sidequest_MarshallLee_01">Hé, coucou. Quoi de neuf ? Regarde ça, j&apos;ai trouvé cette super carte Vampire. Cool, non ? Elle est encore plus cool quand elle est complètement éveillée, tu crois en être capable ? J&apos;ai besoin que tu lui rappelles comment se battre. Déploie-la et gagne 20 matchs. En es-tu capable ? Ah, une dernière chose. Finis cette mission avant la fin de la fête d&apos;Halloween, sinon ce petit bonhomme n&apos;atteindra jamais son plein potentiel.</entry>
 <entry name="!!BUTTON_CRAFT">Forge</entry>
+<entry name="!!UPDATE_ASK">Card Wars {0} est disponible !
+Taille : {1} Mo (Wi-Fi conseillé)</entry>
+<entry name="!!UPDATE_INSTALL">Installer</entry>
+<entry name="!!UPDATE_LATER">Plus tard</entry>
+<entry name="!!UPDATE_CANCEL">Annuler</entry>
+<entry name="!!UPDATE_PROGRESS">Téléchargement... {0}%</entry>
+<entry name="!!UPDATE_PREPARING">Préparation de la mise à jour...</entry>
+<entry name="!!UPDATE_READY">La mise à jour est prête. Touche Installer et confirme sur l&apos;écran suivant. Si ton téléphone le demande, autorise Card Wars à installer des applications.</entry>
+<entry name="!!UPDATE_RESTART">Redémarrage...</entry>
+<entry name="!!UPDATE_FAILED">La mise à jour a échoué. Vérifie ta connexion internet et l&apos;espace libre, puis réessaie.</entry>
+<entry name="!!UPDATE_MANUAL">Le jeu ne peut pas se mettre à jour dans ce dossier. Touche Installer pour télécharger la nouvelle version avec ton navigateur.</entry>
 </entries>

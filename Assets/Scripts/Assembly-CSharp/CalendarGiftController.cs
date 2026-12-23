@@ -249,7 +249,7 @@ public class CalendarGiftController : MonoBehaviour
 	{
 		TFUtils.Assert(null != upsellInfo, "Upsell info should not be null at this point");
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		if (upsellInfo.TotalCost > instance.Gems)
+		if (Economy.GemsToCoins(upsellInfo.TotalCost) > instance.Coins)
 		{
 			if (null != NotEnoughGemsShow)
 			{
@@ -265,7 +265,7 @@ public class CalendarGiftController : MonoBehaviour
 			ScheduleData previousCalendar = CalendarGiftDataManager.Instance.GetPreviousCalendar();
 			if (previousCalendar != null)
 			{
-				instance.Gems -= upsellInfo.TotalCost;
+				instance.Coins -= Economy.GemsToCoins(upsellInfo.TotalCost);
 				instance.Save();
 				Singleton<AnalyticsManager>.Instance.LogCalendarPrizePurchase(upsellInfo.TotalCost);
 				StartCoroutine(GiftAndShowAfterUpsell(previousCalendar, upsellInfo.CatchupDayIndex));
@@ -493,11 +493,8 @@ public class CalendarGiftController : MonoBehaviour
 				}
 				switch (gift.GiftType)
 				{
-				case "Hearts":
-					pinfo.Stamina += gift.Quantity;
-					break;
 				case "Gems":
-					pinfo.Gems += gift.Quantity;
+					pinfo.Coins += Economy.GemsToCoins(gift.Quantity);
 					break;
 				case "Coins":
 					pinfo.Coins += gift.Quantity;

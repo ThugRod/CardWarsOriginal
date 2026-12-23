@@ -59,10 +59,6 @@ public class CardBoxIncreaseDialog : MonoBehaviour
 			{
 				CoinPriceLabel.text = CurrentTier.CoinPrice.ToString();
 			}
-			if (GemPriceLabel != null)
-			{
-				GemPriceLabel.text = CurrentTier.GemPrice.ToString();
-			}
 			if (PurchasePanel != null)
 			{
 				PurchasePanel.SetActive(true);
@@ -89,7 +85,7 @@ public class CardBoxIncreaseDialog : MonoBehaviour
 		}
 	}
 
-	private void DisplayMessage(bool success, GameCurrency currency)
+	private void DisplayMessage(bool success)
 	{
 		if (!(PopupMessageLabel != null))
 		{
@@ -105,39 +101,10 @@ public class CardBoxIncreaseDialog : MonoBehaviour
 			}
 			return;
 		}
-		if (currency == GameCurrency.Gems)
-		{
-			PopupMessageLabel.text = KFFLocalization.Get(NotEnoughGemsStringID);
-		}
-		else
-		{
-			PopupMessageLabel.text = KFFLocalization.Get(NotEnoughCoinsStringID);
-		}
+		PopupMessageLabel.text = KFFLocalization.Get(NotEnoughCoinsStringID);
 		if ((bool)PoupShowButtonTween)
 		{
 			PoupShowButtonTween.SendMessage("OnClick");
-		}
-	}
-
-	private void OnClickGems()
-	{
-		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		if (instance.Gems >= CurrentTier.GemPrice)
-		{
-			CWUpdatePlayerStats instance2 = CWUpdatePlayerStats.GetInstance();
-			if (instance2 != null)
-			{
-				instance2.holdUpdateFlag = false;
-			}
-			instance.Gems -= CurrentTier.GemPrice;
-			instance.MaxInventory += CurrentTier.Gain;
-			instance.Save();
-			Singleton<AnalyticsManager>.Instance.LogBoxSpacePurchase();
-			DisplayMessage(true, GameCurrency.Gems);
-		}
-		else
-		{
-			DisplayMessage(false, GameCurrency.Gems);
 		}
 	}
 
@@ -155,11 +122,11 @@ public class CardBoxIncreaseDialog : MonoBehaviour
 			instance.MaxInventory += CurrentTier.Gain;
 			instance.Save();
 			Singleton<AnalyticsManager>.Instance.LogBoxSpacePurchase();
-			DisplayMessage(true, GameCurrency.Coins);
+			DisplayMessage(true);
 		}
 		else
 		{
-			DisplayMessage(false, GameCurrency.Coins);
+			DisplayMessage(false);
 		}
 	}
 

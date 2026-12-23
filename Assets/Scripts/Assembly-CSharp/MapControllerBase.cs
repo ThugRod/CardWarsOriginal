@@ -56,10 +56,6 @@ public abstract class MapControllerBase : MonoBehaviour
 
 	public UILabel leaderAbility;
 
-	public GameObject heartEarnedPanel;
-
-	public AudioClip heartEarnedSound;
-
 	public GameObject leaderCardPanel;
 
 	public AudioClip leaderAquiredSound;
@@ -344,10 +340,6 @@ public abstract class MapControllerBase : MonoBehaviour
 		}
 		UICamera.useInputEnabler = true;
 		yield return StartCoroutine(QuestClearAction(qd));
-		if (qd.StaminaAwarded != 0 && gflags.NewlyCleared)
-		{
-			yield return StartCoroutine(HeartEarningSequence());
-		}
 		if (qd.LeaderAwarded != string.Empty && gflags.NewlyCleared)
 		{
 			yield return StartCoroutine(LeaderCardSequence(qd));
@@ -592,13 +584,6 @@ public abstract class MapControllerBase : MonoBehaviour
 		recipeTypeLabel.text = KFFLocalization.Get("!!" + cd.Type.ToString().ToUpper());
 		SLOTGameSingleton<SLOTAudioManager>.GetInstance().PlayOneShot(GetComponent<AudioSource>(), leaderAquiredSound);
 		recipeAquiredPanel.SetActive(true);
-		yield return StartCoroutine(WaitForKeyInput());
-	}
-
-	protected IEnumerator HeartEarningSequence()
-	{
-		SLOTGameSingleton<SLOTAudioManager>.GetInstance().PlayOneShot(GetComponent<AudioSource>(), heartEarnedSound);
-		heartEarnedPanel.SetActive(true);
 		yield return StartCoroutine(WaitForKeyInput());
 	}
 

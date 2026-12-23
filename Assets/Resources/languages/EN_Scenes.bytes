@@ -31,7 +31,7 @@ a custom landscape!</entry>
 <entry name="!!BS_Q_FLOOP">Floop?</entry>
 <entry name="!!BS_M_5_PRIZE">You got something!</entry>
 <entry name="!!BUTTON_CONTINUE">Continue</entry>
-<entry name="!!BS_M_9_GEMS">You have {0} Magic Gem(s).</entry>
+<entry name="!!BS_M_9_GEMS">You have {0} coins.</entry>
 <entry name="!!BS_M_12_PREFACE">You Got:</entry>
 <entry name="!!BUTTON_NO">No</entry>
 <entry name="!!BS_P_7_OUTOFCARDS_HEADER">Out of Cards!</entry>
@@ -72,14 +72,14 @@ DECK</entry>
 <entry name="!!LEVEL_TREEHOUSE">Tree House</entry>
 <entry name="!!BS_BUTTON_READY">Ready</entry>
 <entry name="!!QM_M_HEADER">LOCKED!</entry>
-<entry name="!!QM_L_HEADER">You got a Gem!</entry>
+<entry name="!!QM_L_HEADER">You got 500 coins!</entry>
 <entry name="!!LEVEL_ICEKINGDOM">Ice Kingdom</entry>
 <entry name="!!BS_P_4_REPLACE">Replace</entry>
 <entry name="!!BS_M_3_DESC">If you quit now, 
 you will lose:</entry>
 <entry name="!!BS_B_4_BOTTLESPIN">Swipe Finger to Spin</entry>
 <entry name="!!BS_Q_12_HEADER">Surrender?</entry>
-<entry name="!!BS_M_10_HEADER">Out Of Gems!</entry>
+<entry name="!!BS_M_10_HEADER">Not enough coins!</entry>
 <entry name="!!DM_BUTTON_SORT_CAPS">SORT</entry>
 <entry name="!!DM_STATS_SPELLS">Spells</entry>
 <entry name="!!BS_N_0_NEXT">Next</entry>
@@ -95,26 +95,28 @@ you will lose:</entry>
 <entry name="!!LEVEL_BEACH">Beach Brawl</entry>
 <entry name="!!BS_Q_12_DESC">Whoa! Are you really going to surrender and be the dweeb? We’ll be defeated!</entry>
 <entry name="!!DM_B_0_LEVEL">Level:</entry>
-<entry name="!!BS_P_10_DESC">Buy more Gems?</entry>
+<entry name="!!BS_P_10_DESC">Win Quests or sell
+cards to earn more.</entry>
 <entry name="!!QM_N_HEADER">Story Complete</entry>
 <entry name="!!BS_B_5_DRAGLANDSCAPE">Drag any card out onto one of your landscapes</entry>
-<entry name="!!BS_M_10_BUY">Buy Some?</entry>
+<entry name="!!BS_M_10_BUY">Win Quests or sell
+cards to earn more.</entry>
 <entry name="!!QM_F_LEVEL">Level</entry>
 <entry name="!!LEVEL_CAVE">Marceline&apos;s</entry>
 <entry name="!!LEVEL_MARSH">Marshmallowy Mweadows</entry>
-<entry name="!!BS_P_10_HEADER">Out Of Gems!</entry>
+<entry name="!!BS_P_10_HEADER">Not enough coins!</entry>
 <entry name="!!DM_C_0_INVENTORY">{0} in inventory</entry>
 <entry name="!!BS_M_0_QUESTID">Quest ID</entry>
 <entry name="!!DM_B_0_DECKSIZE">Deck Size:</entry>
 <entry name="!!BS_M_12_LOOT">Collect!</entry>
 <entry name="!!QM_K_HEADER">New Crafting Card!</entry>
 <entry name="!!DM_B_0_XP">To Next:</entry>
-<entry name="!!BS_M_10_PREFACE">You don&apos;t have any Magic Gems!</entry>
+<entry name="!!BS_M_10_PREFACE">You need 500 coins to do that!</entry>
 <entry name="!!QM_O_5_DESC">Come back when you have enough Gold or Gems to battle.</entry>
 <entry name="!!BS_Q_Activate">Activate?</entry>
 <entry name="!!DM_STATS_CREATURES">Creatures</entry>
 <entry name="!!DM_SORT_RARE">Rarity</entry>
-<entry name="!!BS_M_6_SPEND">Spend 1
+<entry name="!!BS_M_6_SPEND">Spend 500
 
 to continue</entry>
 <entry name="!!N_1_REVEAL_ALL">Reveal All</entry>
@@ -163,7 +165,7 @@ All your pals at Kung Fu Factory</entry>
 <entry name="!!BS_P_5_RETURNMAINMENU">Leave this Battle?
 
 All coins, chests and XP collected will be lost if you return to the main menu.</entry>
-<entry name="!!BS_M_9_CONTINUE">Use 1 Magic Gem to Continue?</entry>
+<entry name="!!BS_M_9_CONTINUE">Spend 500 coins to continue?</entry>
 <entry name="!!DM_B_1_ERROR_TOO_MANY_DUPLICATES">You have too many duplicate cards! Only four of the same card are allowed in one deck.</entry>
 <entry name="!!DM_SORT_FACT">Faction</entry>
 <entry name="!!DM_BUTTON_CREATURES">Creatures</entry>
@@ -171,7 +173,7 @@ All coins, chests and XP collected will be lost if you return to the main menu.<
 <entry name="!!QM_F_PLAY">PLAY!</entry>
 <entry name="!!BS_M_0_XPEARNED">Earned</entry>
 <entry name="!!M_1_DECK">DECK</entry>
-<entry name="!!BS_P_8_COST">1 Gem to Reshuffle</entry>
+<entry name="!!BS_P_8_COST">500 coins to reshuffle</entry>
 <entry name="!!BS_P_3_WARNING">You have not spent all of your Magic Points, Battle anyway?</entry>
 <entry name="!!BS_B_3_SPINDESC">Spin to see who goes first! 
 </entry>
@@ -188,7 +190,7 @@ All coins, chests and XP collected will be lost if you return to the main menu.<
 Them be the rules.</entry>
 <entry name="!!BS_O_MAXHP">Max HP is now</entry>
 <entry name="!!BS_M_1_MAP">MAP</entry>
-<entry name="!!QM_L_DESC">Gems can be used to expand your inventory, buy rare cards, and a whole lot more!</entry>
+<entry name="!!QM_L_DESC">Coins can be used to open chests, craft cards, expand your inventory, and a whole lot more!</entry>
 <entry name="!!DM_B_1_CANCEL">Cancel</entry>
 <entry name="!!Q_5_PERFECT">Perfect!</entry>
 <entry name="!!BS_M_1_DECK">DECK</entry>

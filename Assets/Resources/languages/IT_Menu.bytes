@@ -1,7 +1,7 @@
 <entries>
 <entry name="!!Sidequest_Toobs_01">Tubi! Tubi! Tutti i nostri tubi si sono spaventati e se la sono battuta. Per favore, aiutaci a trovare i nostri 32 tubi!</entry>
 <entry name="!!Sidequest_Fezz_01">Aiutooo! Un pazzoide con un guanto da forno è passato da qui come un razzo e se l&apos;è appena battuta da qui con i miei cappelli. Quanti? Ce n&apos;erano 16 in tutto. Se me li riporti ti darò una ricompensa da urlo.</entry>
-<entry name="!!I_0_INFOBAR_HOLIDAY">Ricevi ogni giorno un omaggio dal &quot;Contenitore felici vacanze&quot;!</entry>
+<entry name="!!I_0_INFOBAR_HOLIDAY">Esplora i sotterranei: battaglie più dure e ricompense rare!</entry>
 <entry name="!!FC_EL_FISTO_COMPLETE">Hai vinto. Tieni, prendi la mia preziosa carta rara. El Pugnon ne ha abbastanza.</entry>
 <entry name="!!F_LEADERBOARDS_WINS">Guerre vinte:</entry>
 <entry name="!!C_0_CARDBOX">Confezione carte</entry>
@@ -35,7 +35,7 @@ riuscito</entry>
 <entry name="!!LEVEL">Livello</entry>
 <entry name="!!A_4_CN">Cartoon Network</entry>
 <entry name="!!I_1_DAILYGIFT_HALLOWEEN">Omaggio scherzetto o dolcetto</entry>
-<entry name="!!D_3_CARDBOX_NOT_ENOUGH_COINS">Non hai gemme a sufficienza!</entry>
+<entry name="!!D_3_CARDBOX_NOT_ENOUGH_COINS">Non hai monete a sufficienza!</entry>
 <entry name="!!A_5_REDEEMSUCCESS">Carta sbloccata!</entry>
 <entry name="!!C_1_INFOBAR">Qui puoi costruire i tuoi mazzi e gestire le tue carte!</entry>
 <entry name="!!ERROR_REQUIRESINTERNETCONNECTION">Per giocare a Card Wars serve una connessione internet. 
@@ -123,7 +123,7 @@ sul server</entry>
 <entry name="!!A_1_RESOLUTION">Risoluzione</entry>
 <entry name="!!C_0_CRAFTCARDS">Forgiacarte</entry>
 <entry name="!!1B_TOU">Termini di utilizzo</entry>
-<entry name="!!D_0_INFOBAR">Acquista gemme, spazio inventario e ricarica la tua Resistenza</entry>
+<entry name="!!D_0_INFOBAR">Troppe carte? Qui puoi aumentare lo spazio nell&apos;inventario!</entry>
 <entry name="!!D_0_INVENTORY">Aumenta 
 inventario</entry>
 <entry name="!!SUB_OUT_OF_CARDS">CARTE ESAURITE</entry>
@@ -133,7 +133,7 @@ inventario</entry>
 <entry name="!!FORMAT_TEST_RESULT">Esito test: {0}</entry>
 <entry name="!!F_0_SINGLEPLAYER">Missioni</entry>
 <entry name="!!E_2_INFOBAR">Tocca per scoprire il tuo premio!</entry>
-<entry name="!!I_4_DUNGEON">Sotterranei quotidiani della sventura</entry>
+<entry name="!!I_4_DUNGEON">Sotterranei della sventura</entry>
 <entry name="!!DAILY_GIFT_COINS">Monete!</entry>
 <entry name="!!CONFIRM_CLOUD_LOAD">Tutti i progressi nel tuo salvataggio attuale verranno sovrascritti con il salvataggio cloud. Continuare?</entry>
 <entry name="!!D_2_INFOBAR__AMAZON">I pacchi di gemme si pagano con denaro vero e gli acquisti saranno addebitati sul tuo conto Amazon</entry>
@@ -147,7 +147,7 @@ inventario</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER12">Funzionalità punchthrough NAT non richiesta.</entry>
 <entry name="!!FORMAT_PLAYER_GOES_FIRST">Comincia {0}!</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER7">Funzionalità punchthrough NAT limitate. Collegamento con tutti i tipi di server NAT impossibile. Connessione al server sconsigliata perché non tutti possono collegarsi.</entry>
-<entry name="!!GEMS">Gemme</entry>
+<entry name="!!GEMS">Monete</entry>
 <entry name="!!A_0_SCREENNAME">OPZIONI</entry>
 <entry name="!!TAP_CREATURE_TO_BLOCK_FLOOP">Tocca una creatura per bloccare un floop!</entry>
 <entry name="!!CARDS_WON">Carte vinte:</entry>
@@ -239,7 +239,7 @@ Aggiorna Card Wars all&apos;ultima versione</entry>
 <entry name="!!Sidequest_PartyGod_02">Eh? Ah, ehi, hai trovato il GHIACCIO. Ottimo! Una festa non è una festa se manca il GHIACCIO. Ecco qua il tuo invito. L&apos;ho scritto sul retro di una carta. Ora devo battermela. Ci si vede!</entry>
 <entry name="!!PARTY_DESC_SWAMP">Le carte Paludi hanno 5x di probabilità di essere rilasciate nell&apos;Algebrico Forziere
 [FFEA00]Con: Doc Morte, Mammaragno, Angelo delle tenebre, Red Eyeling, Albero degli Inferi e altri</entry>
-<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Spiacenti, ma per aprirlo dovrai sborsare {0} monete.</entry>
+<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Ti servono {0} monete per aprire questo forziere.</entry>
 <entry name="!!TOURNAMENT_NAME_01">Torneo Carta Nera</entry>
 <entry name="!!TOURNAMENT_NAME_02">Torneo Carta Nera</entry>
 <entry name="!!TOURNAMENT_NAME_03">Torneo Carta Nera</entry>
@@ -318,13 +318,13 @@ Ora vai a darti da fare in battaglia, batti questo tizio e vinci un po&apos; di 
 <entry name="!!F_4_SECONDPRIZE">Secondo premio:</entry>
 <entry name="!!PARTY_DESC_SAND">La possibilità che le creature della spiaggia sabbbiosa finiscano nel forziere algebrico è quintuplicata (x 5).[FFEA00]Con: Fangangelo, Mummiesco, Cavaliere di sabbia, Sandy, Golem perduto, Crostatona, Muro di sabbia e molti altri.</entry>
 <entry name="!!PARTY_DESC_HOLIDAY">Creature ed edifici delle feste a tempo limitato nel forziere vacanziero![[FFEA00]Con: Vomitone passato di piselli, Paladim, Gnomo arcobaleno, Muro di cioccolato e tanti altri!</entry>
-<entry name="!!TIP_Battle_End_009">Hai troppe carte? Usa una gemma per aumentare lo spazio nell&apos;inventario.</entry>
+<entry name="!!TIP_Battle_End_009">Hai troppe carte? Usa le monete per aumentare lo spazio nell&apos;inventario.</entry>
 <entry name="!!F_4_ComingSoon">Presto in arrivo!</entry>
 <entry name="!!PARTY_HEADER_HOLIDAY">La Festa di fine anno è IN CORSO!</entry>
 <entry name="!!PARTY_DESC_RARE">3x di probabilità delle carte con rarità a 4 e 5 stelle nell&apos;Algebrico Forziere.
 [FFEA00]Comprende creature, edifici e incantesimi.
 Carte supreme come: Maislord, Capo elfo, Secchio di Mamma Lanugine, Crostatona, Arcoruttone, El Mariachi e altri</entry>
-<entry name="!!TIP_Battle_End_010">Ti hanno stracciato? Non importa! Usa una gemma per tornare in gioco e rimescolare il mazzo.</entry>
+<entry name="!!TIP_Battle_End_010">Se perdi una battaglia, puoi spendere 500 monete per tornare in gioco e rimescolare il mazzo.</entry>
 <entry name="!!Sidequest_VDay_03">Solo... sono così solo! Sono arcistufo di sentirmi tanto solo. Per quanto dovrò ancora sopportarlo? Non siamo riusciti a catturare in tempo tutte e 12 le principesse... Peccato. Ora vattene. Ho bisogno di stare un po&apos; da solo.</entry>
 <entry name="!!FC_EL_FISTO_ROUND">Round &lt;val&gt;</entry>
 <entry name="!!I_1_DAILYGIFT">Omaggio quotidiano</entry>
@@ -360,11 +360,11 @@ Il giocatore 2 è una Schiappa!</entry>
 <entry name="!!2_FORCED_UPDATE">Nuova versione disponibile. Tocca per accedere allo store!</entry>
 <entry name="!!PARTY_HEADER_PLAINS">Il Party Pianure è LIVE!</entry>
 <entry name="!!CLEAR">COMPLETATO!</entry>
-<entry name="!!I_0_INFOBAR">Ricevi ogni giorno un omaggio dal &quot;Contenitore omaggi quotidiani&quot;!</entry>
+<entry name="!!I_0_INFOBAR">Esplora i sotterranei: battaglie più dure e ricompense rare!</entry>
 <entry name="!!DRINK_UP_DWEEB">Bevi, Schiappa!</entry>
-<entry name="!!TIP_Battle_End_002">Guadagna 3 stelle in una missione già completata per ricevere in regalo una gemma!</entry>
+<entry name="!!TIP_Battle_End_002">Ottieni tutte e 3 le stelle in una missione per un bonus di 500 monete!</entry>
 <entry name="!!TIP_Battle_End_003">Il Forziere algebrico contiene carte Eroe rarissime e incredibilmente potenti.</entry>
-<entry name="!!TIP_Battle_End_004">L&apos;energia del Cuore si ricarica nel corso del tempo, Aspetta che l&apos;indicatore si riempia o riempilo subito con una gemma!</entry>
+<entry name="!!TIP_Battle_End_004">Bloccato in una missione? Rigioca le precedenti quante volte vuoi per vincere carte e monete.</entry>
 <entry name="!!D_3_CARDBOX_NOT_ENOUGH_GEMS">L&apos;inventario ora è pari a {0}!</entry>
 <entry name="!!TIP_Battle_End_006">Le creature arcobaleno possono essere posizionate in qualsiasi paesaggio, ma hanno statistiche molto più basse delle altre.</entry>
 <entry name="!!TIP_Battle_End_007">Ti servono altre monete? Vendi delle carte o rigioca missioni già completate in precedenza per far cassa.</entry>
@@ -380,7 +380,7 @@ Il giocatore 2 è una Schiappa!</entry>
 <entry name="!!LOCAL_NOTIFICATION_FREE_DAILYGIFT">Oh, acc! Non ti scordare di ritirare il tuo omaggio quotidiano di Card Wars!</entry>
 <entry name="!!KEY_RING_CHRISTMAS_INFO">La specialissima Chiave delle vacanze ti consente di aprire il forziere vacanziero!</entry>
 <entry name="!!TIP_Battle_End_011">Le abilità degli Eroi hanno un timer e possono essere usate solo dopo aver giocato un certo numero di turni nella battaglia.</entry>
-<entry name="!!TIP_Battle_End_012">La prima volta che completi una missione del Cuore, la tua energia del Cuore si ricarica completamente!</entry>
+<entry name="!!TIP_Battle_End_012">Tutti i sotterranei sono aperti ogni giorno. Entra quando cerchi una sfida più dura!</entry>
 <entry name="!!TIP_Battle_End_013">Attacca i tuoi avversari posizionando le creature nelle corsie prive di difese.  Corsie vuote =  danni diretti!</entry>
 <entry name="!!TIP_Battle_End_014">Ripeti le missioni per creare quante più carte puoi dal Forgiacarte.</entry>
 <entry name="!!TIP_Battle_End_015">Ogni tanto fai una pausa e rilassati!</entry>
@@ -474,7 +474,7 @@ Verso il negozio delle gemme magiche...</entry>
 <entry name="!!DISCARD_PILE_PLAYER">Carte scartate del giocatore</entry>
 <entry name="!!D_3_DESC1">Usa 1 gemma per</entry>
 <entry name="!!D_3_DESC2">Usa 1 gemma per aumentare la dimensione del tuo inventario carte di 5</entry>
-<entry name="!!I_0_INFOBAR_HALLOWEEN">Ricevi ogni giorno un omaggio dalla &quot;Zucucca stregata&quot;!</entry>
+<entry name="!!I_0_INFOBAR_HALLOWEEN">Esplora i sotterranei: battaglie più dure e ricompense rare!</entry>
 <entry name="!!D_MARKET_INVENTORYINCREASE">Il tuo Inventario è stato aumentato di [FFFF00]5
 [FFFFFF]Il tuo Inventario è ora [FFFF00]{0}</entry>
 <entry name="!!PARTY_HEADER_SWAMP">Il Party Paludi è LIVE!</entry>
@@ -494,7 +494,7 @@ Verso il negozio delle gemme magiche...</entry>
 <entry name="!!Sidequest_MarshallLee_02">Già di ritorno e hai già finito? Fammi controllare come sono messe le cose. Mmm... Fan-ta-sti-co! Da non credere: la carta CANDYR ha raggiunto la sua piena potenzialità. Una carta da non sottovalutare! Complimenti, questa sì che è una carta da urlo!</entry>
 <entry name="!!F_4_HOWTOPLAY">Come giocare</entry>
 <entry name="!!F_4_THIRDPRIZE">Premio aggiuntivo:</entry>
-<entry name="!!GEM">Gemma</entry>
+<entry name="!!GEM">Moneta</entry>
 <entry name="!!D_MARKET_STAMINARESTORED">Cuori ripristinati!</entry>
 <entry name="!!FORMAT_CREATE_NEW_USER">Creazione di un nuovo utente &quot;{0}&quot;</entry>
 <entry name="!!COMPUTING_REWARDS">Conteggio ricompense</entry>
@@ -537,14 +537,14 @@ Forziere</entry>
 <entry name="!!6_NOTIFICATIONS_NOUPDATES">Non ci sono aggiornamenti</entry>
 <entry name="!!A_1_RESOLUTION_LOW">Bassa</entry>
 <entry name="!!DAYS_CLAIMED">Giorni reclamati</entry>
-<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Solo {0} monete per aprire! Trovi qui le carte da usare per crearne di nuove!</entry>
+<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Solo {0} monete per aprire. Sono garantite carte di rarità 3 stelle e oltre!</entry>
 <entry name="!!SUB_ALGEBRAIC">ALGEBRICA</entry>
 <entry name="!!DUNGEON_INFOPANEL">Inserisci qui le info sui sotterranei!</entry>
 <entry name="!!FC_EL_FISTO_Card">Possibilità di cuccarsi una rarissima carta algebrica</entry>
-<entry name="!!DAILY_GIFT_GEMS">Gemme!</entry>
+<entry name="!!DAILY_GIFT_GEMS">Monete!</entry>
 <entry name="!!STATUS_READY">PRONTO</entry>
 <entry name="!!I_1_REMAININGTIME">Omaggio tra:</entry>
-<entry name="!!Sidequest_Newt_02b">STIVALI! STIVALI! Mi servono subito. Ecco qua, prendi queste gemme e lasciami in pace con i miei nuovi STIVALI!</entry>
+<entry name="!!Sidequest_Newt_02b">STIVALI! STIVALI! Mi servono subito. Ecco qua, prendi queste monete e lasciami in pace con i miei nuovi STIVALI!</entry>
 <entry name="!!PARTY_HEADER_GOLD">Il Gala d&apos;oro è DISPONIBILE!</entry>
 <entry name="!!6_NOTIFICATIONS_RANK_CHANGED">Il tuo grado è cambiato</entry>
 <entry name="!!CARD">carta</entry>
@@ -558,4 +558,15 @@ Forziere</entry>
 <entry name="!!CLOUD_SAVE_SUCCESS">Salvataggio sul cloud riuscito.</entry>
 <entry name="!!Sidequest_MarshallLee_01">Ehilà. Come butta? Guarda te, ho trovato questa fantastica carta Vampiro. Ganzissimo, eh! Be&apos;, lo è molto di più quando è sveglio del tutto. Pensi di riuscire a gestirlo? Devi ricordare a &apos;sto tipetto come si combatte. Usalo e vinci 20 partite. Pensi di farcela? Ah, un&apos;altra cosa: devi finire il tutto entro il termine dell&apos;Evento di Halloween, sennò il tipetto non riuscirà mai a raggiungere la sua potenzialità piena.</entry>
 <entry name="!!BUTTON_CRAFT">Unisci</entry>
+<entry name="!!UPDATE_ASK">Card Wars {0} è disponibile!
+Dimensioni: {1} MB (Wi-Fi consigliato)</entry>
+<entry name="!!UPDATE_INSTALL">Installa</entry>
+<entry name="!!UPDATE_LATER">Più tardi</entry>
+<entry name="!!UPDATE_CANCEL">Annulla</entry>
+<entry name="!!UPDATE_PROGRESS">Download... {0}%</entry>
+<entry name="!!UPDATE_PREPARING">Preparazione dell&apos;aggiornamento...</entry>
+<entry name="!!UPDATE_READY">L&apos;aggiornamento è pronto. Tocca Installa e conferma nella schermata successiva. Se il telefono lo chiede, consenti a Card Wars di installare app.</entry>
+<entry name="!!UPDATE_RESTART">Riavvio...</entry>
+<entry name="!!UPDATE_FAILED">L&apos;aggiornamento non è riuscito. Controlla la connessione a internet e lo spazio libero, poi riprova.</entry>
+<entry name="!!UPDATE_MANUAL">Il gioco non può aggiornarsi in questa cartella. Tocca Installa per scaricare la nuova versione con il browser.</entry>
 </entries>

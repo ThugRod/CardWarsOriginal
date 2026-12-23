@@ -138,4 +138,6 @@ Ma torniamo rapidamente al menu principale per richiedere una NUOVA carta!</entr
 <entry name="!!TUTORIAL_TEXT_A7.5">Attacca il tuo avversario posizionando delle creature nelle corsie prive di difese. Corsie vuote =  danni diretti!</entry>
 <entry name="!!TUTORIAL_TEXT_DEFEND">Difendi!</entry>
 <entry name="!!TUTORIAL_TEXT_C4">Hai troppe carte in inventario! Vendile o fondile per eliminarne qualcuna. </entry>
+<entry name="!!TUTORIAL_TEXT_RULES1">Benvenuto in Card Wars! Per prima cosa, trascina le tue carte paesaggio sul tabellone. Ogni corsia accetta solo carte del suo paesaggio.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES2">A ogni turno spendi i punti magia per giocare creature, edifici e magie. Le creature attaccano ciò che si trova nella corsia di fronte. Se è vuota, il danno colpisce l&apos;eroe avversario. Portalo a 0 per vincere!</entry>
 </entries>

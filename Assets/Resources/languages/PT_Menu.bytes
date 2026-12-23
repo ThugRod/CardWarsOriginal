@@ -1,7 +1,7 @@
 <entries>
 <entry name="!!Sidequest_Toobs_01">Tubos! Tubos! Todos os nossos Tubos ficaram com medo e saíram correndo. Por favor, nos ajude a encontrar os 32 que estão faltando!</entry>
 <entry name="!!Sidequest_Fezz_01">Socorro! Um cara maluco com uma luva de forno acaba de passar por aqui. Ele fugiu com os meus chapéus. Se havia muitos? 16 deles. Se conseguir recuperá-los, vai ganhar uma recompensa irada.</entry>
-<entry name="!!I_0_INFOBAR_HOLIDAY">Ganhe um brinde da &quot;Caixa de Feliz Natal&quot; todos os dias!</entry>
+<entry name="!!I_0_INFOBAR_HOLIDAY">Explore as masmorras: lutas mais difíceis e recompensas raras!</entry>
 <entry name="!!FC_EL_FISTO_COMPLETE">Você venceu. Aqui, leve minha carta rara e preciosa. El Fisto está cansado.</entry>
 <entry name="!!F_LEADERBOARDS_WINS">Guerras vencidas:</entry>
 <entry name="!!C_0_CARDBOX">Caixa de cartas</entry>
@@ -38,7 +38,7 @@ com sucessol</entry>
 <entry name="!!LEVEL">Nível</entry>
 <entry name="!!A_4_CN">Cartoon Network</entry>
 <entry name="!!I_1_DAILYGIFT_HALLOWEEN">Brinde de Gostosuras ou Travessuras</entry>
-<entry name="!!D_3_CARDBOX_NOT_ENOUGH_COINS">Não há pedras suficientes!</entry>
+<entry name="!!D_3_CARDBOX_NOT_ENOUGH_COINS">Não há moedas suficientes!</entry>
 <entry name="!!A_5_REDEEMSUCCESS">Carta Desbloqueada!</entry>
 <entry name="!!C_1_INFOBAR">Aqui você pode criar baralhos e administrar suas cartas!</entry>
 <entry name="!!ERROR_REQUIRESINTERNETCONNECTION">Você precisa estar conectado à internet para jogar Guerra de Cartas.
@@ -127,7 +127,7 @@ Salvo</entry>
 <entry name="!!A_1_RESOLUTION">Resolução</entry>
 <entry name="!!C_0_CRAFTCARDS">Criar cartas</entry>
 <entry name="!!1B_TOU">Termos de Uso</entry>
-<entry name="!!D_0_INFOBAR">Compre joias, espaço para estoque e recupere sua energia</entry>
+<entry name="!!D_0_INFOBAR">Cartas demais? Consiga mais espaço no estoque aqui!</entry>
 <entry name="!!D_0_INVENTORY">Aumentar o 
 estoque</entry>
 <entry name="!!SUB_OUT_OF_CARDS">Cartas Esgotadas</entry>
@@ -137,7 +137,7 @@ estoque</entry>
 <entry name="!!FORMAT_TEST_RESULT">Resultado do teste: {0}</entry>
 <entry name="!!F_0_SINGLEPLAYER">Buscas</entry>
 <entry name="!!E_2_INFOBAR">Toque para ver seu prêmio!</entry>
-<entry name="!!I_4_DUNGEON">Masmorras da Perdição Diárias</entry>
+<entry name="!!I_4_DUNGEON">Masmorras da Perdição</entry>
 <entry name="!!DAILY_GIFT_COINS">Moedas!</entry>
 <entry name="!!CONFIRM_CLOUD_LOAD">Todo o progresso no seu jogo salvo atual será sobrescrito com o jogo salvo na iCloud. Continuar?</entry>
 <entry name="!!D_2_INFOBAR__AMAZON">Pacotes de joias custam dinheiro de verdade, e as compras são pagas através da sua conta da Amazon</entry>
@@ -151,7 +151,7 @@ estoque</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER12">Conexão NAT não necessária</entry>
 <entry name="!!FORMAT_PLAYER_GOES_FIRST">Jogador {0} vai primeiro!</entry>
 <entry name="!!ERROR_CONNECTIVITYCONTROLLER7">Capacidade NAT limitada de conexão. Erro ao se conectar a todos os tipos de servidores NAT. Rodar um servidor não é recomendado, já que nem todos poderão se conectar.</entry>
-<entry name="!!GEMS">Pedras</entry>
+<entry name="!!GEMS">Moedas</entry>
 <entry name="!!A_0_SCREENNAME">OPÇÕES</entry>
 <entry name="!!TAP_CREATURE_TO_BLOCK_FLOOP">Toque em uma criatura para bloquear suas habilidades!</entry>
 <entry name="!!CARDS_WON">Cartas Obtidos:</entry>
@@ -246,7 +246,7 @@ Ganhou</entry>
 <entry name="!!Sidequest_PartyGod_02">Hã? Ah, você encontrou o GELO. Ótimo trabalho, não há festa sem GELO. Aqui está seu convite, o escrevi atrás de uma carta. Vamos nessa!</entry>
 <entry name="!!PARTY_DESC_SWAMP">Cartas do Pântano Inútil têm 5x mais chance de sair no Baú algébrico
 [FFEA00]Apresentando: Dr. Morte, Mamãe Aranha, Anjo Negro, Olho Vermelho, Árvore de Baixo e mais</entry>
-<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Desculpe, isso vai custar-{0} moedas para abrir.</entry>
+<entry name="!!ERROR_GATCHACHOOSECHEST_COINS">Você precisa de {0} moedas para abrir este baú.</entry>
 <entry name="!!TOURNAMENT_NAME_01">Torneio Carta Negra</entry>
 <entry name="!!TOURNAMENT_NAME_02">Torneio Carta Negra</entry>
 <entry name="!!TOURNAMENT_NAME_03">Torneio Carta Negra</entry>
@@ -325,13 +325,13 @@ Agora vá ralar na batalha, vença esse cara e ganhe uns troféus!  Pela Glória
 <entry name="!!F_4_SECONDPRIZE">Segundo prêmio:</entry>
 <entry name="!!PARTY_DESC_SAND">Criaturas da Praia Arenosa têm 5x mais chance de serem encontradas no Baú Algébrico.[FFEA00]Apresentando: Anjo de Lama, Fummy, Cavaleiro de Areia, Arenoso, Golem Perdido, Tortaclops, Parede de Areia e mais.</entry>
 <entry name="!!PARTY_DESC_HOLIDAY">Criaturas e Edifícios no Baú de Natal por Tempo Limitado![FFEA00]Apresentando: Vomitador de Sopa de Ervilha, Paladim, Gnomo do Arco-Íris, Muro de Chocolate e mais!</entry>
-<entry name="!!TIP_Battle_End_009">Tem muitas cartas? Use uma joia para aumentar seu espaço no estoque.</entry>
+<entry name="!!TIP_Battle_End_009">Tem muitas cartas? Use moedas para aumentar seu espaço no estoque.</entry>
 <entry name="!!F_4_ComingSoon">Em breve!</entry>
 <entry name="!!PARTY_HEADER_HOLIDAY">Festival de Natal AO VIVO!</entry>
 <entry name="!!PARTY_DESC_RARE">3x mais chances de cartas de raridade 4 e 5 estrelas no Baú algébrico.
 [FFEA00]Inclui criaturas, construções e feitiços.
 Cartas top como Corn Lord, Chefe Woadic, Balde de Pelúcia Maternal, Tortaclops, Regurgitador de Arco-íris e O Mariachi e mais</entry>
-<entry name="!!TIP_Battle_End_010">Se perder uma batalha, não tenha medo de usar uma joia para ressuscitar e voltar a embaralhar.</entry>
+<entry name="!!TIP_Battle_End_010">Se perder uma batalha, você pode gastar 500 moedas para ressuscitar e voltar a embaralhar.</entry>
 <entry name="!!Sidequest_VDay_03">Sozinho, tão sozinho. Estou cansado de ficar só, será que isso nunca vai acabar? Não conseguimos as 12 princesas a tempo... ai, ai... Vá embora, preciso ficar sozinho.</entry>
 <entry name="!!FC_EL_FISTO_ROUND">Rodada &lt;val&gt;</entry>
 <entry name="!!I_1_DAILYGIFT">Brinde Diário</entry>
@@ -367,11 +367,11 @@ Jogador 2 é um nerd!</entry>
 <entry name="!!2_FORCED_UPDATE">Nova versão disponível - toque para ir à loja!</entry>
 <entry name="!!PARTY_HEADER_PLAINS">O Carnaval das Planícies Azuis está ROLANDO!</entry>
 <entry name="!!CLEAR">PRONTO!</entry>
-<entry name="!!I_0_INFOBAR">Ganhe um brinde da &quot;Caixa de Presentes&quot; todos os dias!</entry>
+<entry name="!!I_0_INFOBAR">Explore as masmorras: lutas mais difíceis e recompensas raras!</entry>
 <entry name="!!DRINK_UP_DWEEB">Beba, Dweeb!</entry>
-<entry name="!!TIP_Battle_End_002">Ganhe 3 estrelas em uma missão já concluída para obter uma joia grátis!</entry>
+<entry name="!!TIP_Battle_End_002">Ganhe as 3 estrelas de uma missão para receber um bônus de 500 moedas!</entry>
 <entry name="!!TIP_Battle_End_003">Cartas de Heróis super raros, extremamente poderosos, podem ser encontradas nos Baús Algébricos.</entry>
-<entry name="!!TIP_Battle_End_004">A energia se regenera com o tempo. Volte quando estiver plena, ou use uma joia para reabastecê-la!</entry>
+<entry name="!!TIP_Battle_End_004">Travou em uma missão? Jogue as anteriores quantas vezes quiser para ganhar cartas e moedas.</entry>
 <entry name="!!D_3_CARDBOX_NOT_ENOUGH_GEMS">O estoque agora é de {0}!</entry>
 <entry name="!!TIP_Battle_End_006">As Criaturas do Arco-íris podem ser usadas em qualquer paisagem! Mas rendem menos pontos nas estatísticas.</entry>
 <entry name="!!TIP_Battle_End_007">Precisa de mais moedas? Venda algumas cartas, ou repita missões anteriores para ganhar algum dinheiro!</entry>
@@ -387,7 +387,7 @@ Jogador 2 é um nerd!</entry>
 <entry name="!!LOCAL_NOTIFICATION_FREE_DAILYGIFT">Ah! Não se esqueça de pegar seu brinde diário em Guerra das Cartas!</entry>
 <entry name="!!KEY_RING_CHRISTMAS_INFO">Com as chaves superespeciais de Natal, você abre o Baú de Natal!</entry>
 <entry name="!!TIP_Battle_End_011">As habilidades do Herói têm contadores. Você tem que jogar certo número de vezes para poder usá-las.</entry>
-<entry name="!!TIP_Battle_End_012">Ganhar uma Missão Coração pela primeira vez reabastece plenamente sua energia!</entry>
+<entry name="!!TIP_Battle_End_012">Todas as masmorras abrem todos os dias. Entre quando quiser uma luta mais difícil!</entry>
 <entry name="!!TIP_Battle_End_013">Ataque seus inimigos colocando criaturas em pistas indefesas.  Pistas vazias =  Prejuízo certo</entry>
 <entry name="!!TIP_Battle_End_014">Repita missões para produzir a maior quantidade possível de cartas na Fornalha.</entry>
 <entry name="!!TIP_Battle_End_015">Faça uma pausa de vez em quando e relaxe!</entry>
@@ -482,7 +482,7 @@ Verso il negozio delle gemme magiche...</entry>
 <entry name="!!DISCARD_PILE_PLAYER">Pilha de descarte do jogador</entry>
 <entry name="!!D_3_DESC1">Use 1 joia para</entry>
 <entry name="!!D_3_DESC2">Use 1 joia para aumentar seu estoque de cartas 5 vezes</entry>
-<entry name="!!I_0_INFOBAR_HALLOWEEN">Ganhe um brinde da &quot;Abóbora Assombrada&quot; todos os dias!</entry>
+<entry name="!!I_0_INFOBAR_HALLOWEEN">Explore as masmorras: lutas mais difíceis e recompensas raras!</entry>
 <entry name="!!D_MARKET_INVENTORYINCREASE">Seu estoque foi aumentado em [FFFF00]5
 [FFFFFF]Seu estoque atual é de [FFFF00]{0}</entry>
 <entry name="!!PARTY_HEADER_SWAMP">O Baile do Pântano Inútil está ROLANDO!</entry>
@@ -502,7 +502,7 @@ Verso il negozio delle gemme magiche...</entry>
 <entry name="!!Sidequest_MarshallLee_02">Você voltou! Já terminou? Deixe-me ver o que aconteceu. Hmm… Muito bom. Incrível, a carta do CANDYR alcançou seu potencial máximo. Que irado! Parabéns!</entry>
 <entry name="!!F_4_HOWTOPLAY">Como jogar</entry>
 <entry name="!!F_4_THIRDPRIZE">Prêmio adicional:</entry>
-<entry name="!!GEM">Joia</entry>
+<entry name="!!GEM">Moeda</entry>
 <entry name="!!D_MARKET_STAMINARESTORED">Os corações foram recuperados!</entry>
 <entry name="!!FORMAT_CREATE_NEW_USER">Criar novo usuário &quot;{0}&quot;</entry>
 <entry name="!!COMPUTING_REWARDS">Computando recompensas</entry>
@@ -546,14 +546,14 @@ Algébrico</entry>
 <entry name="!!6_NOTIFICATIONS_NOUPDATES">Nenhuma atualização</entry>
 <entry name="!!A_1_RESOLUTION_LOW">Baixo</entry>
 <entry name="!!DAYS_CLAIMED">Dias Reivindicados</entry>
-<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Somente {0} moedas para abrir! Cartas que podem ser usadas para criar novas cartas podem ser encontradas aqui!</entry>
+<entry name="!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM">Somente {0} moedas para abrir! Cartas com uma raridade de 3 estrelas + são garantidas!</entry>
 <entry name="!!SUB_ALGEBRAIC">Algébrico</entry>
 <entry name="!!DUNGEON_INFOPANEL">Informações da Masmorra aqui!</entry>
 <entry name="!!FC_EL_FISTO_Card">Chance de obter uma carta matematicamente rara</entry>
-<entry name="!!DAILY_GIFT_GEMS">Pedras!</entry>
+<entry name="!!DAILY_GIFT_GEMS">Moedas!</entry>
 <entry name="!!STATUS_READY">PREPARADO</entry>
 <entry name="!!I_1_REMAININGTIME">Brinde em:</entry>
-<entry name="!!Sidequest_Newt_02b">BOTAS! BOTAS! Preciso delas. Leve estas pedras e deixe-me a sós com minhas BOTAS.</entry>
+<entry name="!!Sidequest_Newt_02b">BOTAS! BOTAS! Preciso delas. Leve estas moedas e deixe-me a sós com minhas BOTAS.</entry>
 <entry name="!!PARTY_HEADER_GOLD">Gala Dourada AO VIVO!</entry>
 <entry name="!!6_NOTIFICATIONS_RANK_CHANGED">Seu Nível mudou.</entry>
 <entry name="!!CARD">carta</entry>
@@ -567,4 +567,15 @@ Algébrico</entry>
 <entry name="!!CLOUD_SAVE_SUCCESS">Salvo na iCloud com sucesso.</entry>
 <entry name="!!Sidequest_MarshallLee_01">E aí, o que manda? Veja só, encontrei esta carta irada de Vampiro! Ela fica ainda mais irada quando está totalmente desperta, acha que consegue dar conta? Preciso que você relembre esse mocinho como se luta. Ponha-o para brigar e vença 20 jogos. Consegue? Mais uma coisa, faça isso até o fim do Evento de Halloween, ou então o rapaz nunca descobrirá todo seu potencial.</entry>
 <entry name="!!BUTTON_CRAFT">Ofício</entry>
+<entry name="!!UPDATE_ASK">Card Wars {0} chegou!
+Tamanho do download: {1} MB (Wi-Fi recomendado)</entry>
+<entry name="!!UPDATE_INSTALL">Instalar</entry>
+<entry name="!!UPDATE_LATER">Depois</entry>
+<entry name="!!UPDATE_CANCEL">Cancelar</entry>
+<entry name="!!UPDATE_PROGRESS">Baixando... {0}%</entry>
+<entry name="!!UPDATE_PREPARING">Preparando a atualização...</entry>
+<entry name="!!UPDATE_READY">A atualização está pronta. Toque em Instalar e confirme na próxima tela. Se o celular pedir, permita que o Card Wars instale apps.</entry>
+<entry name="!!UPDATE_RESTART">Reiniciando...</entry>
+<entry name="!!UPDATE_FAILED">A atualização não funcionou. Verifique sua conexão com a internet e o espaço livre e tente de novo.</entry>
+<entry name="!!UPDATE_MANUAL">O jogo não consegue se atualizar nesta pasta. Toque em Instalar para baixar a nova versão no navegador.</entry>
 </entries>

@@ -31,7 +31,7 @@ un paesaggio personalizzato!</entry>
 <entry name="!!BS_Q_FLOOP">Flooppare?</entry>
 <entry name="!!BS_M_5_PRIZE">Hai vinto qualcosa!</entry>
 <entry name="!!BUTTON_CONTINUE">Continua</entry>
-<entry name="!!BS_M_9_GEMS">Hai {0} gemme magiche.</entry>
+<entry name="!!BS_M_9_GEMS">Hai {0} monete.</entry>
 <entry name="!!BS_M_12_PREFACE">Hai:</entry>
 <entry name="!!BUTTON_NO">No</entry>
 <entry name="!!BS_P_7_OUTOFCARDS_HEADER">Carte esaurite!</entry>
@@ -71,14 +71,14 @@ un paesaggio personalizzato!</entry>
 <entry name="!!LEVEL_TREEHOUSE">Casa sull&apos;albero</entry>
 <entry name="!!BS_BUTTON_READY">Pronto</entry>
 <entry name="!!QM_M_HEADER">BLOCCATO!</entry>
-<entry name="!!QM_L_HEADER">Ti sei aggiudicato una Gemma!</entry>
+<entry name="!!QM_L_HEADER">Hai ottenuto 500 monete!</entry>
 <entry name="!!LEVEL_ICEKINGDOM">Regno di ghiaccio</entry>
 <entry name="!!BS_P_4_REPLACE">Sostituisci</entry>
 <entry name="!!BS_M_3_DESC">Se molli ora, 
 rinunci a:</entry>
 <entry name="!!BS_B_4_BOTTLESPIN">Striscia il dito per far girare la bottiglia</entry>
 <entry name="!!BS_Q_12_HEADER">Vuoi arrenderti?</entry>
-<entry name="!!BS_M_10_HEADER">Zero gemme!</entry>
+<entry name="!!BS_M_10_HEADER">Non hai monete a sufficienza!</entry>
 <entry name="!!DM_BUTTON_SORT_CAPS">ORDINA</entry>
 <entry name="!!DM_STATS_SPELLS">Incantesimi </entry>
 <entry name="!!BS_N_0_NEXT">Prossimo</entry>
@@ -94,26 +94,28 @@ rinunci a:</entry>
 <entry name="!!LEVEL_BEACH">Zuffa sulla spiaggia</entry>
 <entry name="!!BS_Q_12_DESC">Ehi! Hai davvero intenzione di arrenderti e fare una figura del genere? Saremo sconfitti!</entry>
 <entry name="!!DM_B_0_LEVEL">Livello:</entry>
-<entry name="!!BS_P_10_DESC">Acquistare altre gemme?</entry>
+<entry name="!!BS_P_10_DESC">Vinci missioni o vendi carte
+per guadagnarne altre.</entry>
 <entry name="!!QM_N_HEADER">Storia completata</entry>
 <entry name="!!BS_B_5_DRAGLANDSCAPE">Trascina qualsiasi carta su uno dei tuoi Paesaggi</entry>
-<entry name="!!BS_M_10_BUY">Ne vuoi acquistare?</entry>
+<entry name="!!BS_M_10_BUY">Vinci missioni o vendi carte
+per guadagnarne altre.</entry>
 <entry name="!!QM_F_LEVEL">Livello</entry>
 <entry name="!!LEVEL_CAVE">Da Marceline</entry>
 <entry name="!!LEVEL_MARSH">Pratoni toffolettoni</entry>
-<entry name="!!BS_P_10_HEADER">Zero gemme!</entry>
+<entry name="!!BS_P_10_HEADER">Non hai monete a sufficienza!</entry>
 <entry name="!!DM_C_0_INVENTORY">{0} in inventario</entry>
 <entry name="!!BS_M_0_QUESTID">ID missione</entry>
 <entry name="!!DM_B_0_DECKSIZE">Dimensioni mazzo:</entry>
 <entry name="!!BS_M_12_LOOT">Raccogli!</entry>
 <entry name="!!QM_K_HEADER">Nuova Carta creata!</entry>
 <entry name="!!DM_B_0_XP">Al prossimo</entry>
-<entry name="!!BS_M_10_PREFACE">Sei a secco di gemme magiche!</entry>
+<entry name="!!BS_M_10_PREFACE">Ti servono 500 monete!</entry>
 <entry name="!!QM_O_5_DESC">Torna quando avrai Oro o Gemme a sufficienza per combattere.</entry>
 <entry name="!!BS_Q_Activate">Attivare?</entry>
 <entry name="!!DM_STATS_CREATURES">Creature </entry>
 <entry name="!!DM_SORT_RARE">Rarità</entry>
-<entry name="!!BS_M_6_SPEND">Spendi 1
+<entry name="!!BS_M_6_SPEND">Spendi 500
 
 per continuare</entry>
 <entry name="!!N_1_REVEAL_ALL">Mostra tutto</entry>
@@ -161,14 +163,14 @@ I tuoi amici di Kung Fu Factory</entry>
 <entry name="!!BS_P_5_RETURNMAINMENU">Vuoi abbandonare questa battaglia? 
 
 Tornando al menu principale, perderai tutte le monete, i forzieri e gli XP fin qui accumulati.</entry>
-<entry name="!!BS_M_9_CONTINUE">Vuoi usare 1 gemma magica per continuare?</entry>
+<entry name="!!BS_M_9_CONTINUE">Vuoi spendere 500 monete per continuare?</entry>
 <entry name="!!DM_B_1_ERROR_TOO_MANY_DUPLICATES">Hai troppe carte doppie! Ogni mazzo può contenere solo quattro carte uguali.</entry>
 <entry name="!!DM_SORT_FACT">Fazione</entry>
 <entry name="!!DM_BUTTON_CREATURES">Creature</entry>
 <entry name="!!LEVEL_ICE">Regno dei ghiacci</entry>
 <entry name="!!QM_F_PLAY">GIOCA!</entry>
 <entry name="!!BS_M_0_XPEARNED">XP guadagnata</entry>
-<entry name="!!BS_P_8_COST">1 gemma per mischiare</entry>
+<entry name="!!BS_P_8_COST">500 monete per mischiare</entry>
 <entry name="!!BS_P_3_WARNING">Non hai speso tutti i tuoi Punti Magia. Vuoi combattere comunque?</entry>
 <entry name="!!BS_B_3_SPINDESC">Gira per vedere a chi tocca per primo!</entry>
 <entry name="!!QM_I_NEWHEROCARD">NUOVA CARTA EROE ACQUISITA!</entry>
@@ -184,7 +186,7 @@ Tornando al menu principale, perderai tutte le monete, i forzieri e gli XP fin q
 Le regole sono queste.</entry>
 <entry name="!!BS_O_MAXHP">Valore massimo PV:</entry>
 <entry name="!!BS_M_1_MAP">MAPPA</entry>
-<entry name="!!QM_L_DESC">Puoi utilizzare le gemme per ampliare il tuo inventario, acquistare carte rare e un sacco di altre cose!</entry>
+<entry name="!!QM_L_DESC">Puoi utilizzare le monete per aprire forzieri, creare carte, ampliare il tuo inventario e un sacco di altre cose!</entry>
 <entry name="!!DM_B_1_CANCEL">Annulla</entry>
 <entry name="!!Q_5_PERFECT">Perfetto!</entry>
 <entry name="!!BS_M_1_DECK">MAZZO</entry>

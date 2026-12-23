@@ -241,7 +241,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mAtlas: {fileID: 114182652808670402, guid: 1c4a0467e9f0a724f9318d38d4c75cb6, type: 2}
-  mSpriteName: UI_Gem_Icon
+  mSpriteName: UI_Coin_Icon
   mFillCenter: 1
   mType: 0
   mFillDirection: 4

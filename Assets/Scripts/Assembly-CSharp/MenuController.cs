@@ -139,6 +139,15 @@ public class MenuController : ReloadHandler
 		hasAwardStuff = false;
 	}
 
+	/// On the title screen or the main menu, where a message does not interrupt anything.
+	public bool IsAtFrontPage
+	{
+		get
+		{
+			return MenuState == MenuStates.Start || MenuState == MenuStates.MainMenu;
+		}
+	}
+
 	public static MenuController GetInstance()
 	{
 		return g_menuController;
@@ -199,14 +208,14 @@ public class MenuController : ReloadHandler
 		}
 		if (MenuStartupState == MenuStartupStates.Logo_Panel_Visible)
 		{
-			if (LogoPanel != null && !LogoPanel.IsComplete)
+			// The loading picture stays up until there is a menu to show.
+			if (!SessionManager.GetInstance().IsReady() || !IsAsyncLoadComplete())
 			{
 				return;
 			}
-			PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-			if (!instance.isInitialized || !IsAsyncLoadComplete())
+			if (LogoPanel != null)
 			{
-				SwitchToWait();
+				LogoPanel.Complete();
 			}
 			MenuStartupState = MenuStartupStates.Logging_In;
 		}
@@ -228,7 +237,7 @@ public class MenuController : ReloadHandler
 				SwitchToUpdate();
 				MenuStartupState = MenuStartupStates.Startup_Complete;
 			}
-			else if (null != instance4 && (!instance4.HasAgreedToTOS || !instance4.HasAgreedToPP))
+			else if (SQSettings.Online && null != instance4 && (!instance4.HasAgreedToTOS || !instance4.HasAgreedToPP))
 			{
 				StartCoroutine(SwitchToAcceptPolicies());
 				MenuStartupState = MenuStartupStates.Accept_Policies;

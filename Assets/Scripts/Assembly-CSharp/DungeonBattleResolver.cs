@@ -94,15 +94,10 @@ public class DungeonBattleResolver : BattleResolver
 		}
 		pInfo.Coins += questData.CoinsRewarded;
 		pInfo.Coins += instance.earnedCoin;
-		pInfo.Gems += instance.earnedGem;
+		pInfo.Coins += Economy.GemsToCoins(instance.earnedGem);
 		if (questData.LeaderAwarded.Trim().Length > 0 && newlyCleared)
 		{
 			LeaderManager.Instance.AddNewLeaderIfUnique(questData.LeaderAwarded);
-		}
-		if (questData.StaminaAwarded != 0 && newlyCleared)
-		{
-			pInfo.Stamina_Max++;
-			pInfo.Stamina = Mathf.Max(pInfo.Stamina, pInfo.Stamina_Max);
 		}
 	}
 }

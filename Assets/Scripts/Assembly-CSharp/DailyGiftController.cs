@@ -416,13 +416,10 @@ public class DailyGiftController : MonoBehaviour
 			instance.Coins += dailyGift.Quantity;
 			break;
 		case "Gems":
-			instance.Gems += dailyGift.Quantity;
+			instance.Coins += Economy.GemsToCoins(dailyGift.Quantity);
 			break;
 		case "Trophies":
 			instance.TotalTrophies += dailyGift.Quantity;
-			break;
-		case "Hearts":
-			instance.Stamina += dailyGift.Quantity;
 			break;
 		case "Card normal":
 		{
@@ -472,7 +469,7 @@ public class DailyGiftController : MonoBehaviour
 	public void CheckGems()
 	{
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		if (instance.Gems - DailyGiftDataManager.Instance.RetyGemCost < 0)
+		if (instance.Coins < Economy.GemsToCoins(DailyGiftDataManager.Instance.RetyGemCost))
 		{
 			if (NotEnoughGemsTween != null)
 			{
@@ -498,7 +495,7 @@ public class DailyGiftController : MonoBehaviour
 		}
 		else
 		{
-			instance.Gems -= DailyGiftDataManager.Instance.RetyGemCost;
+			instance.Coins -= Economy.GemsToCoins(DailyGiftDataManager.Instance.RetyGemCost);
 			MetricsGemsSpent = true;
 		}
 	}

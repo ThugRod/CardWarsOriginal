@@ -6,8 +6,6 @@ public class VirtualGoods
 
 	public int Gems;
 
-	public int Hearts;
-
 	public int Coins;
 
 	public int Inventory;

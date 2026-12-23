@@ -96,8 +96,15 @@ public class KFFRequestorController : MonoBehaviour
 		return StartCoroutine(ShowPlacement(placement, waitSecs));
 	}
 
+	/// Promotions came from a service that no longer exists.
+	private static readonly bool PromotionsEnabled = false;
+
 	public bool RequestContent(string name)
 	{
+		if (!PromotionsEnabled)
+		{
+			return false;
+		}
 		if (PlacementState == PlacementStates.PlacementStarted)
 		{
 			return false;

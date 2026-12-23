@@ -4,8 +4,6 @@ using UnityEngine;
 [RequireComponent(typeof(QuestLaunchHelper))]
 public class CWQuestLoad : MonoBehaviour
 {
-	public UIButtonTween ShowStaminaError;
-
 	public UIButtonTween ShowTooManyCardsError;
 
 	public UIButtonTween ShowFCLeaderPopup;
@@ -78,7 +76,6 @@ public class CWQuestLoad : MonoBehaviour
 			}
 			return false;
 		}
-		int num;
 		if (!GlobalFlags.Instance.InMPMode)
 		{
 			if (characterData.ID == opponent.ID)
@@ -94,16 +91,6 @@ public class CWQuestLoad : MonoBehaviour
 				}
 				return false;
 			}
-			num = currentQuest.StaminaCost;
-		}
-		else
-		{
-			num = RankManager.Instance.FindRank(instance.DeckManager.GetHighestLeaderRank()).PVPParticipationCost;
-		}
-		if (instance.Stamina < num)
-		{
-			ShowStaminaError.Play(true);
-			return false;
 		}
 		switch (currentQuest.LeaderRestriction)
 		{
@@ -172,14 +159,13 @@ public class CWQuestLoad : MonoBehaviour
 				yield break;
 			}
 			GlobalFlags Flags = GlobalFlags.Instance;
-			int EntryFee = (Flags.InMPMode ? RankManager.Instance.FindRank(pinfo.DeckManager.GetHighestLeaderRank()).PVPParticipationCost : qd.StaminaCost);
 			ElFistoController efc = GetComponent<ElFistoController>();
 			bool elFistoMode = null != efc && efc.ShouldShowElFisto();
 			if (elFistoMode)
 			{
 				qd = efc.GetElFistoQuestData();
 			}
-			pinfo.StartMatch(qd, EntryFee);
+			pinfo.StartMatch(qd);
 			qd.LoadingScreenTextureName = MapControllerBase.GetInstance().LoadingScreenTextureName;
 			LeaderSelect.SaveSelectedLeaderToPlayerDeck();
 			pinfo.Save();
@@ -188,7 +174,6 @@ public class CWQuestLoad : MonoBehaviour
 			{
 				sqhud.SetActive(false);
 			}
-			Singleton<AnalyticsManager>.Instance.LogStaminaConsumed(questContext, EntryFee, pinfo.Stamina, pinfo.Stamina_Max, int.Parse(qd.QuestID));
 			UIButtonTween tween = GetComponent<UIButtonTween>();
 			if (tween != null)
 			{

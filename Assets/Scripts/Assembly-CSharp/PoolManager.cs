@@ -7,6 +7,8 @@ public class PoolManager : MonoBehaviour
 {
 	public List<GameObject> objectMasterList = new List<GameObject>();
 
+	private Dictionary<string, GameObject> prefabs = new Dictionary<string, GameObject>();
+
 	private Dictionary<string, Stack<GameObject>> objectStore = new Dictionary<string, Stack<GameObject>>();
 
 	public List<PreloadEntry> preload = new List<PreloadEntry>();
@@ -124,6 +126,16 @@ public class PoolManager : MonoBehaviour
 		{
 			return null;
 		}
+		GameObject prefab;
+		if (dictionary[poolName].Count == 0)
+		{
+			// More copies are in play than were set aside when the battle loaded.
+			if (!Instance.prefabs.TryGetValue(poolName, out prefab) || prefab == null)
+			{
+				return null;
+			}
+			PopulateStore(prefab, poolName, 1);
+		}
 		GameObject gameObject = dictionary[poolName].Pop();
 		Transform transform = gameObject.transform;
 		transform.position = position;
@@ -221,6 +233,7 @@ public class PoolManager : MonoBehaviour
 	public static void PopulateStore(GameObject prefab, string poolName, int count)
 	{
 		Transform parent = Instance.transform;
+		Instance.prefabs[poolName] = prefab;
 		Stack<GameObject> value = null;
 		Dictionary<string, Stack<GameObject>> dictionary = Instance.objectStore;
 		if (!dictionary.TryGetValue(poolName, out value))

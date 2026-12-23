@@ -1,6 +1,4 @@
 using UnityEngine;
-using UnityEngine.Networking;
-using System.Collections;
 using System.Net;
 using System.Collections.Generic;
 using Newtonsoft.Json;
@@ -40,33 +38,6 @@ public class ConnectivityController : MonoBehaviour
 	public void Update()
 	{
 	}
-
-    public bool CheckInternet()
-    {
-        StartCoroutine(CheckInternetCoroutine());
-        return isValid;
-    }
-
-	    private IEnumerator CheckInternetCoroutine()
-    {
-        UnityWebRequest request = new UnityWebRequest("https://www.google.com");
-        yield return request.SendWebRequest();
-
-        if (request.result == UnityWebRequest.Result.Success)
-        {
-            isValid = true;
-        }
-        else
-        {
-            isValid = false;
-        }
-
-        if (!isValid)
-        {
-            // Handle no internet connection
-            Debug.Log("No internet connection");
-        }
-    }
 
 	public void CheckServer()
 	{

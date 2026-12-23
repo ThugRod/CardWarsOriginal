@@ -205,7 +205,7 @@ public class PurchaseManager : Singleton<PurchaseManager>
 	{
 		UnityEngine.Object.DontDestroyOnLoad(this);
 		AmazonDevice = KFFCSUtils.IsAmazonDevice();
-		m_Listener = new GooglePurchaseListener();
+		// Nothing is sold any more, so there is no store to connect to and m_Listener stays empty.
 	}
 
 	private void OnEnable()
@@ -248,11 +248,9 @@ public class PurchaseManager : Singleton<PurchaseManager>
 	public void PurchaseProduct(string a_productID, ProductPurchaseCallback a_Callback)
 	{
 		TFUtils.DebugLog("calling KFF.PurchaseProduct", "iap");
-		RedeemPurchase(a_productID);
-		return;
-		if (m_Listener != null)
+		if (a_Callback != null)
 		{
-			m_Listener.PurchaseProduct(a_productID, a_Callback);
+			a_Callback(ProductPurchaseResult.Cancelled, null, "The shop is closed");
 		}
 	}
 
@@ -497,8 +495,7 @@ public class PurchaseManager : Singleton<PurchaseManager>
 			if (instance.Coins >= (int)product.price)
 			{
                 TFUtils.DebugLog("RedeemPurchase granting " + product.productCount + " gems from " + product.productID, "iap");
-                instance.Gems += product.productCount;
-                instance.Coins -= (int)product.price;
+                instance.Coins += Economy.GemsToCoins(product.productCount) - (int)product.price;
             }
             break;
 		case "coin":
@@ -554,9 +551,8 @@ public class PurchaseManager : Singleton<PurchaseManager>
 		{
 			instance.IncOccuranceCounter(occuranceString);
 		}
-		instance.Gems += virtualGoods.Gems;
+		instance.Coins += Economy.GemsToCoins(virtualGoods.Gems);
 		instance.Coins += virtualGoods.Coins;
-		instance.Stamina += virtualGoods.Hearts;
 		instance.MaxInventory += virtualGoods.Inventory;
 		foreach (string card in virtualGoods.Cards)
 		{

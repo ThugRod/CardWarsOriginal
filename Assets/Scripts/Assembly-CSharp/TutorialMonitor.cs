@@ -198,17 +198,6 @@ public class TutorialMonitor : MonoBehaviour
 			}
 			break;
 		}
-		case TutorialTrigger.LandscapeSelection:
-			if (landscapeCardTutorialText != null)
-			{
-				landscapeCardTutorialText.SetActive(true);
-				UILabel uILabel = landscapeCardTutorialText.gameObject.GetComponentInChildren(typeof(UILabel)) as UILabel;
-				if (uILabel != null)
-				{
-					uILabel.enabled = true;
-				}
-			}
-			break;
 		case TutorialTrigger.FirstLandscape:
 		case TutorialTrigger.SecondLandscape:
 		case TutorialTrigger.ThirdLandscape:

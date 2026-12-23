@@ -11,7 +11,7 @@ public class ForcedUpdate : MonoBehaviour
 		}
 		else
 		{
-			Application.OpenURL("https://github.com/shishkabob27/CardWars/releases");
+			Application.OpenURL("https://github.com/ThugRod/CardWarsOriginal/releases");
 		}
 	}
 }

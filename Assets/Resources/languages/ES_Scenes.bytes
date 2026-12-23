@@ -31,7 +31,7 @@ un paisaje personalizado!</entry>
 <entry name="!!BS_Q_FLOOP">¿Activar?</entry>
 <entry name="!!BS_M_5_PRIZE">¡Has ganado un premio!</entry>
 <entry name="!!BUTTON_CONTINUE">Continuar</entry>
-<entry name="!!BS_M_9_GEMS">Tienes {0} gema(s) mágica(s).</entry>
+<entry name="!!BS_M_9_GEMS">Tienes {0} monedas.</entry>
 <entry name="!!BS_M_12_PREFACE">Obtienes:</entry>
 <entry name="!!BUTTON_NO">No</entry>
 <entry name="!!BS_P_7_OUTOFCARDS_HEADER">¡No quedan cartas!</entry>
@@ -71,14 +71,14 @@ un paisaje personalizado!</entry>
 <entry name="!!LEVEL_TREEHOUSE">Casa en el Árbol</entry>
 <entry name="!!BS_BUTTON_READY">Lista</entry>
 <entry name="!!QM_M_HEADER">¡NO ES DISPONIBLE!</entry>
-<entry name="!!QM_L_HEADER">¡Recibiste una Gema!</entry>
+<entry name="!!QM_L_HEADER">¡Recibiste 500 monedas!</entry>
 <entry name="!!LEVEL_ICEKINGDOM">Reino Helado</entry>
 <entry name="!!BS_P_4_REPLACE">Reemplazar</entry>
 <entry name="!!BS_M_3_DESC">Si sales ahora,
 perderás:</entry>
 <entry name="!!BS_B_4_BOTTLESPIN">Desliza el dedo para hacer que gire</entry>
 <entry name="!!BS_Q_12_HEADER">¿Te rindes?</entry>
-<entry name="!!BS_M_10_HEADER">¡No te quedan gemas!</entry>
+<entry name="!!BS_M_10_HEADER">¡No hay suficientes monedas!</entry>
 <entry name="!!DM_BUTTON_SORT_CAPS">ORDENAR</entry>
 <entry name="!!DM_STATS_SPELLS">Hechizos</entry>
 <entry name="!!BS_N_0_NEXT">Siguiente</entry>
@@ -94,26 +94,28 @@ perderás:</entry>
 <entry name="!!LEVEL_BEACH">Pleito en la Playa</entry>
 <entry name="!!BS_Q_12_DESC">¡Quieto ahí! ¿De verdad quieres rendirte y ser un merluzo? ¡Nos vas a arrastrar al fracaso!</entry>
 <entry name="!!DM_B_0_LEVEL">Nivel:</entry>
-<entry name="!!BS_P_10_DESC">¿Comprar más gemas?</entry>
+<entry name="!!BS_P_10_DESC">Gana misiones o vende
+cartas para conseguir más.</entry>
 <entry name="!!QM_N_HEADER">Historia Completa</entry>
 <entry name="!!BS_B_5_DRAGLANDSCAPE">Arrastra cualquier carta hacia uno de tus paisajes</entry>
-<entry name="!!BS_M_10_BUY">¿Quieres comprar?</entry>
+<entry name="!!BS_M_10_BUY">Gana misiones o vende
+cartas para conseguir más.</entry>
 <entry name="!!QM_F_LEVEL">Nivel</entry>
 <entry name="!!LEVEL_CAVE">de Marcelina</entry>
 <entry name="!!LEVEL_MARSH">Prados Malvavisco</entry>
-<entry name="!!BS_P_10_HEADER">¡No te quedan gemas!</entry>
+<entry name="!!BS_P_10_HEADER">¡No hay suficientes monedas!</entry>
 <entry name="!!DM_C_0_INVENTORY">{0} en inventario</entry>
 <entry name="!!BS_M_0_QUESTID">ID de Misión</entry>
 <entry name="!!DM_B_0_DECKSIZE">Tamaño del Mazo:</entry>
 <entry name="!!BS_M_12_LOOT">¡Recoger!</entry>
 <entry name="!!QM_K_HEADER">¡Nueva Carta para crear!</entry>
 <entry name="!!DM_B_0_XP">Próximo nivel:</entry>
-<entry name="!!BS_M_10_PREFACE">¡No tienes gemas mágicas!</entry>
+<entry name="!!BS_M_10_PREFACE">¡Necesitas 500 monedas para eso!</entry>
 <entry name="!!QM_O_5_DESC">Vuelve cuando tengas suficiente oro o Gemas para luchar.</entry>
 <entry name="!!BS_Q_Activate">¿Activar?</entry>
 <entry name="!!DM_STATS_CREATURES">Criaturas</entry>
 <entry name="!!DM_SORT_RARE">Rareza</entry>
-<entry name="!!BS_M_6_SPEND">Gasta 1
+<entry name="!!BS_M_6_SPEND">Gasta 500
 
 para continuar</entry>
 <entry name="!!N_1_REVEAL_ALL">Destapar todas</entry>
@@ -162,7 +164,7 @@ Todos tus amigos en Kung Fu Factory</entry>
 <entry name="!!BS_P_5_RETURNMAINMENU">¿Quieres abandonar la batalla?
 
 Perderás todas las monedas, cofres y EXP que hayas recogido si vuelves al menú principal.</entry>
-<entry name="!!BS_M_9_CONTINUE">¿Quieres usar 1 gema mágica para continuar?</entry>
+<entry name="!!BS_M_9_CONTINUE">¿Quieres gastar 500 monedas para continuar?</entry>
 <entry name="!!DM_B_1_ERROR_TOO_MANY_DUPLICATES">¡Tienes demasiadas cartas dupliques! Solo puedes tener cuatro cartas del mismo tipo por mazo.</entry>
 <entry name="!!DM_SORT_FACT">Facción</entry>
 <entry name="!!DM_BUTTON_CREATURES">Criaturas</entry>
@@ -170,7 +172,7 @@ Perderás todas las monedas, cofres y EXP que hayas recogido si vuelves al menú
 <entry name="!!QM_F_PLAY">¡JUEGA!</entry>
 <entry name="!!BS_M_0_XPEARNED">Obtenida</entry>
 <entry name="!!M_1_DECK">MAZO</entry>
-<entry name="!!BS_P_8_COST">Barajar por una gema</entry>
+<entry name="!!BS_P_8_COST">Barajar por 500 monedas</entry>
 <entry name="!!BS_P_3_WARNING">No has gastado todos tus puntos de magia, ¿quieres combatir igualmente?</entry>
 <entry name="!!BS_B_3_SPINDESC">¡Gira la botella para ver quién empieza!</entry>
 <entry name="!!QM_I_NEWHEROCARD">¡NUEVA CARTA DE HÉROE ADQUIRIDA!</entry>
@@ -186,7 +188,7 @@ Perderás todas las monedas, cofres y EXP que hayas recogido si vuelves al menú
 Son las normas.</entry>
 <entry name="!!BS_O_MAXHP">Ahora el máx. de PV es</entry>
 <entry name="!!BS_M_1_MAP">MAPA</entry>
-<entry name="!!QM_L_DESC">¡Puedes usar Gemas para expandir tu inventario, comprar cartas raras, y mucho más!</entry>
+<entry name="!!QM_L_DESC">¡Puedes usar monedas para abrir cofres, crear cartas, expandir tu inventario y mucho más!</entry>
 <entry name="!!DM_B_1_CANCEL">Cancelar</entry>
 <entry name="!!Q_5_PERFECT">¡Perfecto!</entry>
 <entry name="!!BS_M_1_DECK">MAZO</entry>

@@ -71,11 +71,7 @@ public class QuestData
 
 	public int XPRewarded { get; set; }
 
-	public int StaminaAwarded { get; set; }
-
 	public string LeaderAwarded { get; set; }
-
-	public int StaminaCost { get; set; }
 
 	public int MinCoins { get; set; }
 
@@ -172,9 +168,7 @@ public class QuestData
 		LeaderLevel = TFUtils.LoadInt(dict, "LeaderLevel", 1);
 		MinXP = TFUtils.LoadInt(dict, "MinXP", 0);
 		MaxXP = TFUtils.LoadInt(dict, "MaxXP", 0);
-		StaminaAwarded = TFUtils.LoadInt(dict, "StaminaAwarded", 0);
 		LeaderAwarded = TFUtils.LoadString(dict, "LeaderAwarded");
-		StaminaCost = TFUtils.LoadInt(dict, "Stamina", 0);
 		MinCoins = TFUtils.LoadInt(dict, "MinCoins", 0);
 		MaxCoins = TFUtils.LoadInt(dict, "MaxCoins", 0);
 		LevelPrefab = TFUtils.LoadString(dict, "LevelPrefab");
@@ -423,9 +417,7 @@ public class QuestData
 		questData.MinXP = MinXP;
 		questData.MaxXP = MaxXP;
 		questData.XPRewarded = XPRewarded;
-		questData.StaminaAwarded = StaminaAwarded;
 		questData.LeaderAwarded = LeaderAwarded;
-		questData.StaminaCost = StaminaCost;
 		questData.MinCoins = MinCoins;
 		questData.MaxCoins = MaxCoins;
 		questData.CoinsRewarded = CoinsRewarded;

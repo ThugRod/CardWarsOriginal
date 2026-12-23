@@ -81,7 +81,7 @@ public class GetLeaderboardRewards : AsyncData<List<RewardData>>
 						break;
 					}
 					case TournamentManager.RewardType.Gem:
-						instance.Gems += item.Amount;
+						instance.Coins += Economy.GemsToCoins(item.Amount);
 						instance.Save();
 						break;
 					case TournamentManager.RewardType.Coin:

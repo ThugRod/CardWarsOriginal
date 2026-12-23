@@ -143,4 +143,6 @@ Aber hol dir zuerst eine TOLLE NEUE KARTE!</entry>
 <entry name="!!TUTORIAL_TEXT_A7.5">Greif deinen Gegner an, indem du Kreaturen in seinen unverteidigten Reihen platzierst. Leere Reihen = direkter Schaden!</entry>
 <entry name="!!TUTORIAL_TEXT_DEFEND">Verteidigen!</entry>
 <entry name="!!TUTORIAL_TEXT_C4">Du hast ZU VIELE Karten im Inventar! VERKAUFE Karten oder STELLE WELCHE HER, um ein paar loszuwerden.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES1">Willkommen bei Card Wars! Zieh zuerst deine Landschaftskarten auf das Brett. In jede Reihe passen nur Karten, die zu ihrer Landschaft gehören.</entry>
+<entry name="!!TUTORIAL_TEXT_RULES2">Gib in jeder Runde Magiepunkte aus, um Kreaturen, Gebäude und Zauber zu spielen. Kreaturen greifen an, was in der Reihe gegenüber steht. Ist sie leer, trifft der Schaden den gegnerischen Helden. Bring ihn auf 0, um zu gewinnen!</entry>
 </entries>

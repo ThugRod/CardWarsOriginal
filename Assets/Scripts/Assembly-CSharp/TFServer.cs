@@ -35,6 +35,7 @@ public class TFServer
 	public TFServer(CookieContainer cookies, int maxConnections)
 	{
 		this.cookies = cookies;
+		shortCircuitRequests = !SQSettings.Online;
 		TFWebClient.maxConnections = maxConnections;
 	}
 

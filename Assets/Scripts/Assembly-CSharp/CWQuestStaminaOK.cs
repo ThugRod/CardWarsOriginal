@@ -1,12 +1,6 @@
 using UnityEngine;
 
+/// Hearts were removed. Empty, because objects in the scenes still refer to this script.
 public class CWQuestStaminaOK : MonoBehaviour
 {
-	private void OnClick()
-	{
-		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		instance.Gems--;
-		instance.Stamina = Mathf.Max(instance.Stamina_Max, instance.Stamina);
-		Singleton<AnalyticsManager>.Instance.LogRechargePurchase();
-	}
 }

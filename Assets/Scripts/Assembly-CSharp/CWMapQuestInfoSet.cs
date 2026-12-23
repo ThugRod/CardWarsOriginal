@@ -25,7 +25,5 @@ public class CWMapQuestInfoSet : MonoBehaviour
 		instance3.lastQuestMapCameraIdealPos = instance.mainCamera.transform.position;
 		instance.SaveCameraPos(instance.mainCamera.transform.position, instance.mainCamera.GetComponent<Camera>().orthographicSize);
 		instance3.lastQuestMapCameraFOV = instance.mainCamera.GetComponent<Camera>().orthographicSize;
-		instance3.lastGem = instance2.Gems;
-		instance3.lastStaminaMax = instance2.Stamina_Max;
 	}
 }

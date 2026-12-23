@@ -14,13 +14,9 @@ public class ParametersManager : ILoadable
 
 	public int New_Player_Max_Inventory;
 
-	public int New_Player_Max_Stamina;
-
 	public int New_Player_Coins;
 
 	public int New_Player_Gems;
-
-	public int Stamina_Restoration_Rate;
 
 	public int Max_Leader_Level;
 
@@ -70,7 +66,6 @@ public class ParametersManager : ILoadable
 
 	public IEnumerator Load()
 	{
-		float stamina_minutes = 1f;
 		Dictionary<string, object>[] data = SQUtils.ReadJSONData("db_Parameters.json");
 		if (LoadingManager.ShouldYield())
 		{
@@ -96,17 +91,11 @@ public class ParametersManager : ILoadable
 			case "New_Player_Max_Inventory":
 				New_Player_Max_Inventory = TFUtils.LoadInt(dict, "Value", 1);
 				break;
-			case "New_Player_Max_Stamina":
-				New_Player_Max_Stamina = TFUtils.LoadInt(dict, "Value", 1);
-				break;
 			case "New_Player_Coins":
 				New_Player_Coins = TFUtils.LoadInt(dict, "Value", 0);
 				break;
 			case "New_Player_Gems":
 				New_Player_Gems = TFUtils.LoadInt(dict, "Value", 0);
-				break;
-			case "Stamina_Restoration_Rate":
-				stamina_minutes = TFUtils.LoadFloat(dict, "Value", 1f);
 				break;
 			case "Max_Leader_Level":
 				Max_Leader_Level = TFUtils.LoadInt(dict, "Value", 0);
@@ -162,7 +151,6 @@ public class ParametersManager : ILoadable
 				yield return null;
 			}
 		}
-		Stamina_Restoration_Rate = Mathf.FloorToInt(stamina_minutes * 60000f);
 	}
 
 	public void Destroy()

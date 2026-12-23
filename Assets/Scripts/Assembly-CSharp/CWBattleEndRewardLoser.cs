@@ -24,7 +24,7 @@ public class CWBattleEndRewardLoser : MonoBehaviour
 		if (GameState.Instance.BattleResolver == null && !GlobalFlags.Instance.InMPMode)
 		{
 			QuestData activeQuest = GameState.Instance.ActiveQuest;
-			instance.mQuestMatchStats[activeQuest.QuestType].Losses++;
+			instance.GetQuestMatchStats(activeQuest.QuestType).Losses++;
 		}
 		SideQuestManager.Instance.OnBattleEndLoser(GameState.Instance.ActiveQuest);
 	}

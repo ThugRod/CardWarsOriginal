@@ -3,12 +3,6 @@ using UnityEngine;
 
 public class CWQuestMapFlyGem : MonoBehaviour
 {
-	public enum EarningType
-	{
-		GEM,
-		HEART
-	}
-
 	public GameObject flyingObj;
 
 	public Transform parentTr;
@@ -19,15 +13,11 @@ public class CWQuestMapFlyGem : MonoBehaviour
 
 	public float time;
 
-	public Vector3 heartDestinationSize = new Vector3(0.1f, 0.1f, 0.1f);
-
 	public Vector3 gemDestinationSize = new Vector3(0.1f, 0.1f, 0.1f);
 
 	public AudioClip gemEarnedSound;
 
 	private CWUpdatePlayerStats playerStats;
-
-	public EarningType earningType;
 
 	private bool _keyPressed;
 
@@ -51,7 +41,7 @@ public class CWQuestMapFlyGem : MonoBehaviour
 	{
 		if (playerStats != null)
 		{
-			Transform transform = ((earningType != EarningType.HEART) ? playerStats.gemSprite.gameObject.transform : playerStats.heartSprite.gameObject.transform);
+			Transform transform = playerStats.coinLabel.transform;
 			Vector3 position = PanelManager.GetInstance().uiCamera.WorldToScreenPoint(transform.position);
 			Vector3 position2 = MapControllerBase.GetInstance().uiCameraMap.ScreenToWorldPoint(position);
 			dest.transform.position = position2;
@@ -65,24 +55,9 @@ public class CWQuestMapFlyGem : MonoBehaviour
 		ComputeStartAndDest();
 		GameObject spawnObj = GetSpawnObj(start);
 		iTween.MoveTo(spawnObj, iTween.Hash("position", dest, "time", time));
-		Vector3 sc = ((earningType != 0) ? heartDestinationSize : gemDestinationSize);
-		iTween.ScaleTo(spawnObj, iTween.Hash("scale", sc, "time", time));
+		iTween.ScaleTo(spawnObj, iTween.Hash("scale", gemDestinationSize, "time", time));
 		yield return new WaitForSeconds(2f);
 		SLOTGameSingleton<SLOTAudioManager>.GetInstance().PlayOneShot(gemEarnedSound);
-		UILabel earningTarget = null;
-		if (playerStats != null)
-		{
-			earningTarget = ((earningType != 0) ? playerStats.staminaMaxLabel : playerStats.gemLabel);
-			int currentCount = int.Parse(earningTarget.text);
-			currentCount++;
-			earningTarget.text = currentCount.ToString();
-			if (earningType == EarningType.HEART)
-			{
-				UILabel staminaLabel = playerStats.staminaLabel;
-				int staminCountPrev = int.Parse(staminaLabel.text);
-				staminaLabel.text = Mathf.Max(staminCountPrev, currentCount).ToString();
-			}
-		}
 		yield return new WaitForSeconds(1f);
 		float waitTime = GetWaitTimeFromPlayTween(1);
 		yield return new WaitForSeconds(waitTime);

@@ -29,31 +29,16 @@ public class CWGachaChooseChest : MonoBehaviour
 			instance.activeChest = activeChest;
 			instance.cardID = ((instance.activeChest != CWGachaController.ChestType.Premium) ? instance2.PickNormal() : instance2.PickPremium());
 			instance.costCoins = 0;
-			instance.costGems = 0;
-			instance2.GetChestCost(activeChest == CWGachaController.ChestType.Premium, ref instance.costCoins, ref instance.costGems);
+			int gems = 0;
+			instance2.GetChestCost(activeChest == CWGachaController.ChestType.Premium, ref instance.costCoins, ref gems);
+			instance.costCoins += Economy.GemsToCoins(gems);
 			if (instance3.DeckManager.CardCount() >= instance3.MaxInventory)
 			{
 				NGUITools.SetActive(instance.yesButton, false);
 				NGUITools.SetActive(instance.storeButton, false);
 				return;
 			}
-			if (instance.costGems > 0)
-			{
-				if (!instance.OpenPremiumChestForFree && instance.costGems > instance3.Gems)
-				{
-					instance.gatchaCostLabel.text = string.Format(KFFLocalization.Get("!!ERROR_GATCHACHOOSECHEST_GEMS"), instance.costGems);
-					NGUITools.SetActive(instance.yesButton, false);
-					NGUITools.SetActive(instance.storeButton, true);
-				}
-				else
-				{
-					string text = string.Format(KFFLocalization.Get((activeChest != CWGachaController.ChestType.Premium) ? "!!CONFIRM_GATCHACHOOSECHEST_GEMS_NORMAL" : "!!CONFIRM_GATCHACHOOSECHEST_GEMS_PREMIUM"), instance.costGems, activeChest.ToString());
-					instance.gatchaCostLabel.text = ((instance.carnivalString != null && !(instance.carnivalString == string.Empty) && activeChest != 0) ? string.Format("[FFEA00]{0}[FFFFFF]: {1}", KFFLocalization.Get(instance.carnivalString), text) : text);
-					NGUITools.SetActive(instance.storeButton, false);
-					NGUITools.SetActive(instance.yesButton, true);
-				}
-			}
-			else if (instance.costCoins > instance3.Coins)
+			if (!instance.OpenPremiumChestForFree && instance.costCoins > instance3.Coins)
 			{
 				instance.gatchaCostLabel.text = string.Format(KFFLocalization.Get("!!ERROR_GATCHACHOOSECHEST_COINS"), instance.costCoins);
 				NGUITools.SetActive(instance.yesButton, false);
@@ -61,7 +46,8 @@ public class CWGachaChooseChest : MonoBehaviour
 			}
 			else
 			{
-				instance.gatchaCostLabel.text = string.Format(KFFLocalization.Get((activeChest != CWGachaController.ChestType.Premium) ? "!!CONFIRM_GATCHACHOOSECHEST_COINS_NORMAL" : "!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM"), instance.costCoins, activeChest.ToString());
+				string text = string.Format(KFFLocalization.Get((activeChest != CWGachaController.ChestType.Premium) ? "!!CONFIRM_GATCHACHOOSECHEST_COINS_NORMAL" : "!!CONFIRM_GATCHACHOOSECHEST_COINS_PREMIUM"), instance.costCoins, activeChest.ToString());
+				instance.gatchaCostLabel.text = ((!string.IsNullOrEmpty(instance.carnivalString) && activeChest != 0) ? string.Format("[FFEA00]{0}[FFFFFF]: {1}", KFFLocalization.Get(instance.carnivalString), text) : text);
 				NGUITools.SetActive(instance.yesButton, true);
 				NGUITools.SetActive(instance.storeButton, false);
 			}

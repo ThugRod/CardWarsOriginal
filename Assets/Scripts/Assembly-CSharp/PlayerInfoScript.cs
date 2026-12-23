@@ -59,6 +59,8 @@ public class PlayerInfoScript : MonoBehaviour
 
 	private int version = 4;
 
+	private bool isNewPlayer;
+
 	public string PlayerName;
 
 	public string Avatar = string.Empty;
@@ -105,10 +107,6 @@ public class PlayerInfoScript : MonoBehaviour
 
 	private string mCoinsAccumulated;
 
-	private string mGemStr;
-
-	private string mGemsAccumulated;
-
 	public int NumMPGamesPlayed;
 
 	public int CurrentMPQuest;
@@ -128,12 +126,6 @@ public class PlayerInfoScript : MonoBehaviour
 	public Dictionary<string, MatchStats> mQuestMatchStats = new Dictionary<string, MatchStats>();
 
 	private Dictionary<string, SideQuestManagerInfo> mSideQuestManagerInfo = new Dictionary<string, SideQuestManagerInfo>();
-
-	public int Stamina;
-
-	public int Stamina_Max;
-
-	public string LastTimestamp;
 
 	public DateTime LastGiftTimestamp;
 
@@ -424,26 +416,6 @@ public class PlayerInfoScript : MonoBehaviour
 		}
 	}
 
-	public int Gems
-	{
-		get
-		{
-			return decryptValue(mGemStr);
-		}
-		set
-		{
-			int num = decryptValue(mGemStr);
-			int num2 = value - num;
-			int num3 = decryptValue(mGemsAccumulated);
-			if (num2 > 0)
-			{
-				num3 += num2;
-				mGemsAccumulated = encryptValue(num3);
-			}
-			mGemStr = encryptValue(value);
-		}
-	}
-
 	public bool IsSaveInProgress
 	{
 		get
@@ -457,14 +429,6 @@ public class PlayerInfoScript : MonoBehaviour
 		get
 		{
 			return decryptValue(mCoinsAccumulated);
-		}
-	}
-
-	public int GemsAccumulated
-	{
-		get
-		{
-			return decryptValue(mGemsAccumulated);
 		}
 	}
 
@@ -563,6 +527,15 @@ public class PlayerInfoScript : MonoBehaviour
 			text = GetDefaultGameStateJson();
 		}
 		Deserialize(text);
+		if (isNewPlayer)
+		{
+			// The skipped tutorial used to give out a first building.
+			isNewPlayer = false;
+			if (!DeckManager.HasCard("Building_ComfyCave"))
+			{
+				DeckManager.AddCard(new CardItem(CardDataManager.Instance.GetCard("Building_ComfyCave")));
+			}
+		}
 		CrashAnalytics.LogBreadcrumb("playerloaded " + g_playerInfoScript.PlayerName);
 	}
 
@@ -760,8 +733,8 @@ public class PlayerInfoScript : MonoBehaviour
 
 	public bool IsCalendarUnlocked()
 	{
-		string calendar_Unlock_Tutorial = ParametersManager.Instance.Calendar_Unlock_Tutorial;
-		return DebugFlagsScript.GetInstance().stopTutorial || string.IsNullOrEmpty(calendar_Unlock_Tutorial) || TutorialManager.Instance.isTutorialCompleted(calendar_Unlock_Tutorial);
+		// Login rewards are gone.
+		return false;
 	}
 
 	public bool HasUnclaimedCalendarGift()
@@ -1511,6 +1484,16 @@ public class PlayerInfoScript : MonoBehaviour
 			return;
 		}
 		LoginAttempted = true;
+		if (OldSave.ShouldImport())
+		{
+			StartCoroutine(OldSave.Import(StartLogin));
+			return;
+		}
+		StartLogin();
+	}
+
+	private void StartLogin()
+	{
 		LoadTimeStamp();
 		string text = null;
 		PlayerName = LoadPlayerName();
@@ -1544,7 +1527,7 @@ public class PlayerInfoScript : MonoBehaviour
 	public bool Reauthenticate()
 	{
 		SessionManager instance = SessionManager.GetInstance();
-		if (!instance.IsReady() || !instance.IsLoggedIn() || instance.IsAuthenticated())
+		if (!SQSettings.Online || !instance.IsReady() || !instance.IsLoggedIn() || instance.IsAuthenticated())
 		{
 			return false;
 		}
@@ -1608,13 +1591,8 @@ public class PlayerInfoScript : MonoBehaviour
 		stringBuilder.Append(MakeJS("Tutorial", Tutorial) + ",");
 		stringBuilder.Append(MakeJS("DeckID", DeckID) + ",");
 		stringBuilder.Append(MakeJS("Coins", decryptValue(mCoins)) + ",");
-		stringBuilder.Append(MakeJS("Gems", decryptValue(mGemStr)) + ",");
 		stringBuilder.Append(MakeJS("CoinsAccumulated", decryptValue(mCoinsAccumulated)) + ",");
-		stringBuilder.Append(MakeJS("GemsAccumulated", decryptValue(mGemsAccumulated)) + ",");
 		stringBuilder.Append(MakeJS("NumMPGamesPlayed", NumMPGamesPlayed) + ",");
-		stringBuilder.Append(MakeJS("Stamina", Stamina) + ",");
-		stringBuilder.Append(MakeJS("Stamina_Max", Stamina_Max) + ",");
-		stringBuilder.Append(MakeJS("LastTimestamp", LastTimestamp) + ",");
 		stringBuilder.Append(MakeJS("MaxInventory", decryptValue(mMaxInventory)) + ",");
 		stringBuilder.Append(MakeJS("SelectedDeck", SelectedDeck) + ",");
 		stringBuilder.Append(MakeJS("SelectedMPDeck", SelectedMPDeck) + ",");
@@ -1831,15 +1809,15 @@ public class PlayerInfoScript : MonoBehaviour
 			UsePresetDeck = TFUtils.LoadBoolAsInt(dictionary, "UsePresetDeck", false);
 			Tutorial = TFUtils.LoadBoolAsInt(dictionary, "Tutorial", false);
 			DeckID = TFUtils.LoadInt(dictionary, "DeckID", 0);
-			mCoins = encryptValue(TFUtils.LoadInt(dictionary, "Coins", ParametersManager.Instance.New_Player_Coins));
-			mGemStr = encryptValue(TFUtils.LoadInt(dictionary, "Gems", ParametersManager.Instance.New_Player_Gems));
-			mCoinsAccumulated = encryptValue(TFUtils.LoadInt(dictionary, "CoinsAccumulated", 0));
-			mGemsAccumulated = encryptValue(TFUtils.LoadInt(dictionary, "GemsAccumulated", 0));
+			isNewPlayer = !dictionary.ContainsKey("Coins");
+			long coins = TFUtils.LoadInt(dictionary, "Coins", ParametersManager.Instance.New_Player_Coins);
+			// Saves from before gems were removed: swap them for coins. "Gems" is no longer written, so this happens once.
+			coins = Math.Min(coins + Economy.GemsToCoins(TFUtils.LoadInt(dictionary, "Gems", 0)), int.MaxValue);
+			mCoins = encryptValue((int)coins);
+			mCoinsAccumulated = encryptValue(Math.Max((int)coins, TFUtils.LoadInt(dictionary, "CoinsAccumulated", 0)));
 			mCurrentQuestIDs["main"] = TFUtils.LoadInt(dictionary, "CurrentQuest", QuestManager.Instance.GetFirstQuestID("main"));
 			mLastClearedQuestIDs["main"] = TFUtils.LoadInt(dictionary, "LastClearedQuest", 0);
 			NumMPGamesPlayed = TFUtils.LoadInt(dictionary, "NumMPGamesPlayed", 0);
-			Stamina = TFUtils.LoadInt(dictionary, "Stamina", ParametersManager.Instance.New_Player_Max_Stamina);
-			Stamina_Max = TFUtils.LoadInt(dictionary, "Stamina_Max", ParametersManager.Instance.New_Player_Max_Stamina);
 			mMaxInventory = encryptValue(TFUtils.LoadInt(dictionary, "MaxInventory", ParametersManager.Instance.New_Player_Max_Inventory));
 			SelectedDeck = TFUtils.LoadInt(dictionary, "SelectedDeck", 0);
 			SelectedMPDeck = TFUtils.LoadInt(dictionary, "SelectedMPDeck", 0);
@@ -1950,15 +1928,6 @@ public class PlayerInfoScript : MonoBehaviour
 						tutorialsCompleted.Add(item);
 					}
 				}
-			}
-			if (dictionary.ContainsKey("LastTimestamp"))
-			{
-				LastTimestamp = (string)dictionary["LastTimestamp"];
-				StaminaTimerController.GetInstance().Initiate(LastTimestamp);
-			}
-			else
-			{
-				StaminaTimerController.GetInstance().Initiate();
 			}
 			if (dictionary.ContainsKey("QuestStars"))
 			{
@@ -2109,7 +2078,7 @@ public class PlayerInfoScript : MonoBehaviour
 			DeserializeDictionary(dictionary, QuestProgress, "main", "QuestProgress_MainIDs", "QuestProgress_MainStars");
 			DeserializeDictionary(dictionary, QuestProgress, "fc", "QuestProgress_FCIDs", "QuestProgress_FCStars");
 			DeserializeDictionary(dictionary, QuestProgress, "tcat", "QuestProgress_TCatIDs", "QuestProgress_TCatStars");
-			DeserializeDictionary(dictionary, QuestProgress, "elfisto", "QuestProgress_ElfistoIDs", "QuestProgress_ElfistoStars");
+			DeserializeDictionary(dictionary, QuestProgress, "elfisto", "QuestProgress_ElFistoIDs", "QuestProgress_ElFistoStars");
 			mQuestMatchStats["main"] = new MatchStats();
 			mQuestMatchStats["main"].Attempts = TFUtils.LoadInt(dictionary, "CWAttempts", 0);
 			mQuestMatchStats["main"].Wins = TFUtils.LoadInt(dictionary, "CWWins", 0);
@@ -2785,14 +2754,8 @@ public class PlayerInfoScript : MonoBehaviour
 		return 0;
 	}
 
-	public void StartMatch(QuestData qd, int staminaCost)
+	public void StartMatch(QuestData qd)
 	{
-		Stamina -= staminaCost;
-		LastTimestamp = TFUtils.ServerTime.ToString();
-		if (Stamina + staminaCost == Stamina_Max)
-		{
-			StaminaTimerController.GetInstance().Initiate(LastTimestamp);
-		}
 		GetQuestMatchStats(qd.QuestType).Attempts++;
 		SetCurrentQuest(qd);
 		LastPlayedQuest = qd;

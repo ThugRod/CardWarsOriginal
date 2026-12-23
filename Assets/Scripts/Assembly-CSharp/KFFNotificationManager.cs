@@ -11,16 +11,8 @@ public class KFFNotificationManager : MonoBehaviour
 		Object.DontDestroyOnLoad(this);
 	}
 
-	private void NotifyStamina()
+	private void NotifyAttacked()
 	{
-		if ((bool)CWUpdatePlayerStats.GetInstance())
-		{
-			int staminaCountdown = CWUpdatePlayerStats.GetInstance().GetStaminaCountdown();
-			if (staminaCountdown > 0)
-			{
-				scheduleLocalNotification(staminaCountdown, KFFLocalization.Get("!!NOTIFY_FULL_HEART"), string.Empty);
-			}
-		}
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 		if ((bool)instance && instance.NumMPGamesPlayed > 0)
 		{
@@ -47,7 +39,7 @@ public class KFFNotificationManager : MonoBehaviour
 		if (pause)
 		{
 			cancelAllLocalNotifications();
-			NotifyStamina();
+			NotifyAttacked();
 			NotifyDailyGift();
 		}
 	}

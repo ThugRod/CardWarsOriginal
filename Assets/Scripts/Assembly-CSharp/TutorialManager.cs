@@ -179,10 +179,17 @@ public class TutorialManager : ILoadable
 		}
 	}
 
+	/// Error messages (reusable) and these one-off hints are still shown. Every other tutorial counts as already done.
+	private static readonly HashSet<string> KeptHints = new HashSet<string> { "RULES1", "RULES2", "E9", "E10" };
+
 	public bool isTutorialCompleted(string qname)
 	{
 		PlayerInfoScript playerInfoScript = PlayerInfoScript.GetInstance();
 		TutorialInfo tutorialInfo = Find(qname);
+		if (tutorialInfo == null || (!tutorialInfo.Reusable && !KeptHints.Contains(qname)))
+		{
+			return true;
+		}
 		if (tutorialInfo != null && !string.IsNullOrEmpty(tutorialInfo.Flow) && playerInfoScript.tutorialsCompleted.Contains(tutorialInfo.Flow))
 		{
 			return true;

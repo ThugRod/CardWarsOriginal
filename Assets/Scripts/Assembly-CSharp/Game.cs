@@ -58,11 +58,55 @@ public class Game
 
 		public static string Decrypt(string contents)
 		{
+			string text = DecryptWithStoredMask(contents);
+			return IsSave(text) ? text : (DecryptWithAnyMask(contents) ?? text);
+		}
+
+		private static bool IsSave(string text)
+		{
+			return text != null && text.Contains("\"PlayerInfoVersion\"");
+		}
+
+		/// A save copied over from another install: which mask it used was noted in that app's private
+		/// PlayerPrefs, so try them all. The next save uses this install's own mask again.
+		private static string DecryptWithAnyMask(string contents)
+		{
+			if (IsSave(contents))
+			{
+				return contents;
+			}
+			foreach (string mask in masks)
+			{
+				try
+				{
+					string text = new XorCrypto(mask).Decrypt(contents);
+					if (IsSave(text))
+					{
+						return text;
+					}
+				}
+				catch (FormatException)
+				{
+					return null;
+				}
+			}
+			return null;
+		}
+
+		private static string DecryptWithStoredMask(string contents)
+		{
 			if (PlayerPrefs.HasKey("BattleTeamInstance"))
 			{
 				string mask = GetMask();
 				XorCrypto xorCrypto = new XorCrypto(mask);
-				return xorCrypto.Decrypt(contents);
+				try
+				{
+					return xorCrypto.Decrypt(contents);
+				}
+				catch (FormatException)
+				{
+					// Not scrambled at all.
+				}
 			}
 			return contents;
 		}
@@ -232,6 +276,12 @@ public class Game
 		if (SessionManager.GetInstance().LocalRemoteSaveGameConflict)
 		{
 			TFUtils.DebugLog("LocalRemoteSaveGameConflict, not saving to server until resolved", "saveload");
+			return;
+		}
+		if (!SQSettings.Online)
+		{
+			_finishedSave = true;
+			_finishedAccess = true;
 			return;
 		}
 		_finishedSave = false;

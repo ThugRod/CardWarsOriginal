@@ -26,7 +26,7 @@ public class GiftMessage
 			{
 				PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 				instance.Coins += Coins;
-				instance.Gems += Gems;
+				instance.Coins += Economy.GemsToCoins(Gems);
 				instance.Save();
 			};
 		}

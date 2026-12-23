@@ -55,6 +55,10 @@ ExportedObj/
 # Unity3D generated file on crash reports
 sysinfo.txt
 
+# Signing keys
+*.keystore
+*.jks
+
 # Builds
 *.apk
 *.aab

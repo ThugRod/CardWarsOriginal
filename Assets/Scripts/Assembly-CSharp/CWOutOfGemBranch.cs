@@ -14,7 +14,7 @@ public class CWOutOfGemBranch : MonoBehaviour
 	{
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
 		UIButtonSound component = GetComponent<UIButtonSound>();
-		if (instance.Gems <= 0)
+		if (instance.Coins < Economy.ReviveCost)
 		{
 			component.audioClip = errorSound;
 			if (errorTween != null)

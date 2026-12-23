@@ -50,31 +50,11 @@ public class DungeonWorldItem : MonoBehaviour
 		}
 	}
 
+	/// Every dungeon is open every day.
 	private void UpdateLockStatus()
 	{
-		DateTime serverTime = TFUtils.ServerTime;
 		Locked = false;
-		long timeToUnlock = Dungeon.GetTimeToUnlock(serverTime.Ticks);
-		if (DebugFlagsScript.GetInstance().disableDungeonTimeLock || timeToUnlock == 0L)
-		{
-			WidgetLocked.SetActive(false);
-			timeToUnlock = Dungeon.GetTimeToLock(serverTime.Ticks);
-			if (timeToUnlock != long.MaxValue)
-			{
-				TimeSpan timeSpan = new TimeSpan(timeToUnlock);
-				LabelUnlockTime.text = TFUtils.DurationToString((int)timeSpan.TotalSeconds);
-			}
-			else
-			{
-				LabelUnlockTime.text = string.Empty;
-			}
-		}
-		else
-		{
-			WidgetLocked.SetActive(true);
-			Locked = true;
-			TimeSpan timeSpan2 = new TimeSpan(timeToUnlock);
-			LabelUnlockTime.text = TFUtils.DurationToString((int)timeSpan2.TotalSeconds);
-		}
+		WidgetLocked.SetActive(false);
+		LabelUnlockTime.text = string.Empty;
 	}
 }

@@ -31,7 +31,7 @@ eine individuelle Landschaft zu erzeugen!</entry>
 <entry name="!!BS_Q_FLOOP">Floopen?</entry>
 <entry name="!!BS_M_5_PRIZE">Du hast etwas bekommen!</entry>
 <entry name="!!BUTTON_CONTINUE">Weiter</entry>
-<entry name="!!BS_M_9_GEMS">Du hast {0} magische(n) Edelstein(e).</entry>
+<entry name="!!BS_M_9_GEMS">Du hast {0} Münzen.</entry>
 <entry name="!!BS_M_12_PREFACE">Du hast: </entry>
 <entry name="!!BUTTON_NO">Nein</entry>
 <entry name="!!BS_P_7_OUTOFCARDS_HEADER">Keine Karten mehr!</entry>
@@ -72,14 +72,14 @@ BEARBEITEN</entry>
 <entry name="!!LEVEL_TREEHOUSE">Baumhaus</entry>
 <entry name="!!BS_BUTTON_READY">Bereit</entry>
 <entry name="!!QM_M_HEADER">GESPERRT!</entry>
-<entry name="!!QM_L_HEADER">Du hast einen Edelstein!</entry>
+<entry name="!!QM_L_HEADER">Du hast 500 Münzen erhalten!</entry>
 <entry name="!!LEVEL_ICEKINGDOM">Eiskönigreich</entry>
 <entry name="!!BS_P_4_REPLACE">Ersetzen</entry>
 <entry name="!!BS_M_3_DESC">Wenn du das Spiel jetzt beendest,
 verlierst du:</entry>
 <entry name="!!BS_B_4_BOTTLESPIN">Streiche zum Drehen mit dem Finger.</entry>
 <entry name="!!BS_Q_12_HEADER">Aufgeben?</entry>
-<entry name="!!BS_M_10_HEADER">Keine Edelsteine!</entry>
+<entry name="!!BS_M_10_HEADER">Nicht genügend Münzen!</entry>
 <entry name="!!DM_BUTTON_SORT_CAPS">SORTIEREN</entry>
 <entry name="!!DM_STATS_SPELLS">Zauber</entry>
 <entry name="!!BS_N_0_NEXT">Weiter</entry>
@@ -95,26 +95,28 @@ verlierst du:</entry>
 <entry name="!!LEVEL_BEACH">Strandparty</entry>
 <entry name="!!BS_Q_12_DESC">He! Willst du wirklich aufgeben und der Klappspaten sein? Das wäre eine Niederlage!</entry>
 <entry name="!!DM_B_0_LEVEL">Level:</entry>
-<entry name="!!BS_P_10_DESC">Edelsteine kaufen?</entry>
+<entry name="!!BS_P_10_DESC">Gewinne Missionen oder verkaufe
+Karten, um mehr zu verdienen.</entry>
 <entry name="!!QM_N_HEADER">Story abgeschlossen</entry>
 <entry name="!!BS_B_5_DRAGLANDSCAPE">Ziehe eine Karte auf eine deiner Landschaften.</entry>
-<entry name="!!BS_M_10_BUY">Kaufen?</entry>
+<entry name="!!BS_M_10_BUY">Gewinne Missionen oder verkaufe
+Karten, um mehr zu verdienen.</entry>
 <entry name="!!QM_F_LEVEL">Level</entry>
 <entry name="!!LEVEL_CAVE">Bei Marceline</entry>
 <entry name="!!LEVEL_MARSH">Marshmallow-Wiesen</entry>
-<entry name="!!BS_P_10_HEADER">Keine Edelsteine!</entry>
+<entry name="!!BS_P_10_HEADER">Nicht genügend Münzen!</entry>
 <entry name="!!DM_C_0_INVENTORY">{0} im Inventar</entry>
 <entry name="!!BS_M_0_QUESTID">Missions-ID</entry>
 <entry name="!!DM_B_0_DECKSIZE">Deckgröße:</entry>
 <entry name="!!BS_M_12_LOOT">Einsammeln!</entry>
 <entry name="!!QM_K_HEADER">Du kannst eine neue Karte herstellen!</entry>
 <entry name="!!DM_B_0_XP">Bis zum nächsten:</entry>
-<entry name="!!BS_M_10_PREFACE">Du hast keine magischen Edelsteine!</entry>
+<entry name="!!BS_M_10_PREFACE">Dafür brauchst du 500 Münzen!</entry>
 <entry name="!!QM_O_5_DESC">Komm wieder, wenn du genug Gold oder Edelsteine hast.</entry>
 <entry name="!!BS_Q_Activate">Aktivieren?</entry>
 <entry name="!!DM_STATS_CREATURES">Kreaturen</entry>
 <entry name="!!DM_SORT_RARE">Seltenheit</entry>
-<entry name="!!BS_M_6_SPEND">Zum Fortsetzen 1 ausgeben</entry>
+<entry name="!!BS_M_6_SPEND">Zum Fortsetzen 500 ausgeben</entry>
 <entry name="!!N_1_REVEAL_ALL">Alle anzeigen</entry>
 <entry name="!!QM_O_SEARCH">Suchen</entry>
 <entry name="!!BS_Q_FLOOPTHE">Floopen:</entry>
@@ -159,7 +161,7 @@ Deine Kumpel bei Kung Fu Factory</entry>
 <entry name="!!BS_P_5_RETURNMAINMENU">Diesen Kampf verlassen?
 
 Alle gesammelten Münzen, Truhen und Erfahrungspunkte gehen verloren, wenn du zum Hauptmenü zurückkehrst.</entry>
-<entry name="!!BS_M_9_CONTINUE">Zum Fortsetzen 1 magischen Edelstein ausgeben?</entry>
+<entry name="!!BS_M_9_CONTINUE">Zum Fortsetzen 500 Münzen ausgeben?</entry>
 <entry name="!!DM_B_1_ERROR_TOO_MANY_DUPLICATES">Du hast zu viele Karten doppelt! Eine Karte darf höchstens viermal in einem Deck vorkommen.</entry>
 <entry name="!!DM_SORT_FACT">Fraktion</entry>
 <entry name="!!DM_BUTTON_CREATURES">Kreaturen</entry>
@@ -167,7 +169,7 @@ Alle gesammelten Münzen, Truhen und Erfahrungspunkte gehen verloren, wenn du zu
 <entry name="!!QM_F_PLAY">SPIELEN!</entry>
 <entry name="!!BS_M_0_XPEARNED">Verdient</entry>
 <entry name="!!M_1_DECK">DECK</entry>
-<entry name="!!BS_P_8_COST">1 Edelstein, um neu zu mischen</entry>
+<entry name="!!BS_P_8_COST">500 Münzen, um neu zu mischen</entry>
 <entry name="!!BS_P_3_WARNING">Du hast nicht alle Magiepunkte ausgegeben. Trotzdem kämpfen?</entry>
 <entry name="!!BS_B_3_SPINDESC">Dreh, um zu sehen, wer anfängt!</entry>
 <entry name="!!QM_I_NEWHEROCARD">Lege Heldenkarten in der Deckwerkstatt fest. Sammle so viele Heldenkarten wie möglich, teste ihre Fähigkeiten und lass sie höhere Level erreichen!</entry>
@@ -183,7 +185,7 @@ Alle gesammelten Münzen, Truhen und Erfahrungspunkte gehen verloren, wenn du zu
 So sind die Regeln.</entry>
 <entry name="!!BS_O_MAXHP">Die maximalen TP sind jetzt:</entry>
 <entry name="!!BS_M_1_MAP">LANDKARTE</entry>
-<entry name="!!QM_L_DESC">Mit Edelsteinen kannst du dein Inventar erweitern, seltene Karten kaufen und noch alles Mögliche tun!</entry>
+<entry name="!!QM_L_DESC">Mit Münzen kannst du Truhen öffnen, Karten herstellen, dein Inventar erweitern und noch alles Mögliche tun!</entry>
 <entry name="!!DM_B_1_CANCEL">Abbrechen</entry>
 <entry name="!!Q_5_PERFECT">Perfekt!</entry>
 <entry name="!!BS_M_1_DECK">DECK</entry>

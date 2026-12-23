@@ -18,10 +18,6 @@ public class GlobalFlags
 
 	public int lastQuestConditionStatus;
 
-	public int lastStaminaMax;
-
-	public int lastStamina;
-
 	public int lastGem;
 
 	public Vector3 lastQuestMapCameraIdealPos;

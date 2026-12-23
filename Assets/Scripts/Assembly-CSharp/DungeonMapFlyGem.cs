@@ -21,7 +21,7 @@ public class DungeonMapFlyGem : CWQuestMapFlyGem
 		CWUpdatePlayerStats instance = CWUpdatePlayerStats.GetInstance();
 		if (instance != null)
 		{
-			Transform transform = ((earningType != EarningType.HEART) ? instance.gemSprite.gameObject.transform : instance.heartSprite.gameObject.transform);
+			Transform transform = instance.coinLabel.transform;
 			dest.transform.position = transform.position;
 			Transform transform2 = ((!(Heart != null)) ? start : Heart.transform);
 			start.transform.position = transform2.position;

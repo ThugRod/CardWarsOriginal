@@ -8,7 +8,7 @@ public class CWDisplayGemCount : MonoBehaviour
 	{
 		gemCount = GetComponent<UILabel>();
 		PlayerInfoScript instance = PlayerInfoScript.GetInstance();
-		gemCount.text = instance.Gems.ToString();
+		gemCount.text = instance.Coins.ToString();
 	}
 
 	private void Update()

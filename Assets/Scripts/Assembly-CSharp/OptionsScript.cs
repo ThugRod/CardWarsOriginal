@@ -33,7 +33,7 @@ public class OptionsScript : MonoBehaviour
 	{
 		if (null != AgeReset)
 		{
-			AgeReset.SetActive(true);
+			AgeReset.SetActive(SQSettings.Online);
 			AgeReset.GetComponentInChildren<UILabel>().text = "Logout";
 		}
 	}
@@ -120,7 +120,11 @@ public class OptionsScript : MonoBehaviour
 
 	public void ResetAge()
 	{
-		PlayerPrefs.DeleteAll();
+		// Only the login: other keys include the one that decrypts the local save.
+		foreach (string key in new string[5] { "PlayerAge", "SocialLogin", "RetrySocialLogin", "user", "pass" })
+		{
+			PlayerPrefs.DeleteKey(key);
+		}
 		SocialManager.Instance.playerDidLogOut();
         PlayerInfoScript.GetInstance().ReloadGame();
 	}

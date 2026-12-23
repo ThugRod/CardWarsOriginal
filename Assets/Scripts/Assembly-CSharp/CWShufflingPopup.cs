@@ -38,7 +38,7 @@ public class CWShufflingPopup : MonoBehaviour
 		SLOTGameSingleton<SLOTAudioManager>.GetInstance().PlayOneShot(cardShufflePanelSound);
 		if (player == PlayerType.User)
 		{
-			PlayerInfoScript.GetInstance().Gems--;
+			PlayerInfoScript.GetInstance().Coins -= Economy.ReviveCost;
 			PlayerInfoScript.GetInstance().Save();
 		}
 		if (PlayerData != null)
