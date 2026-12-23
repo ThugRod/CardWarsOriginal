@@ -18,12 +18,9 @@ Earlier changes:
 - Fixed multiple shader errors and network errors
 - Fixed deprecated code with updated Unity methods
 
-Issues:
-There's no ETA on when I'll be able to thoroughly look through the game as I'm currently trying to fix the PvP and Unity Project for Card Wars Kingdom.
-
 A port of the "Adventure Time: Card Wars" mobile game to PC and updated for ANDROID
 
-Floop the Pig! It's Adventure Time CARD WARS! Play the game inspired by the Adventure TIme episode, 'Card Wars'! Summon creatures and cast spells to battle your way to victory.
+Floop the Pig! It's Adventure Time CARD WARS! Play the game inspired by the Adventure Time episode, 'Card Wars'! Summon creatures and cast spells to battle your way to victory.
 
 
 CARD COMBAT!
